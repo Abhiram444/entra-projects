@@ -1,0 +1,9 @@
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+config.json
+*secret*
+*token*
+.DS_Store
