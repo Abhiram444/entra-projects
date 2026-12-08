@@ -1,0 +1,148 @@
+# Project 1: Frappe HR to Microsoft Entra ID Provisioning
+
+HR-driven joiner, mover and leaver (JML) automation. Frappe HR is the source of truth. Changes made by HR in Frappe are sent to Microsoft Entra ID through API-driven inbound provisioning (SCIM). Entra Lifecycle Workflows then run the joiner, mover and leaver tasks on the right dates.
+
+## Architecture
+
+```
+Frappe HR (Employee doc event: on_update)
+   │  Webhook (POST, custom secret header)
+   ▼
+Flask service  ──►  fetch authoritative record from Frappe API
+   │                transform to SCIM User
+   │                OAuth 2.0 client credentials token
+   ▼
+Entra API-driven inbound provisioning  (/bulkUpload, SCIM BulkRequest, HTTP 202)
+   ▼
+Entra ID user object  ──►  Lifecycle Workflows (Joiner / Mover / Leaver)
+```
+
+- The webhook only carries the employee ID. Flask always re-reads the full record from Frappe, so a late or repeated event can never overwrite newer data.
+- Flask authenticates to Entra as an app (client credentials flow, no signed-in user) using the `SynchronizationData-User.Upload` application permission.
+- Entra matches users by `externalId` (the Frappe employee ID), so re-sending a user updates it and does not create a duplicate.
+
+## Components
+
+| File | Purpose |
+|---|---|
+| `app.py` | Flask service: `/health`, `/webhook/employee`, Frappe fetch, SCIM transform, Entra upload, reliability layer |
+| `entra_auth.py` | Gets the Entra access token (client credentials) |
+| `bulk_push.py` | One-time or recovery bulk load of all Active employees, 50 per BulkRequest |
+
+## Frappe to Entra attribute mapping
+
+| Frappe field | SCIM attribute | Entra attribute |
+|---|---|---|
+| name (HR-EMP-xxxxx) | externalId | employeeId |
+| company_email | userName, emails | userPrincipalName, mailNickname, mail |
+| first_name, last_name | name.givenName, name.familyName | givenName, surname |
+| employee_name | displayName | displayName |
+| designation | title | jobTitle |
+| department | enterprise extension `department` | department |
+| date_of_joining | custom extension `HireDate` | employeeHireDate |
+| relieving_date | Entra extension `employeeLeaveDateTime` | employeeLeaveDateTime |
+| reports_to | enterprise extension `manager` | manager |
+| status = Active | active | accountEnabled |
+
+Dates: the Frappe joining date is sent as 00:00 UTC. The relieving date is treated as the end of the last working day in India Standard Time (23:59:59 IST, sent as UTC, for example `2026-12-08T18:29:59Z`).
+
+Required fields (the record is rejected before it reaches Entra if any is missing): employee ID, name, company email, first name, last name, department, designation, joining date, status.
+
+## Lifecycle Workflows
+
+All three workflows are scoped to users of type Member whose `employeeId` starts with `HR-EMP`.
+
+| Workflow | Trigger | Tasks |
+|---|---|---|
+| Joiner | time based on `employeeHireDate` | Enable user account, add user to groups |
+| Mover | attribute change on `department` | remove user from selected groups, add user to groups |
+| Leaver | time based on `employeeLeaveDateTime`, 0 days | disable account, remove from all groups, remove from all Teams |
+
+Workflows run on a schedule (about every 3 hours), and can also be run on demand for a chosen user.
+
+## Reliability and security
+
+- **Webhook authentication:** a custom `X-Frappe-Webhook-Secret` header, compared in constant time. Wrong or missing secret returns 401.
+- **Duplicate protection:** the record's Frappe `modified` timestamp is stored per employee (SQLite). The same version delivered again returns 200 `skipped`. The timestamp is stored only after Entra accepts the upload, so a failed attempt can be retried.
+- **Retry:** up to 3 attempts with 2 s and 4 s waits for network errors, HTTP 429 and HTTP 5xx. Other 4xx errors are not retried.
+- **Validation:** missing or unsupported data returns 422 and nothing is sent to Entra.
+- **Structured logging:** one JSON line per event in `provisioning.log` (outcome, employee ID, HTTP status, audit-log location, duration).
+- **Failure record:** every failed event is appended to `failed_events.jsonl` with the employee ID and reason.
+- **Secrets:** all configuration comes from `.env`, which is not committed. The webhook secret was rotated after the lab setup.
+
+## Setup
+
+1. Create a virtual environment and install the packages:
+   ```
+   python3 -m venv .venv
+   source .venv/bin/activate
+   pip install flask requests python-dotenv
+   ```
+2. Create `.env` in the project folder:
+   ```
+   FRAPPE_URL=
+   FRAPPE_API_KEY=
+   FRAPPE_API_SECRET=
+   FRAPPE_WEBHOOK_SECRET=
+   ENTRA_TENANT_ID=
+   ENTRA_CLIENT_ID=
+   ENTRA_CLIENT_SECRET=
+   ENTRA_BULK_UPLOAD_URL=
+   ```
+3. In Entra: set up an API-driven inbound provisioning app, register an application for Flask, and grant it the `SynchronizationData-User.Upload` application permission with admin consent.
+4. In Frappe: create a Webhook on the Employee DocType, doc event `on_update`, method POST, with the `X-Frappe-Webhook-Secret` header and a JSON body containing the employee ID (`{"employee_id": "{{ doc.name }}"}`).
+5. Run the service and expose it:
+   ```
+   python3 app.py
+   ```
+   For the lab, a Cloudflare quick tunnel to `http://127.0.0.1:5000` makes it reachable. Its address changes every restart, so the Frappe webhook URL must be updated each time.
+
+Bulk load of all Active employees:
+```
+python3 bulk_push.py --dry-run
+python3 bulk_push.py --limit 5
+python3 bulk_push.py
+```
+
+## Tested
+
+| Test | Result |
+|---|---|
+| Create employee in Frappe | user created in Entra |
+| Update designation | `jobTitle` updated |
+| Department change | `department` updated |
+| Set status Left with relieving date | account disabled, leave date set |
+| Missing required field | 422, nothing sent to Entra, failure recorded |
+| Same version delivered twice | second call skipped |
+| Missing or wrong secret | 401, event logged |
+| Bulk load of 500 Active employees | 10 batches of 50, all accepted; 499 users created |
+| Joiner workflow on demand | account enabled, user added to group |
+| Leaver workflow on demand | account disabled, removed from groups |
+| Mover workflow (scheduled) | ran for 497 users, 2 tasks each, 0 failed |
+| Joiner workflow (scheduled) | ran on 7 Dec for a test user, 0 failed |
+
+## Known limitations
+
+- **`mail` attribute:** the provisioning log reports `mail` as set, but Graph shows it empty, and Entra lists it as modified on every update. Cause not yet found. The user principal name carries the identity and no workflow depends on `mail`.
+- **Duplicate user principal name:** the UPN comes from the Frappe company email. If it matches an existing Entra account, Entra rejects that user and reports `AzureActiveDirectoryDuplicateUserPrincipalName` in the Provisioning logs after the 202 response. Flask cannot detect this, because it only has the upload permission. Company emails must be unique in Frappe.
+- **Retry logic:** implemented but not yet exercised by a real temporary failure.
+- **Automatic workflow runs:** the Mover ran on the schedule (497 users processed in one run after the bulk load set `department` for the first time, 0 failed). The scheduled Joiner ran on 7 Dec (a Joiner Test user, run type Scheduled, 0 failed). The scheduled Leaver run is still being verified; the Leaver is confirmed on demand. The result goes in the final report.
+- **Lab hosting:** the Flask development server and the Cloudflare quick tunnel are for the lab only. Production needs a WSGI server and fixed hosting, for example Azure App Service with a stable URL.
+- **State reset:** if the duplicate-protection database is deleted, the next delivery of each employee is processed again, which is harmless because Entra matches by `externalId`.
+
+
+## Evidence
+
+Screenshots from the live lab tenant are in `evidence/`.
+
+| File | Shows |
+|---|---|
+| 01, 02 | Provisioning logs: users created through API-driven inbound provisioning (bulk load and single user) |
+| 03 | Update synced from Frappe (job title change) |
+| 04, 05, 06 | Leaver workflow: trigger on `employeeLeaveDateTime`, scope, and tasks |
+| 07 | Leaver run completed (on demand) |
+| 08, 09 | Joiner tasks completed; runs list with a Scheduled run |
+| 10, 11 | Mover run on 497 users (scheduled) and its tasks |
+| 12 | Webhook accepted (202) after rotating the shared secret |
+
+The scheduled Leaver run is being verified separately and will be added.
