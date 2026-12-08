@@ -144,5 +144,7 @@ Screenshots from the live lab tenant are in `evidence/`.
 | 08, 09 | Joiner tasks completed; runs list with a Scheduled run |
 | 10, 11 | Mover run on 497 users (scheduled) and its tasks |
 | 12 | Webhook accepted (202) after rotating the shared secret |
+| 13, 14 | Bulk push dry run (500 active employees selected) and 499 users in Entra |
+| 15 | Frappe webhook on Employee `on_update`, POST JSON to the Flask service |
 
 The scheduled Leaver run is being verified separately and will be added.
