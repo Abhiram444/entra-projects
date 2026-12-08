@@ -1,5 +1,8 @@
 # Project 1: Frappe HR to Microsoft Entra ID Provisioning
 
+![P1 architecture](architecture.png)
+
+
 HR-driven joiner, mover and leaver (JML) automation. Frappe HR is the source of truth. Changes made by HR in Frappe are sent to Microsoft Entra ID through API-driven inbound provisioning (SCIM). Entra Lifecycle Workflows then run the joiner, mover and leaver tasks on the right dates.
 
 ## Architecture
