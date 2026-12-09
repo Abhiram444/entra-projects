@@ -123,13 +123,14 @@ python3 bulk_push.py
 | Leaver workflow on demand | account disabled, removed from groups |
 | Mover workflow (scheduled) | ran for 497 users, 2 tasks each, 0 failed |
 | Joiner workflow (scheduled) | ran on 7 Dec for a test user, 0 failed |
+| Leaver workflow (scheduled) | ran on 8 Dec at 4:53 PM for HR-EMP-00496 (relieving date 7 Dec), 3 of 3 tasks completed, 0 failed; Graph shows `AccountEnabled` False |
 
 ## Known limitations
 
 - **`mail` attribute:** the provisioning log reports `mail` as set, but Graph shows it empty, and Entra lists it as modified on every update. Cause not yet found. The user principal name carries the identity and no workflow depends on `mail`.
 - **Duplicate user principal name:** the UPN comes from the Frappe company email. If it matches an existing Entra account, Entra rejects that user and reports `AzureActiveDirectoryDuplicateUserPrincipalName` in the Provisioning logs after the 202 response. Flask cannot detect this, because it only has the upload permission. Company emails must be unique in Frappe.
 - **Retry logic:** implemented but not yet exercised by a real temporary failure.
-- **Automatic workflow runs:** the Mover ran on the schedule (497 users processed in one run after the bulk load set `department` for the first time, 0 failed). The scheduled Joiner ran on 7 Dec (a Joiner Test user, run type Scheduled, 0 failed). The scheduled Leaver run is still being verified; the Leaver is confirmed on demand. The result goes in the final report.
+- **Automatic workflow runs:** the Mover ran on the schedule (497 users processed in one run after the bulk load set `department` for the first time, 0 failed). The scheduled Joiner ran on 7 Dec (a Joiner Test user, run type Scheduled, 0 failed). The scheduled Leaver ran on 8 Dec at 4:53 PM for HR-EMP-00496 (run type Scheduled, 3 of 3 tasks completed, 0 failed) and Graph confirmed the account disabled. Entra processed a leave date that was already in the past. In that run the remove-from-groups and remove-from-Teams tasks completed with nothing to remove (the user was in no groups or teams), so the run proves the disable; the group removal was proved earlier on demand.
 - **Lab hosting:** the Flask development server and the Cloudflare quick tunnel are for the lab only. Production needs a WSGI server and fixed hosting, for example Azure App Service with a stable URL.
 - **State reset:** if the duplicate-protection database is deleted, the next delivery of each employee is processed again, which is harmless because Entra matches by `externalId`.
 
@@ -149,5 +150,5 @@ Screenshots from the live lab tenant are in `evidence/`.
 | 12 | Webhook accepted (202) after rotating the shared secret |
 | 13, 14 | Bulk push dry run (500 active employees selected) and 499 users in Entra |
 | 15 | Frappe webhook on Employee `on_update`, POST JSON to the Flask service |
+| 16, 17, 18 | Scheduled Leaver run (8 Dec, 4:53 PM): Workflow execution type Scheduled, the run for Imran Patel (3 of 3 tasks), and his completed tasks |
 
-The scheduled Leaver run is being verified separately and will be added.

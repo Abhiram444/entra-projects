@@ -4,7 +4,7 @@ Hands-on Microsoft Entra ID projects, built and tested in my own lab tenant (a l
 
 | Project | Topic | Status |
 |---|---|---|
-| [p1-frappe-hr-entra-provisioning](p1-frappe-hr-entra-provisioning) | HR-driven user lifecycle: Frappe HR to Entra provisioning and Lifecycle Workflows | **Built and tested in lab** (scheduled Leaver run being verified) |
+| [p1-frappe-hr-entra-provisioning](p1-frappe-hr-entra-provisioning) | HR-driven user lifecycle: Frappe HR to Entra provisioning and Lifecycle Workflows | **Built and tested in lab** (Joiner, Mover and Leaver all confirmed on schedule) |
 | [p2-privileged-access-governance](p2-privileged-access-governance) | Privileged roles and access governance | Planned |
 | [p3-identity-posture-report](p3-identity-posture-report) | Identity security posture reporting | Planned |
 | [p4-guest-access-lifecycle](p4-guest-access-lifecycle) | External and guest user lifecycle | Planned |
