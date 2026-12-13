@@ -1,45 +1,125 @@
-# p2-privileged-access-governance
+# P2: Privileged Access Governance (Microsoft Entra)
 
-## Purpose
-Control who holds privileged Entra roles and how they use them. Standing admin access is replaced with time-bound, approved activation (PIM), with two break-glass accounts kept outside Conditional Access, and a review process to remove stale role holders.
+Replace standing admin access with **time-bound, approved role activation**, keep two **break-glass accounts** outside Conditional Access, and **review privileged role holders** so stale access gets removed.
 
-## Status
-In progress (lab, 13 Dec 2026). Stages 1 to 5 are done and evidenced. The two access reviews are created but had not started yet at the time of this commit. Monitoring evidence, the review outcome, the audit script and the removal of Abhi Admin's standing Global Administrator are still to do.
+> **Status: in progress.** Stages 1 to 5 are tested and evidenced. Access reviews are created but had not started yet. Everything in this README is marked as either **tested in the lab** or **proposed for production**.
 
-## Tested in the lab
-Run in the `iam-lab` tenant on 13 Dec 2026, unless stated:
+Environment: personal lab tenant `iam-lab` (Entra ID P2 and ID Governance trial). Work done on 11 to 13 Dec 2026.
 
-- **Starting audit (PIM > Assignments):** Abhi Admin held Global Administrator as permanent active. A stale test account (`pim test`) held Global Administrator as permanent eligible. See `evidence/stage1-audit.md`.
-- **Break-glass accounts:** two cloud-only Global Administrators (BreakGlass 01 and 02), permanent, held in the group `CA-BreakGlass`. That group is excluded from all 10 Conditional Access policies, which are in Report-only mode. A break-glass sign-in succeeded, and the Report only tab lists all 10 policies as not applied. Microsoft's mandatory MFA still asked the break-glass account to register Microsoft Authenticator; a Conditional Access exclusion does not bypass it.
-- **Eligible assignments:** PA Admin 1 as eligible User Administrator and PA Admin 2 as eligible Global Administrator, both from 11 Dec 2026 to 11 Feb 2027.
-- **Role settings:**
-  - Global Administrator: 2 hours maximum, Azure MFA and justification on activation, approval required (PA Approver), no permanent eligible assignments, permanent active allowed (for break-glass).
-  - User Administrator: 4 hours maximum, Azure MFA and justification on activation, no approval, no permanent eligible assignments.
-- **Activation, approval and expiry:** PA Admin 1 activated User Administrator without approval. PA Admin 2 requested Global Administrator, PA Approver approved it, and it became active. Both activations showed an end time 2 hours after activation. Both were then deactivated and the Active tab was empty. The resource audit log shows each step.
-- **Observed behaviour:** two "Process role removal request" attempts show as failed in the audit log. They were made within a few minutes of activation, and the later deactivations succeeded. The likely cause is PIM's minimum time before an activation can be removed; this was not verified.
-- **Access reviews:** one review per role was created (`P2 review - User Administrator`, `P2 review - Global Administrator`), reviewer PA Reviewer, auto apply on, no response = no change. Both showed Not started at the time of this commit, so no review decisions have been made yet.
+---
 
-## Not done yet
-- Review decisions and Apply, then confirm `pim test` is removed.
+## 1. The problem
+
+A typical tenant has admins who hold Global Administrator all day, old test accounts nobody removed, and no safe way in if Conditional Access locks everyone out.
+
+| Risk | What this project does about it |
+|---|---|
+| Standing admin access | Roles are **eligible**; admins activate them for a limited time (PIM) |
+| Weak activation | MFA and a written justification on every activation; Global Administrator also needs approval |
+| Lockout | Two cloud-only **break-glass** Global Administrators excluded from Conditional Access |
+| Stale role holders | **Access reviews** for each privileged role, reviewer decides, results apply automatically |
+| No proof | Audit log and screenshots for each step (`evidence/`) |
+
+## 2. Design
+
+```
+Abhi Admin (owner)                    PA Approver
+      |                                    |
+      | assigns eligible                   | approves Global Administrator
+      v                                    v
+PA Admin 1 --activate--> User Administrator (4 h max, MFA, justification)
+PA Admin 2 --activate--> Global Administrator (2 h max, MFA, justification, approval)
+
+BreakGlass 01 / 02 (permanent Global Administrator, in group CA-BreakGlass)
+      \-- excluded from all 10 Conditional Access policies
+
+PA Reviewer --reviews--> User Administrator and Global Administrator holders
+```
+
+Test identities: PA Admin 1, PA Admin 2, PA Approver, PA Reviewer (cloud-only lab users).
+
+## 3. Role settings (tested)
+
+| Setting | Global Administrator | User Administrator |
+|---|---|---|
+| Maximum activation | 2 hours | 4 hours |
+| On activation | Azure MFA + justification | Azure MFA + justification |
+| Approval | Required (PA Approver) | Not required |
+| Permanent eligible assignment | Not allowed (expires after 1 year) | Not allowed (expires after 1 year) |
+| Permanent active assignment | Allowed (needed for break-glass) | Not allowed (expires after 3 months) |
+
+Evidence: [`stage4-ga-settings.png`](evidence/stage4-ga-settings.png), [`stage4-ua-settings.png`](evidence/stage4-ua-settings.png)
+
+## 4. Progress
+
+| Stage | What | Status | Evidence |
+|---|---|---|---|
+| 1 | Audit privileged assignments before changes | Done | [`stage1-audit.md`](evidence/stage1-audit.md) |
+| 2 | Break-glass accounts and Conditional Access exclusion | Done | [group](evidence/stage2-bg-group.png), [users](evidence/stage2-bg-users.png), [sign-in](evidence/stage2-bg-signin-ca-report-only.png), [10 policies](evidence/ca-exclusions/) |
+| 3 | Eligible assignments for test admins | Done | [`stage3-eligible.png`](evidence/stage3-eligible.png) |
+| 4 | PIM role settings | Done | see section 3 |
+| 5 | Activation, approval and expiry test | Done | [audit log](evidence/stage5-audit.png) |
+| 6 | Access reviews of privileged roles | Created, not started yet | [`status`](evidence/stage6-review-status-not-started.png) |
+| 7 | Monitoring (PIM alerts, break-glass sign-ins) | To do | |
+| 8 | Read-only audit script, final cleanup | To do | |
+
+## 5. What was tested and what happened
+
+**Starting position.** Abhi Admin held Global Administrator permanently. A stale account, `pim test`, was a permanent eligible Global Administrator. Details in [`stage1-audit.md`](evidence/stage1-audit.md).
+
+**Break-glass.** Two cloud-only Global Administrators, kept in the group `CA-BreakGlass`, which is excluded from all 10 Conditional Access policies. A break-glass sign-in succeeded and the Report only tab shows all 10 policies as not applied.
+
+**Activation flow.**
+
+| Test | Result |
+|---|---|
+| PA Admin 1 activates User Administrator | Active in 12 seconds, no approval, ended 2 hours later |
+| PA Admin 2 requests Global Administrator | Sent to approval, PA Approver approved, active a few seconds later, ended 2 hours later |
+| Deactivation | Both roles deactivated, Active tab empty afterwards |
+| Audit trail | Every request, approval and completion is in the PIM resource audit log |
+
+## 6. Findings worth knowing
+
+1. **Microsoft's mandatory MFA applies to break-glass accounts too.** A Conditional Access exclusion does not bypass it. The first break-glass sign-in was interrupted to register an authentication method, and the second attempt succeeded. In production the break-glass accounts should use FIDO2 keys, not an authenticator app.
+2. **Authentication context needs the right method.** Requiring phishing-resistant MFA on activation (policy CA150) needs methods the test admins do not have (they only use Microsoft Authenticator; the block was not tested), so the lab role settings use Azure MFA.
+3. **Permanent active must be allowed on Global Administrator** or the break-glass assignments cannot be created.
+4. **Report-only hides the effect.** With every policy in Report-only mode, the Conditional Access tab shows "Not applicable". The Report only tab is where the per-policy result is visible.
+5. **Failed removal rows in the audit log.** Two "Process role removal request" attempts failed within a few minutes of activation, and later deactivations worked. The likely cause is PIM's minimum time before a role can be deactivated. Not verified.
+
+## 7. Not done yet
+
+- Review decisions and Apply for both access reviews. Expected result: `pim test` removed from Global Administrator eligibility.
 - PIM Alerts and break-glass sign-in log evidence.
-- `Get-PrivilegedRoleAudit.ps1` (read-only audit script): not run yet, so not included.
-- Make Abhi Admin eligible only, and remove his remaining named exclusions from five Conditional Access policies (CA001, CA002, CA004, CA102, CA201).
+- Read-only audit script (`Get-PrivilegedRoleAudit.ps1`).
+- Make Abhi Admin eligible only, and remove his named exclusions from CA001, CA002, CA004, CA102 and CA201.
 
-## Proposed for production (not tested)
-- Break-glass accounts protected with FIDO2 keys stored offline, with sign-in alerts. The lab uses Microsoft Authenticator.
-- PIM activation for Global Administrator through an authentication context that requires phishing-resistant MFA (policy CA150 exists in Report-only, but the lab role setting uses Azure MFA because the test admins only have Authenticator).
-- Log Analytics alert on any break-glass sign-in.
-- Recurring (quarterly) access reviews of privileged roles.
-- Turn Conditional Access policies from Report-only to On after checking their impact.
+## 8. Proposed for production (not tested)
 
-## Needs licensing
-Entra ID P2 for PIM. Entra ID Governance (from the Entra Suite trial in this lab) for access reviews. Conditional Access needs Entra ID P1 or higher.
+- Break-glass accounts with **FIDO2 keys stored offline**, and an alert on every break-glass sign-in.
+- Global Administrator activation through an **authentication context** requiring phishing-resistant MFA.
+- A Log Analytics alert for break-glass sign-ins.
+- Quarterly access reviews of all privileged roles.
+- Move Conditional Access policies from Report-only to On after checking their impact.
 
-## Evidence
-See the `evidence/` folder. Screenshots are cropped to the portal page. Lab tenant account names can still appear in them. `stage5-audit.png` is the PIM resource audit log for the activation tests.
+## 9. Licensing
 
-## How to run
-Nothing to run yet. All steps so far were done in the Entra admin center.
+| Feature | Needs |
+|---|---|
+| Privileged Identity Management | Entra ID P2 |
+| Access reviews | Entra ID Governance (Entra Suite trial in this lab) |
+| Conditional Access | Entra ID P1 or higher |
 
-## Script standards
-Scripts for this project will support `-WhatIf` where they change anything, check the Graph scopes before running, and never print or store secrets.
+## 10. Evidence and repo layout
+
+```
+p2-privileged-access-governance/
+  README.md
+  evidence/
+    stage1-audit.md, stage1-*.png
+    stage2-*.png, stage3-*.png, stage4-*.png, stage5-*.png
+    stage6-review-status-not-started.png
+    ca-exclusions/        (CA001 to CA502: exclusion of CA-BreakGlass)
+  scripts/                (audit script to be added)
+```
+
+Screenshots are cropped to the portal page. Lab tenant account names can still appear in them.
