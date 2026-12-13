@@ -20,23 +20,95 @@ A typical tenant has admins who hold Global Administrator all day, old test acco
 | Stale role holders | **Access reviews** for each privileged role, reviewer decides, results apply automatically |
 | No proof | Audit log and screenshots for each step (`evidence/`) |
 
-## 2. Design
+## 2. What was built, with names
+
+### 2.1 Identities
+
+| Account | Type | Role in the project |
+|---|---|---|
+| Abhi Admin | Owner (permanent Global Administrator for now) | Builds and manages everything; creates the assignments, role settings and reviews |
+| PA Admin 1 | Test admin | Eligible **User Administrator** (11 Dec 2026 to 11 Feb 2027) |
+| PA Admin 2 | Test admin | Eligible **Global Administrator** (11 Dec 2026 to 11 Feb 2027) |
+| PA Approver | Approver | Approves Global Administrator activation requests |
+| PA Reviewer | Reviewer | Decides in the access reviews |
+| BreakGlass 01, BreakGlass 02 | Emergency accounts | Permanent Global Administrator, cloud-only |
+| pim test | Stale test account | Permanent eligible Global Administrator; the account the review should remove |
+
+### 2.2 Group
+
+| Group | Members | Purpose |
+|---|---|---|
+| `CA-BreakGlass` | BreakGlass 01, BreakGlass 02 | One place to exclude emergency accounts from every Conditional Access policy |
+
+### 2.3 Conditional Access policies (all 10 in Report-only mode)
+
+Every policy excludes the group `CA-BreakGlass`. CA001, CA002, CA004, CA102 and CA201 also exclude Abhi Admin by name (to be removed at cleanup). Screenshots: [`evidence/ca-exclusions/`](evidence/ca-exclusions/).
+
+| Policy | What it does |
+|---|---|
+| CA001 Block legacy authentication | Blocks old protocols that cannot do MFA |
+| CA002 Require MFA, all users, all apps | MFA for every sign-in |
+| CA004 Block sign-in from high-risk countries | Location block |
+| CA101 Admins require phishing-resistant MFA | Stronger sign-in for admin roles |
+| CA102 Admins blocked from unmanaged platforms | Admins only from managed devices and platforms |
+| CA150 Privileged role activation requires phishing-resistant MFA | Authentication context for PIM activation |
+| CA201 Require compliant device for sensitive apps | Device compliance |
+| CA301 Guests require MFA | Guest protection |
+| CA501 Admin session limits | Sign-in frequency, no persistent browser |
+| CA502 App-enforced restrictions (Office 365) | Limits in browser sessions |
+
+### 2.4 PIM role settings
+
+Global Administrator and User Administrator, as in section 3.
+
+### 2.5 Access reviews
+
+| Review | Role | Reviewer | Settings |
+|---|---|---|---|
+| P2 review - User Administrator | User Administrator | PA Reviewer | Active and eligible assignments, auto apply on, no response = no change |
+| P2 review - Global Administrator | Global Administrator | PA Reviewer | Same |
+
+One review per role, because PIM allows only one role per review.
+
+## 2A. How everything is connected
 
 ```
-Abhi Admin (owner)                    PA Approver
-      |                                    |
-      | assigns eligible                   | approves Global Administrator
-      v                                    v
-PA Admin 1 --activate--> User Administrator (4 h max, MFA, justification)
-PA Admin 2 --activate--> Global Administrator (2 h max, MFA, justification, approval)
-
-BreakGlass 01 / 02 (permanent Global Administrator, in group CA-BreakGlass)
-      \-- excluded from all 10 Conditional Access policies
-
-PA Reviewer --reviews--> User Administrator and Global Administrator holders
+                 Conditional Access (10 policies, Report-only)
+                 guards every sign-in
+                 excluded: group CA-BreakGlass (BreakGlass 01, 02)
+                              |
+   Abhi Admin ----assigns---> PIM eligible assignments
+                              |
+        PA Admin 1 ----activates----> User Administrator    (4 h, MFA, reason)
+        PA Admin 2 ----activates----> Global Administrator  (2 h, MFA, reason)
+                                          |
+                                  PA Approver approves
+                              |
+                  PIM audit log records every step
+                              |
+   PA Reviewer ----reviews---> P2 review - User Administrator
+                         \---> P2 review - Global Administrator
+                              |
+              approved: keep access / denied (pim test): removed on Apply
 ```
 
-Test identities: PA Admin 1, PA Admin 2, PA Approver, PA Reviewer (cloud-only lab users).
+**Reading it in order**
+1. **Conditional Access** checks every sign-in. `CA-BreakGlass` (BreakGlass 01 and 02) is excluded from all 10 policies, so the emergency accounts can always get in.
+2. **Abhi Admin** gives PA Admin 1 and PA Admin 2 eligible roles in PIM. Nobody gets standing admin power.
+3. When PA Admin 1 needs User Administrator, they activate it with MFA and a reason. It switches off after the time limit.
+4. When PA Admin 2 needs Global Administrator, the same happens, but **PA Approver** must approve first.
+5. Every request, approval and completion is written to the **PIM audit log**. This is the proof in `evidence/stage5-audit.png`.
+6. **PA Reviewer** reviews who holds each role in the two access reviews. Approved holders keep access. Denied holders (`pim test`) are removed when the review is applied.
+
+**Where the pieces touch each other**
+- `CA-BreakGlass` links the break-glass accounts to every Conditional Access policy.
+- PIM role settings link roles to MFA, approval and time limits.
+- The access reviews read the same PIM assignments (active and eligible) that Abhi Admin created.
+- The audit log links to all of them, because each action above leaves an entry.
+
+**Known gaps in the connection (honest)**
+- CA150 is meant to be linked to Global Administrator activation through an authentication context. The lab uses Azure MFA instead, so CA150 is not linked yet.
+- Conditional Access is Report-only, so the break-glass exclusion is in place but has not been tested against a policy that actually blocks.
 
 ## 3. Role settings (tested)
 
