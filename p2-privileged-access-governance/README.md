@@ -73,23 +73,21 @@ One review per role, because PIM allows only one role per review.
 ## 2A. How everything is connected
 
 ```
-                 Conditional Access (10 policies, Report-only)
-                 guards every sign-in
-                 excluded: group CA-BreakGlass (BreakGlass 01, 02)
-                              |
-   Abhi Admin ----assigns---> PIM eligible assignments
-                              |
-        PA Admin 1 ----activates----> User Administrator    (4 h, MFA, reason)
-        PA Admin 2 ----activates----> Global Administrator  (2 h, MFA, reason)
-                                          |
-                                  PA Approver approves
-                              |
-                  PIM audit log records every step
-                              |
-   PA Reviewer ----reviews---> P2 review - User Administrator
-                         \---> P2 review - Global Administrator
-                              |
-              approved: keep access / denied (pim test): removed on Apply
+Conditional Access (10 policies, Report-only)
+  guards every sign-in
+  excludes group CA-BreakGlass (BreakGlass 01, 02)
+
+Abhi Admin --assigns--> PIM eligible roles
+  PA Admin 1 --> User Administrator   (4 h max, MFA, reason)
+  PA Admin 2 --> Global Administrator (2 h max, MFA, reason)
+                   approved by PA Approver
+
+PIM audit log: records every request, approval and expiry
+
+PA Reviewer --reviews--> P2 review - User Administrator
+                         P2 review - Global Administrator
+  approved --> keeps access
+  denied (pim test) --> removed when the review is applied
 ```
 
 **Reading it in order**
@@ -145,8 +143,8 @@ Evidence: [`stage4-ga-settings.png`](evidence/stage4-ga-settings.png), [`stage4-
 
 | Test | Result |
 |---|---|
-| PA Admin 1 activates User Administrator | Active in 12 seconds, no approval, ended 2 hours later |
-| PA Admin 2 requests Global Administrator | Sent to approval, PA Approver approved, active a few seconds later, ended 2 hours later |
+| PA Admin 1 activates User Administrator | Active in 12 seconds, no approval, ended 2 hours after activation (the role allows up to 4) |
+| PA Admin 2 requests Global Administrator | Sent to approval, PA Approver approved, active 11 seconds later, ended 2 hours after activation (the role allows up to 2) |
 | Deactivation | Both roles deactivated, Active tab empty afterwards |
 | Audit trail | Every request, approval and completion is in the PIM resource audit log |
 
@@ -156,11 +154,11 @@ Evidence: [`stage4-ga-settings.png`](evidence/stage4-ga-settings.png), [`stage4-
 2. **Authentication context needs the right method.** Requiring phishing-resistant MFA on activation (policy CA150) needs methods the test admins do not have (they only use Microsoft Authenticator; the block was not tested), so the lab role settings use Azure MFA.
 3. **Permanent active must be allowed on Global Administrator** or the break-glass assignments cannot be created.
 4. **Report-only hides the effect.** With every policy in Report-only mode, the Conditional Access tab shows "Not applicable". The Report only tab is where the per-policy result is visible.
-5. **Failed removal rows in the audit log.** Two "Process role removal request" attempts failed within a few minutes of activation, and later deactivations worked. The likely cause is PIM's minimum time before a role can be deactivated. Not verified.
+5. **Failed removal rows in the audit log are expected PIM behaviour.** Microsoft documents that a role cannot be deactivated within five minutes of activation. The two failed "Process role removal request" attempts were made about 3.5 and 4.5 minutes after activation (11:40 and 11:58). The later deactivations, about 9 and 6 minutes after activation, succeeded.
 
 ## 7. Not done yet
 
-- Review decisions and Apply for both access reviews. Expected result: `pim test` removed from Global Administrator eligibility.
+- Review decisions and Apply for both access reviews. Expected result: `pim test` removed from Global Administrator eligibility, with a screenshot of the completed review and of the audit log entry for the removal.
 - PIM Alerts and break-glass sign-in log evidence.
 - Read-only audit script (`Get-PrivilegedRoleAudit.ps1`).
 - Make Abhi Admin eligible only, and remove his named exclusions from CA001, CA002, CA004, CA102 and CA201.
@@ -177,9 +175,12 @@ Evidence: [`stage4-ga-settings.png`](evidence/stage4-ga-settings.png), [`stage4-
 
 | Feature | Needs |
 |---|---|
-| Privileged Identity Management | Entra ID P2 |
-| Access reviews | Entra ID Governance (Entra Suite trial in this lab) |
+| PIM (eligible roles, approval, activation) | Entra ID P2 or Entra ID Governance |
+| Access reviews of Entra roles in PIM | Entra ID P2 or Entra ID Governance |
+| Reviews of PIM for Groups, inactive-user scope, multi-resource and catalog reviews | Entra ID Governance (or Entra Suite) |
 | Conditional Access | Entra ID P1 or higher |
+
+Users who are assigned to a review, perform reviews, or approve PIM requests also need one of these licences. In this lab the four PA test users were licensed from the Entra Suite trial.
 
 ## 10. Evidence and repo layout
 
