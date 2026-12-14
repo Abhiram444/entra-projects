@@ -1,0 +1,7 @@
+"State","Role","Principal","UPN","Type","Detail","Start","End","Permanent","Flag"
+"Active","Directory Readers","Non-user (service principal or group)","a5b9b1d4-7228-47d5-bd3f-9b9339b0cba3","Other","Assigned",,,"True","Permanent active (not break-glass)"
+"Active","Global Administrator","Abhi Admin","abhi.admin@rabhi060gmail.onmicrosoft.com","User","Assigned",,,"True","Permanent active (not break-glass)"
+"Active","Global Administrator","BreakGlass 01","bg-emergency-01@rabhi060gmail.onmicrosoft.com","User","Assigned","13/12/2026 5:37:22 AM",,"True",""
+"Active","Global Administrator","BreakGlass 02","bg-emergency-02@rabhi060gmail.onmicrosoft.com","User","Assigned","13/12/2026 5:37:25 AM",,"True",""
+"Eligible","Global Administrator","PA Admin 2","pa.admin2@rabhi060gmail.onmicrosoft.com","User","Direct","11/12/2026 5:57:45 PM","11/02/2027 5:57:00 PM","False",""
+"Eligible","User Administrator","PA Admin 1","pa.admin1@rabhi060gmail.onmicrosoft.com","User","Direct","11/12/2026 5:56:58 PM","11/02/2027 5:55:35 PM","False",""

@@ -2,9 +2,9 @@
 
 Replace standing admin access with **time-bound, approved role activation**, keep two **break-glass accounts** outside Conditional Access, and **review privileged role holders** so stale access gets removed.
 
-> **Status: in progress.** Stages 1 to 5 are tested and evidenced. Access reviews are created but had not started yet. Everything in this README is marked as either **tested in the lab** or **proposed for production**.
+> **Status: complete, with one deliberate exception.** All eight stages are done and evidenced. Abhi Admin (the tenant owner) is kept as a permanent Global Administrator by choice, so the tenant does not yet have zero standing admin access. See section 7. Everything in this README is marked as either **tested** or **proposed for production**.
 
-Environment: personal lab tenant `iam-lab` (Entra ID P2 and ID Governance trial). Work done on 11 to 13 Dec 2026.
+Environment: dedicated test tenant `iam-lab` (Entra ID P2 and ID Governance trial). Built and tested 11 to 14 Dec 2026.
 
 ---
 
@@ -18,7 +18,7 @@ A typical tenant has admins who hold Global Administrator all day, old test acco
 | Weak activation | MFA and a written justification on every activation; Global Administrator also needs approval |
 | Lockout | Two cloud-only **break-glass** Global Administrators excluded from Conditional Access |
 | Stale role holders | **Access reviews** for each privileged role, reviewer decides, results apply automatically |
-| No proof | Audit log and screenshots for each step (`evidence/`) |
+| No proof | Audit log, a read-only audit script and screenshots for each step (`evidence/`) |
 
 ## 2. What was built, with names
 
@@ -26,13 +26,13 @@ A typical tenant has admins who hold Global Administrator all day, old test acco
 
 | Account | Type | Role in the project |
 |---|---|---|
-| Abhi Admin | Owner (permanent Global Administrator for now) | Builds and manages everything; creates the assignments, role settings and reviews |
+| Abhi Admin | Owner (permanent Global Administrator, kept by choice, see section 7) | Builds and manages everything; creates the assignments, role settings and reviews |
 | PA Admin 1 | Test admin | Eligible **User Administrator** (11 Dec 2026 to 11 Feb 2027) |
 | PA Admin 2 | Test admin | Eligible **Global Administrator** (11 Dec 2026 to 11 Feb 2027) |
 | PA Approver | Approver | Approves Global Administrator activation requests |
 | PA Reviewer | Reviewer | Decides in the access reviews |
 | BreakGlass 01, BreakGlass 02 | Emergency accounts | Permanent Global Administrator, cloud-only |
-| pim test | Stale test account | Permanent eligible Global Administrator; the account the review should remove |
+| pim test | Stale test account | Was a permanent eligible Global Administrator; **removed by the access review on 14 Dec 2026** |
 
 ### 2.2 Group
 
@@ -42,7 +42,7 @@ A typical tenant has admins who hold Global Administrator all day, old test acco
 
 ### 2.3 Conditional Access policies (all 10 in Report-only mode)
 
-Every policy excludes the group `CA-BreakGlass`. CA001, CA002, CA004, CA102 and CA201 also exclude Abhi Admin by name (to be removed at cleanup). Screenshots: [`evidence/ca-exclusions/`](evidence/ca-exclusions/).
+Every policy excludes the group `CA-BreakGlass`. CA001, CA002, CA004, CA102 and CA201 also exclude Abhi Admin by name, which stays in place while Abhi Admin remains a permanent Global Administrator (section 7). Screenshots: [`evidence/ca-exclusions/`](evidence/ca-exclusions/).
 
 | Policy | What it does |
 |---|---|
@@ -65,10 +65,10 @@ Global Administrator and User Administrator, as in section 3.
 
 | Review | Role | Reviewer | Settings |
 |---|---|---|---|
-| P2 review - User Administrator | User Administrator | PA Reviewer | Active and eligible assignments, auto apply on, no response = no change |
+| P2 review - User Administrator | User Administrator | PA Reviewer | Auto apply on, reason required, no response = no change |
 | P2 review - Global Administrator | Global Administrator | PA Reviewer | Same |
 
-One review per role, because PIM allows only one role per review.
+The reviewer is set in the review form (PIM, Microsoft Entra roles, Access reviews, New, Reviewers: selected user PA Reviewer). One review per role, because PIM allowed one role per review.
 
 ## 2A. How everything is connected
 
@@ -86,26 +86,27 @@ PIM audit log: records every request, approval and expiry
 
 PA Reviewer --reviews--> P2 review - User Administrator
                          P2 review - Global Administrator
-  approved --> keeps access
-  denied (pim test) --> removed when the review is applied
+  denied (pim test) --> removed automatically (auto apply)
+  no decision      --> no change (break-glass stays safe)
 ```
 
 **Reading it in order**
 1. **Conditional Access** checks every sign-in. `CA-BreakGlass` (BreakGlass 01 and 02) is excluded from all 10 policies, so the emergency accounts can always get in.
-2. **Abhi Admin** gives PA Admin 1 and PA Admin 2 eligible roles in PIM. Nobody gets standing admin power.
+2. **Abhi Admin** gives PA Admin 1 and PA Admin 2 eligible roles in PIM. The test admins have no standing admin power.
 3. When PA Admin 1 needs User Administrator, they activate it with MFA and a reason. It switches off after the time limit.
 4. When PA Admin 2 needs Global Administrator, the same happens, but **PA Approver** must approve first.
 5. Every request, approval and completion is written to the **PIM audit log**. This is the proof in `evidence/stage5-audit.png`.
-6. **PA Reviewer** reviews who holds each role in the two access reviews. Approved holders keep access. Denied holders (`pim test`) are removed when the review is applied.
+6. **PA Reviewer** reviews who holds each role (PIM, Review access). A denied holder (`pim test`) is removed automatically when the review is stopped, because auto apply is on.
 
 **Where the pieces touch each other**
 - `CA-BreakGlass` links the break-glass accounts to every Conditional Access policy.
 - PIM role settings link roles to MFA, approval and time limits.
-- The access reviews read the same PIM assignments (active and eligible) that Abhi Admin created.
-- The audit log links to all of them, because each action above leaves an entry.
+- The access reviews read the same PIM assignments that Abhi Admin created.
+- The audit log links to all of them, because each action leaves an entry.
+- `Get-PrivilegedRoleAudit.ps1` reads the same assignments and flags anything permanent.
 
 **Known gaps in the connection (honest)**
-- CA150 is meant to be linked to Global Administrator activation through an authentication context. The lab uses Azure MFA instead, so CA150 is not linked yet.
+- CA150 is meant to be linked to Global Administrator activation through an authentication context. The tenant uses Azure MFA instead, so CA150 is not linked yet.
 - Conditional Access is Report-only, so the break-glass exclusion is in place but has not been tested against a policy that actually blocks.
 
 ## 3. Role settings (tested)
@@ -129,9 +130,10 @@ Evidence: [`stage4-ga-settings.png`](evidence/stage4-ga-settings.png), [`stage4-
 | 3 | Eligible assignments for test admins | Done | [`stage3-eligible.png`](evidence/stage3-eligible.png) |
 | 4 | PIM role settings | Done | see section 3 |
 | 5 | Activation, approval and expiry test | Done | [audit log](evidence/stage5-audit.png) |
-| 6 | Access reviews of privileged roles | Created, not started yet | [`status`](evidence/stage6-review-status-not-started.png) |
-| 7 | Monitoring (PIM alerts, break-glass sign-ins) | To do | |
-| 8 | Read-only audit script, final cleanup | To do | |
+| 6 | Access reviews of privileged roles | Done | [UA review](evidence/stage6-review-ua.png), [GA review](evidence/stage6-review-ga.png), [results](evidence/stage6-review-ga-results.png), [eligible after](evidence/stage6-eligible-after.png), [audit log](evidence/stage6-audit-removal.png) |
+| 7 | Monitoring: PIM alerts | Done (no alerts) | [`stage7-alerts.png`](evidence/stage7-alerts.png) |
+| 8 | Read-only audit script | Done | [`Get-PrivilegedRoleAudit.ps1`](scripts/Get-PrivilegedRoleAudit.ps1), [`role-audit-after-review.csv`](evidence/role-audit-after-review.csv) |
+| 8 | Abhi Admin to eligible only | **Not done, by choice** | section 7 |
 
 ## 5. What was tested and what happened
 
@@ -148,27 +150,48 @@ Evidence: [`stage4-ga-settings.png`](evidence/stage4-ga-settings.png), [`stage4-
 | Deactivation | Both roles deactivated, Active tab empty afterwards |
 | Audit trail | Every request, approval and completion is in the PIM resource audit log |
 
+**Access reviews (14 Dec 2026).** Both reviews started after Microsoft's processing delay (they stayed "Not started" for many hours after the chosen start date). PA Reviewer did the review under PIM, Review access.
+
+| Review | What happened | Result |
+|---|---|---|
+| Global Administrator | PA Reviewer **denied `pim test`**; the review was then stopped by the owner | Apply result: "Successfully removed from membership". `pim test` is gone from Global Administrator eligible assignments ([screenshot](evidence/stage6-eligible-after.png)) |
+| Global Administrator | PA Admin 2, Abhi Admin, BreakGlass 01 and 02 had no decision | No change, as configured. The recommendation for the two break-glass accounts was Deny (no recent sign-in), so "no response = no change" is what protected them |
+| User Administrator | Stopped with no decisions | No change; PA Admin 1 stays eligible |
+
+**Read-only audit script.** `Get-PrivilegedRoleAudit.ps1` lists every active and eligible assignment, flags permanent eligible and permanent active assignments that are not break-glass accounts, and changes nothing. Run on 14 Dec 2026 after the review, it showed:
+
+| Item | Result |
+|---|---|
+| `pim test` | Gone |
+| PA Admin 1, PA Admin 2 | Eligible with end dates, no flag |
+| BreakGlass 01, 02 | Permanent active Global Administrator, not flagged (by design) |
+| Abhi Admin | Flagged: permanent active Global Administrator |
+| Directory Readers | Flagged: permanent active, held by a Microsoft service principal and not a person; expected |
+
 ## 6. Findings worth knowing
 
 1. **Microsoft's mandatory MFA applies to break-glass accounts too.** A Conditional Access exclusion does not bypass it. The first break-glass sign-in was interrupted to register an authentication method, and the second attempt succeeded. In production the break-glass accounts should use FIDO2 keys, not an authenticator app.
-2. **Authentication context needs the right method.** Requiring phishing-resistant MFA on activation (policy CA150) needs methods the test admins do not have (they only use Microsoft Authenticator; the block was not tested), so the lab role settings use Azure MFA.
+2. **Authentication context needs the right method.** Requiring phishing-resistant MFA on activation (policy CA150) needs methods the test admins do not have (they only use Microsoft Authenticator; the block was not tested), so the role settings use Azure MFA.
 3. **Permanent active must be allowed on Global Administrator** or the break-glass assignments cannot be created.
 4. **Report-only hides the effect.** With every policy in Report-only mode, the Conditional Access tab shows "Not applicable". The Report only tab is where the per-policy result is visible.
-5. **Failed removal rows in the audit log are expected PIM behaviour.** Microsoft documents that a role cannot be deactivated within five minutes of activation. The two failed "Process role removal request" attempts were made about 3.5 and 4.5 minutes after activation (11:40 and 11:58). The later deactivations, about 9 and 6 minutes after activation, succeeded.
+5. **Failed removal rows in the audit log are expected PIM behaviour.** Microsoft documents that a role cannot be deactivated within five minutes of activation. The two failed "Process role removal request" attempts on 13 Dec were made about 3.5 and 4.5 minutes after activation. The later deactivations, about 9 and 6 minutes after activation, succeeded. A similar failed "Process role removal request" row sits next to the successful removal of `pim test` on 14 Dec; the removal itself completed.
+6. **With auto apply on, the Apply button stays disabled.** The result applies by itself after the review is stopped or ends.
+7. **Privileged role reviews are done in PIM, not in My Access.** The reviewer finds them under Privileged Identity Management, Review access.
+8. **The recommendation can be wrong for break-glass accounts.** They are recommended for denial because they never sign in. Setting "If reviewers don't respond" to "No change" and approving them explicitly are both needed in production.
+9. **A stopped review cannot be restarted.** Decide every item before stopping, or let the review run to its end date.
 
-## 7. Not done yet
+## 7. Not done, and why
 
-- Review decisions and Apply for both access reviews. Expected result: `pim test` removed from Global Administrator eligibility, with a screenshot of the completed review and of the audit log entry for the removal.
-- PIM Alerts and break-glass sign-in log evidence.
-- Read-only audit script (`Get-PrivilegedRoleAudit.ps1`).
-- Make Abhi Admin eligible only, and remove his named exclusions from CA001, CA002, CA004, CA102 and CA201.
+- **Abhi Admin is still a permanent active Global Administrator.** This was a deliberate choice for the test tenant, because Abhi Admin is the account used to manage the tenant. It means the tenant still has one standing Global Administrator besides the two break-glass accounts, and the audit script flags it. Abhi Admin's named exclusions on CA001, CA002, CA004, CA102 and CA201 stay for the same reason.
+- Only `pim test` was decided in the Global Administrator review; the other items were left undecided and the User Administrator review was stopped with no decisions.
+- No break-glass sign-in alert was built (see section 8).
 
 ## 8. Proposed for production (not tested)
 
-- Break-glass accounts with **FIDO2 keys stored offline**, and an alert on every break-glass sign-in.
+- **Abhi Admin and every human admin eligible only**, with the break-glass accounts as the only permanent Global Administrators.
+- Break-glass accounts with **FIDO2 keys stored offline**, and an alert on every break-glass sign-in (for example a Log Analytics alert).
 - Global Administrator activation through an **authentication context** requiring phishing-resistant MFA.
-- A Log Analytics alert for break-glass sign-ins.
-- Quarterly access reviews of all privileged roles.
+- Quarterly access reviews of all privileged roles, with every item decided and break-glass accounts approved explicitly.
 - Move Conditional Access policies from Report-only to On after checking their impact.
 
 ## 9. Licensing
@@ -180,7 +203,7 @@ Evidence: [`stage4-ga-settings.png`](evidence/stage4-ga-settings.png), [`stage4-
 | Reviews of PIM for Groups, inactive-user scope, multi-resource and catalog reviews | Entra ID Governance (or Entra Suite) |
 | Conditional Access | Entra ID P1 or higher |
 
-Users who are assigned to a review, perform reviews, or approve PIM requests also need one of these licences. In this lab the four PA test users were licensed from the Entra Suite trial.
+Users who are assigned to a review, perform reviews, or approve PIM requests also need one of these licences. In this tenant the four PA test users were licensed from the Entra Suite trial.
 
 ## 10. Evidence and repo layout
 
@@ -190,9 +213,12 @@ p2-privileged-access-governance/
   evidence/
     stage1-audit.md, stage1-*.png
     stage2-*.png, stage3-*.png, stage4-*.png, stage5-*.png
-    stage6-review-status-not-started.png
+    stage6-*.png          (reviews, results, removal, audit log)
+    stage7-alerts.png
+    role-audit-after-review.csv
     ca-exclusions/        (CA001 to CA502: exclusion of CA-BreakGlass)
-  scripts/                (audit script to be added)
+  scripts/
+    Get-PrivilegedRoleAudit.ps1   (read-only)
 ```
 
-Screenshots are cropped to the portal page. Lab tenant account names can still appear in them.
+Screenshots are cropped to the portal page. Tenant account names can still appear in them.
