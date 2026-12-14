@@ -72,23 +72,61 @@ The reviewer is set in the review form (PIM, Microsoft Entra roles, Access revie
 
 ## 2A. How everything is connected
 
+```mermaid
+flowchart TB
+  Abhi["Abhi Admin<br/>owner, permanent Global Administrator"]
+  PA1["PA Admin 1"]
+  PA2["PA Admin 2"]
+  Appr["PA Approver"]
+  Rev["PA Reviewer"]
+  BG["BreakGlass 01 and 02<br/>cloud-only"]
+  Grp["Group CA-BreakGlass"]
+  CA["10 Conditional Access policies<br/>CA001 to CA502, Report-only"]
+  Set["PIM role settings<br/>Global Administrator: 2 h, MFA, reason, approval<br/>User Administrator: 4 h, MFA, reason"]
+  UA["User Administrator role"]
+  GA["Global Administrator role"]
+  Log["PIM audit log"]
+  R1["P2 review - User Administrator"]
+  R2["P2 review - Global Administrator"]
+  Stale["pim test<br/>stale eligible Global Administrator"]
+  Script["Get-PrivilegedRoleAudit.ps1<br/>read-only"]
+
+  Abhi -->|"configures"| Set
+  Set -->|"enforces on"| UA
+  Set -->|"enforces on"| GA
+  PA1 -->|"eligible, activates for max 4 h"| UA
+  PA2 -->|"eligible, requests activation"| Appr
+  Appr -->|"approves, active max 2 h"| GA
+  BG -->|"permanent active"| GA
+  BG -->|"member of"| Grp
+  Grp -.->|"excluded from all"| CA
+  CA -->|"guards sign-ins"| PA1
+  CA --> PA2
+  UA -->|"every activation"| Log
+  GA -->|"every request and approval"| Log
+  Abhi -->|"creates and owns"| R1
+  Abhi --> R2
+  Rev -->|"decides in"| R1
+  Rev --> R2
+  R1 -->|"reviews holders of"| UA
+  R2 -->|"reviews holders of"| GA
+  R2 -->|"denied: removed by auto apply"| Stale
+  Stale -.->|"was eligible for"| GA
+  R2 -.->|"removal recorded"| Log
+  Script -.->|"reads active and eligible"| UA
+  Script -.-> GA
+
+  classDef person fill:#BFE3FF,stroke:#0078D4,color:#3B4A5C
+  classDef role fill:#F3F6FB,stroke:#0078D4,color:#3B4A5C
+  classDef control fill:#E6F4E6,stroke:#107C10,color:#3B4A5C
+  classDef risk fill:#FBE9EA,stroke:#D13438,color:#3B4A5C
+  class Abhi,PA1,PA2,Appr,Rev,BG person
+  class UA,GA role
+  class CA,Grp,Set,Log,R1,R2,Script control
+  class Stale risk
 ```
-Conditional Access (10 policies, Report-only)
-  guards every sign-in
-  excludes group CA-BreakGlass (BreakGlass 01, 02)
 
-Abhi Admin --assigns--> PIM eligible roles
-  PA Admin 1 --> User Administrator   (4 h max, MFA, reason)
-  PA Admin 2 --> Global Administrator (2 h max, MFA, reason)
-                   approved by PA Approver
-
-PIM audit log: records every request, approval and expiry
-
-PA Reviewer --reviews--> P2 review - User Administrator
-                         P2 review - Global Administrator
-  denied (pim test) --> removed automatically (auto apply)
-  no decision      --> no change (break-glass stays safe)
-```
+Solid arrows are actions or enforcement. Dotted arrows are references. Blue boxes are people, green boxes are controls and evidence, the red box is the stale account that the review removed.
 
 **Reading it in order**
 1. **Conditional Access** checks every sign-in. `CA-BreakGlass` (BreakGlass 01 and 02) is excluded from all 10 policies, so the emergency accounts can always get in.
