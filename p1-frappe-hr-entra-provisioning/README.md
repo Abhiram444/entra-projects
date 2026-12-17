@@ -150,7 +150,7 @@ A non-gallery enterprise application, `P1-SAML-test`, was set up for SAML single
 
 Claim change: adding a `Department` claim (source `user.department`) in Attributes & Claims showed up in the next token with the user's department from Frappe, so HR data reaches the application. A claim whose source attribute is empty is dropped from the token; the `emailaddress` claim was missing for the test user, which fits the empty `mail` noted under Known limitations (likely cause, not confirmed).
 
-Not covered yet: group-based access and the certificate-expiry failure.
+Not covered yet: the certificate-expiry failure.
 
 ## Application sign-in test (OIDC)
 
@@ -164,6 +164,20 @@ An app registration, `P1-OIDC-test` (single tenant, one Web redirect URI, one cl
 | App signs in with a wrong client secret | AADSTS7000215 "Invalid client secret provided"; the message warns that the secret value must be sent, not the secret ID. It appears under Service principal sign-ins as a Failure, next to the earlier Success |
 
 Notes: the 50011 row in the sign-in logs appeared a few minutes after the error page, so a missing row may only be a delay. An expired secret gives AADSTS7000222 instead (not tested). The test user was outside the Conditional Access scope, so the sign-in was single-factor.
+
+## Group-based access test
+
+The OIDC app `P1-OIDC-test` has Assignment required set to Yes and access is given through the security group `P1-App-Access` (assigned membership). Tested with the same sign-in URL each time.
+
+| Check | Result |
+|---|---|
+| User in the group | sign-in succeeded and the code was returned to the redirect URI |
+| User not in the group | AADSTS50105 (blocked, not a member of a group with access) |
+| Same user removed from the group (about 3 minutes later, new sign-in) | AADSTS50105 |
+
+Notes:
+- Removing a user from the group stops new sign-ins. A token the user already holds stays valid until it expires, so a leaver also needs the account disabled and sessions revoked.
+- The group and both test apps each have one owner (the lab admin). In a real tenant, a second owner is needed, because the Leaver workflow disables a leaver but does not name a replacement owner for the groups and apps they owned.
 
 ## Evidence
 
@@ -187,4 +201,6 @@ Screenshots from the live lab tenant are in `evidence/`.
 | 25 | OIDC: sign-in returns the authorization code and state to the redirect URI (code blurred) |
 | 26, 27 | OIDC: redirect URI mismatch, AADSTS50011 page and the sign-in log entry |
 | 28, 29 | OIDC: client credentials with a valid and an invalid secret (AADSTS7000215) and the Service principal sign-ins log |
+| 30, 31, 32 | Group access: member signs in (code blurred), non-member blocked, removed member blocked (AADSTS50105) |
+| 33, 34, 35 | Owners of the group `P1-App-Access` and of the two test apps |
 
