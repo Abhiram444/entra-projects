@@ -3,22 +3,29 @@
 ![P1 architecture](architecture.png)
 
 
-HR-driven joiner, mover and leaver (JML) automation. Frappe HR is the source of truth. Changes made by HR in Frappe are sent to Microsoft Entra ID through API-driven inbound provisioning (SCIM). Entra Lifecycle Workflows then run the joiner, mover and leaver tasks on the right dates.
+HR-driven joiner, mover and leaver (JML) automation, plus application sign-in tests on the same Entra users.
+
+- **Account lifecycle:** Frappe HR is the source of truth. Changes made by HR in Frappe are sent to Microsoft Entra ID through API-driven inbound provisioning (SCIM). Entra Lifecycle Workflows then run the joiner, mover and leaver tasks on the right dates.
+- **Application access (SSO):** two test apps, one SAML and one OpenID Connect (OIDC), show what Entra sends to an app, who is allowed in (assignment and group), and how each failure shows up in the sign-in logs.
 
 ## Architecture
 
-```
-Frappe HR (Employee doc event: on_update)
-   │  Webhook (POST, custom secret header)
-   ▼
-Flask service  ──►  fetch authoritative record from Frappe API
-   │                transform to SCIM User
-   │                OAuth 2.0 client credentials token
-   ▼
-Entra API-driven inbound provisioning  (/bulkUpload, SCIM BulkRequest, HTTP 202)
-   ▼
-Entra ID user object  ──►  Lifecycle Workflows (Joiner / Mover / Leaver)
-```
+The diagram has two parts. The top part (Frappe HR to the workflows) is the account lifecycle. The bottom part (below "SSO extension") is application sign-in. Both start from the same box, **Microsoft Entra ID users**.
+
+**Account lifecycle (top of the diagram)**
+
+1. HR saves an Employee in **Frappe HR**. The `on_update` webhook sends only the employee ID, with a secret header, through the **Cloudflare quick tunnel** (lab only).
+2. The **Flask service** (`app.py`) checks the secret, re-reads the full record from Frappe, and turns it into a SCIM user. It writes to the **local state files** (log, duplicate check, failed events).
+3. Flask gets an Entra token (client credentials) and sends the user to the **Entra provisioning API** (`/bulkUpload`, HTTP 202). `bulk_push.py` uses the same API to load many employees at once.
+4. Entra creates or updates the user in **Microsoft Entra ID users**, matched on `externalId`.
+5. **Lifecycle Workflows** run the **Joiner** (hire date), **Mover** (department change) and **Leaver** (leave date) tasks.
+
+**Application sign-in (bottom of the diagram)**
+
+6. A user from Entra ID users signs in to a test app. Entra checks whether the user is allowed in (**Assignment required = Yes**).
+7. **P1-OIDC-Test (OIDC):** access comes through the security group **P1-App-Access**. A member gets a code at the redirect URI. A non-member, or a member who was removed, is blocked.
+8. **P1-SAML-test (SAML):** users are assigned directly. An assigned user gets a signed assertion at the Reply URL. An unassigned user is blocked.
+9. Every block or error is recorded in the **Sign-in logs** with an `AADSTS` code (dashed lines in the diagram).
 
 - The webhook only carries the employee ID. Flask always re-reads the full record from Frappe, so a late or repeated event can never overwrite newer data.
 - Flask authenticates to Entra as an app (client credentials flow, no signed-in user) using the `SynchronizationData-User.Upload` application permission.
@@ -135,6 +142,18 @@ python3 bulk_push.py
 - **State reset:** if the duplicate-protection database is deleted, the next delivery of each employee is processed again, which is harmless because Entra matches by `externalId`.
 
 
+## SSO extension: summary
+
+| App | Protocol | What Entra returns | Who may sign in | Tested (details in the sections below) |
+|---|---|---|---|---|
+| `P1-SAML-test` | SAML | signed assertion posted to the Reply URL | users assigned directly, Assignment required = Yes | assigned user signs in, unassigned user blocked (AADSTS50105), claim change, signing certificate rotation |
+| `P1-OIDC-Test` | OpenID Connect (OAuth 2.0) | one-time code at the redirect URI | members of the group `P1-App-Access`, Assignment required = Yes | member signs in, non-member and removed member blocked (AADSTS50105), wrong redirect URI (AADSTS50011), valid and invalid client secret (AADSTS7000215) |
+
+What this shows:
+- HR data reaches the application: a `Department` claim set from Frappe appeared in the SAML token.
+- Access follows the group: adding or removing a user in `P1-App-Access` changes who can start a new sign-in.
+- Each failure can be found in the sign-in logs by its error code. The SSO troubleshooting drill at the end of the SAML section lists the cause and fix for each.
+
 ## Application sign-in test (SAML)
 
 A non-gallery enterprise application, `P1-SAML-test`, was set up for SAML single sign-on to check what Entra sends to an application and how an access failure shows up in the sign-in logs. There was no real service provider, so Entra posted the signed assertion to a request-catcher address set as the Reply URL, and the token was decoded from the posted form value.
@@ -163,7 +182,7 @@ Certificate rotation was done on `P1-SAML-test`: a new certificate was added (In
 
 ## Application sign-in test (OIDC)
 
-An app registration, `P1-OIDC-test` (single tenant, one Web redirect URI, one client secret), was used to check the OpenID Connect authorization code flow and two common failures.
+An app registration, `P1-OIDC-Test` (single tenant, one Web redirect URI, one client secret), was used to check the OpenID Connect authorization code flow and two common failures.
 
 | Check | Result |
 |---|---|
@@ -176,7 +195,7 @@ Notes: the 50011 row in the sign-in logs appeared a few minutes after the error 
 
 ## Group-based access test
 
-The OIDC app `P1-OIDC-test` has Assignment required set to Yes and access is given through the security group `P1-App-Access` (assigned membership). Tested with the same sign-in URL each time.
+The OIDC app `P1-OIDC-Test` has Assignment required set to Yes and access is given through the security group `P1-App-Access` (assigned membership). Tested with the same sign-in URL each time.
 
 | Check | Result |
 |---|---|
