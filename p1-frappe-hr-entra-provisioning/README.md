@@ -150,7 +150,16 @@ A non-gallery enterprise application, `P1-SAML-test`, was set up for SAML single
 
 Claim change: adding a `Department` claim (source `user.department`) in Attributes & Claims showed up in the next token with the user's department from Frappe, so HR data reaches the application. A claim whose source attribute is empty is dropped from the token; the `emailaddress` claim was missing for the test user, which fits the empty `mail` noted under Known limitations (likely cause, not confirmed).
 
-Not covered yet: the certificate-expiry failure.
+### SSO troubleshooting drill
+
+| Failure | What the user sees | Where it shows in Entra | Fix |
+|---|---|---|---|
+| Reply URL mismatch | AADSTS50011 error page | Sign-in log row with error 50011 (tested, evidence 26, 27) | Make the app's Reply URL match the one in Entra |
+| User not assigned | AADSTS50105 error page | Sign-in log row with error 50105 (tested, evidence 23, 24, 31, 32) | Assign the user or a group, or turn off Assignment required |
+| Changed or missing claim | Login works but the app gets the wrong or no value | Not an error; the token content differs (tested: `Department` added, `emailaddress` dropped when `mail` was empty) | Fix the claim mapping or the source attribute |
+| New signing certificate | Every login fails at the app (signature validation failed) | Entra's sign-in log still shows Success, because the failure is at the app | Upload the new certificate or metadata to the app |
+
+Certificate rotation was done on `P1-SAML-test`: a new certificate was added (Inactive), then made Active (evidence 36 to 38). There was no real application checking signatures, so the app-side failure in the last row is the known behaviour and was not reproduced here. In real life: add the new certificate as Inactive, update the app, then make it Active.
 
 ## Application sign-in test (OIDC)
 
@@ -203,4 +212,5 @@ Screenshots from the live lab tenant are in `evidence/`.
 | 28, 29 | OIDC: client credentials with a valid and an invalid secret (AADSTS7000215) and the Service principal sign-ins log |
 | 30, 31, 32 | Group access: member signs in (code blurred), non-member blocked, removed member blocked (AADSTS50105) |
 | 33, 34, 35 | Owners of the group `P1-App-Access` and of the two test apps |
+| 36, 37, 38 | SAML signing certificate: original Active, new certificate added as Inactive, new certificate made Active (thumbprints blurred) |
 
