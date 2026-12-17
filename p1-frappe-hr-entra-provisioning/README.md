@@ -135,6 +135,21 @@ python3 bulk_push.py
 - **State reset:** if the duplicate-protection database is deleted, the next delivery of each employee is processed again, which is harmless because Entra matches by `externalId`.
 
 
+## Application sign-in test (SAML)
+
+A non-gallery enterprise application, `P1-SAML-test`, was set up for SAML single sign-on to check what Entra sends to an application and how an access failure shows up in the sign-in logs. There was no real service provider, so Entra posted the signed assertion to a request-catcher address set as the Reply URL, and the token was decoded from the posted form value.
+
+| Check | Result |
+|---|---|
+| Identifier and Reply URL in the token | Audience equals the Identifier; Recipient and Destination equal the Reply URL |
+| Issuer and NameID | Entra tenant issuer; NameID is the user principal name in email format |
+| Token lifetime | valid from 5 minutes before issue to 1 hour after |
+| Assignment required = Yes, user assigned | sign-in succeeded and the token was delivered |
+| Assignment required = Yes, user removed | AADSTS50105 shown to the user; sign-in log error code 50105, reason "not a direct member of a group with access"; the log's additional details name the fix (assign the user) |
+| Global Administrator, not assigned | still signed in with Assignment required = Yes, so access tests need a normal user |
+
+Not covered yet: claim changes and the OIDC redirect URI and secret failures.
+
 ## Evidence
 
 Screenshots from the live lab tenant are in `evidence/`.
@@ -151,4 +166,7 @@ Screenshots from the live lab tenant are in `evidence/`.
 | 13, 14 | Bulk push dry run (500 active employees selected) and 499 users in Entra |
 | 15 | Frappe webhook on Employee `on_update`, POST JSON to the Flask service |
 | 16, 17, 18 | Scheduled Leaver run (8 Dec, 4:53 PM): Workflow execution type Scheduled, the run for Imran Patel (3 of 3 tasks), and his completed tasks |
+| 19, 20 | SAML test app: user assigned; Properties with Assignment required set to Yes (IDs blurred) |
+| 21, 22 | SAML token delivered to the Reply URL for an assigned user (IP address, IDs and token body blurred) |
+| 23, 24 | Unassigned user blocked with AADSTS50105, and the matching sign-in log entry (error code 50105) |
 
