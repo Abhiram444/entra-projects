@@ -148,7 +148,9 @@ A non-gallery enterprise application, `P1-SAML-test`, was set up for SAML single
 | Assignment required = Yes, user removed | AADSTS50105 shown to the user; sign-in log error code 50105, reason "not a direct member of a group with access"; the log's additional details name the fix (assign the user) |
 | Global Administrator, not assigned | still signed in with Assignment required = Yes, so access tests need a normal user |
 
-Not covered yet: claim changes and the OIDC redirect URI and secret failures.
+Claim change: adding a `Department` claim (source `user.department`) in Attributes & Claims showed up in the next token with the user's department from Frappe, so HR data reaches the application. A claim whose source attribute is empty is dropped from the token; the `emailaddress` claim was missing for the test user, which fits the empty `mail` noted under Known limitations (likely cause, not confirmed).
+
+Not covered yet: the OIDC redirect URI and secret failures.
 
 ## Evidence
 
