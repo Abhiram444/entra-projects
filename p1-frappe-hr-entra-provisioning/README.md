@@ -150,7 +150,20 @@ A non-gallery enterprise application, `P1-SAML-test`, was set up for SAML single
 
 Claim change: adding a `Department` claim (source `user.department`) in Attributes & Claims showed up in the next token with the user's department from Frappe, so HR data reaches the application. A claim whose source attribute is empty is dropped from the token; the `emailaddress` claim was missing for the test user, which fits the empty `mail` noted under Known limitations (likely cause, not confirmed).
 
-Not covered yet: the OIDC redirect URI and secret failures.
+Not covered yet: group-based access and the certificate-expiry failure.
+
+## Application sign-in test (OIDC)
+
+An app registration, `P1-OIDC-test` (single tenant, one Web redirect URI, one client secret), was used to check the OpenID Connect authorization code flow and two common failures.
+
+| Check | Result |
+|---|---|
+| Sign-in with the registered redirect URI | Entra signed the user in and returned a one-time `code` and the same `state` to the redirect URI |
+| Redirect URI changed to one that is not registered | AADSTS50011 shown to the user; the sign-in log has error code 50011 with the failure reason. The fix is to send the registered URI, or add the new one to the app registration |
+| App signs in as itself with the correct client secret | access token issued, valid for about an hour (client credentials flow) |
+| App signs in with a wrong client secret | AADSTS7000215 "Invalid client secret provided"; the message warns that the secret value must be sent, not the secret ID. It appears under Service principal sign-ins as a Failure, next to the earlier Success |
+
+Notes: the 50011 row in the sign-in logs appeared a few minutes after the error page, so a missing row may only be a delay. An expired secret gives AADSTS7000222 instead (not tested). The test user was outside the Conditional Access scope, so the sign-in was single-factor.
 
 ## Evidence
 
@@ -171,4 +184,7 @@ Screenshots from the live lab tenant are in `evidence/`.
 | 19, 20 | SAML test app: user assigned; Properties with Assignment required set to Yes (IDs blurred) |
 | 21, 22 | SAML token delivered to the Reply URL for an assigned user (IP address, IDs and token body blurred) |
 | 23, 24 | Unassigned user blocked with AADSTS50105, and the matching sign-in log entry (error code 50105) |
+| 25 | OIDC: sign-in returns the authorization code and state to the redirect URI (code blurred) |
+| 26, 27 | OIDC: redirect URI mismatch, AADSTS50011 page and the sign-in log entry |
+| 28, 29 | OIDC: client credentials with a valid and an invalid secret (AADSTS7000215) and the Service principal sign-ins log |
 
