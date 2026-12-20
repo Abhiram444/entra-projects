@@ -1,77 +1,216 @@
-# P3: Non-human identity governance (apps, workloads and AI agents)
+# P3: Non-human Identity Governance (Microsoft Entra)
 
-## Purpose
-People get joiner, mover and leaver processes. Apps, pipelines and AI agents usually don't, and that is where forgotten secrets, broad permissions and ownerless identities pile up. This project reviews the non-human identities in the lab tenant, fixes what it finds, and sets up the same controls for workload identity and AI agent identity.
+Find the **apps, pipelines and AI agents** in a tenant, give each one an **owner**, remove the access it should not have, and set up the same controls for **workload identity** and **AI agent identity**.
 
-Everything here was done in the Entra admin portal. No scripts.
+> **Status: complete.** All three parts (3A, 3B, 3C) were done in the Entra admin portal on 20 Dec 2026. **No scripts.** Everything in this README is marked as either **tested** (I did it and have a screenshot) or **proposed for production** (not tested).
 
-## Status
-Built and documented on 20 Dec 2026. Three parts:
+Environment: dedicated test tenant `iam-lab` (Entra ID P2 and ID Governance trial).
 
-| Part | Scope | Result |
+---
+
+## 1. The problem
+
+People have joiner, mover and leaver processes. Apps and agents usually don't. They get created, someone puts a secret in a config file, and years later nobody knows who owns them or what they can reach.
+
+| Risk | What this project does about it |
+|---|---|
+| App with no owner | Every app gets **two owners**, so someone is always accountable |
+| Secret or certificate that expires or sits forgotten | **Credential expiry register**; one secret rotated safely |
+| Permission wider than the app needs | Reviewed all permissions; removed the broad ones from a test app |
+| Secrets stored in pipelines | **Federated credential** for GitHub Actions: no secret to leak |
+| Sign-in failures nobody looks at | Reviewed one month of service principal sign-ins and explained each failure |
+| AI agent with no human accountable | Agent blueprint with a separate **owner** and **sponsor**, and a tested sponsor transfer |
+
+## 2. Key terms
+
+| Term | Meaning |
+|---|---|
+| **App registration** | The blueprint of an app. It holds the credentials and the permissions the app asks for |
+| **Enterprise application** | The copy of that app inside the tenant (the service principal). It holds consent and sign-in logs |
+| **Owner** | A person who can change the app |
+| **Federated credential** | A trust rule: "accept a token from this GitHub repository and branch". No secret is stored |
+| **Agent blueprint** | The parent object for AI agents. Credentials and permissions are set here, agent identities are created from it |
+| **Sponsor (agents)** | The person accountable for the agent in business terms. Different from the owner, who makes the technical changes |
+
+## 3. How the three parts connect
+
+```mermaid
+flowchart TB
+  subgraph A["3A - Application identity"]
+    direction LR
+    Apps["11 app registrations"]
+    Rev["Review: owner, credential,<br/>permissions, last sign-in"]
+    Fix["Fixes: owners, rotation,<br/>permission and consent removal"]
+    Apps --> Rev --> Fix
+  end
+
+  subgraph B["3B - Workload identity"]
+    direction LR
+    GH["GitHub repository<br/>and branch main"]
+    FC["Federated credential<br/>on a test app"]
+    SI["Service principal<br/>sign-in review"]
+    GH -->|"trusted by"| FC
+    FC -.->|"no secret stored"| SI
+  end
+
+  subgraph C["3C - AI agent identity"]
+    direction LR
+    BP["Agent blueprint"]
+    OS["Owner and sponsor<br/>(different people)"]
+    Tr["Sponsor transfer<br/>blueprint tab + principal tab"]
+    BP --> OS --> Tr
+  end
+
+  A --> B --> C
+```
+
+---
+
+## 4. 3A: Application identity
+
+**What I did (tested).** Opened every app registration and recorded owner, credential, permissions, last sign-in and whether an enterprise app exists. Full table in [01 Application inventory](evidence/01-application-inventory.md).
+
+### Findings and fixes
+
+| Finding | Fix | Result |
 |---|---|---|
-| 3A | Application identity | Reviewed 11 app registrations, fixed four findings, wrote the reports |
-| 3B | Workload identity | Federated credential configured, sign-in logs reviewed |
-| 3C | AI agent identity | Agent blueprint built, sponsor transfer tested, governance documents written |
+| 8 of 11 apps had **no owner** | Added an owner to each, and a second owner on 9 apps | Done |
+| `P3-Expiring-Test` secret ends 31 Dec 2026 | **Rotated:** new secret added, app switched, old secret deleted | Done |
+| `P3-WideAccess-Test` held `Directory.Read.All` with admin consent | Removed the permission, then **revoked the consent** | Done |
+| `sailpoint-lab-connector` is an **orphan** (no enterprise app) and asks for 2 permissions that can never be granted | Removed the 2 permissions | Done; registration kept |
+| `ConnectSync` certificate **expired** in August, no sign-in since | Not changed | In the risk report |
+| `iam-lab-automation` has **7 broad read permissions** | Not changed | In the risk report |
 
-## Tested in the lab (20 Dec 2026)
+I left the last two alone on purpose. Both are real apps from earlier projects, so they are recommendations, not edits.
 
-**3A, application identity**
-- Reviewed all 11 app registrations: credentials, permissions, owners, last sign-in, and whether an enterprise app exists.
-- Main findings: one certificate expired in August with no sign-in since, one test app held a broad directory permission, eight of the eleven apps had no owner, one registration was an orphan with no enterprise app, and one app has seven broad read permissions.
-- Fixed: added owners to nine apps, rotated an expiring secret (new secret added, switched, old one deleted), removed a broad permission from a test app, and removed two permissions that had never been granted.
-- **Finding from the fixes:** removing a permission from an app registration does **not** remove consent that was already granted. It kept showing as granted until I revoked it separately on the enterprise app.
-- Not changed, on purpose: the expired certificate and the seven permissions on the automation app. These are in the risk report as recommendations.
+### Evidence
 
-**3B, workload identity**
-- Created an app with no permissions and added a federated credential for GitHub Actions, tied to one repository and the `main` branch by their numeric IDs.
-- Added a second credential for a wrong branch to see what happens. The portal accepted it with no error, so a wrong subject only fails later at token exchange. Deleted afterwards.
-- Reviewed one month of service principal sign-ins. Three apps signed in. Two failures (6 Dec and 17 Dec) were both error 7000215, an invalid client secret, caused by a wrong secret value and not by an attack.
+**Owners.** One app before and after:
 
-**3C, AI agent identity**
-- Created an agent blueprint with a separate owner and sponsor. It has no credentials. It holds one built-in permission, `AgentIdentity.CreateAsManager`, which I had not expected.
-- Transferred the sponsor, adding the new one before removing the old one. The transfer has **two tabs** (blueprint and blueprint principal) and both need changing.
-- Looked at Conditional Access and Lifecycle Workflows for agents. Neither was built (see Needs licensing).
+| Before | After |
+|---|---|
+| ![iam-lab-automation before](evidence/owners-iam-lab-automation-before.png) | ![iam-lab-automation after](evidence/owners-iam-lab-automation-after.png) |
 
-## Proposed for production (not tested)
-- A real GitHub Actions run to prove the federated credential accepts `main` and refuses other branches.
-- Alerts on repeated failed sign-ins, long-silent apps that suddenly sign in, and new locations, using Log Analytics or Sentinel.
+**Secret rotation.** The old and new secret exist together, then the old one is deleted:
+
+| Before | Both exist | After |
+|---|---|---|
+| ![before rotation](evidence/credentials-p3-expiring-before-rotation.png) | ![both credentials](evidence/credentials-p3-expiring-both-credentials.png) | ![after rotation](evidence/credentials-p3-expiring-after-rotation.png) |
+
+**Permission and consent.** Removing a permission from the registration did not remove the consent. It still showed as granted until I revoked it on the enterprise app:
+
+| Before | Removed, still granted | After revoke |
+|---|---|---|
+| ![before](evidence/permissions-p3-wideaccess-before.png) | ![still granted](evidence/permissions-p3-wideaccess-removed-but-still-granted.png) | ![after revoke](evidence/permissions-p3-wideaccess-after-revoke.png) |
+
+**After all fixes.** The Owned applications list shows 9 apps:
+
+![Owned applications after fixes](evidence/app-registrations-owned-after-fixes.png)
+
+Reports: [02 Credential expiry register](evidence/02-credential-expiry-register.md), [03 Risk assessment](evidence/03-risk-assessment.md), [04 Compromise report (draft)](evidence/04-compromise-report.md).
+
+---
+
+## 5. 3B: Workload identity
+
+**Why.** A GitHub Actions pipeline that deploys to Azure normally needs a secret stored in GitHub. If the secret leaks, so does the access. A federated credential removes the secret: Entra trusts a token from one repository and one branch.
+
+**What I did (tested).**
+1. Created an app with no permissions.
+2. Added a federated credential for GitHub Actions, tied to one repository and the `main` branch. The portal asks for the organization and repository by their **numeric IDs**, not only their names.
+3. Added a second credential with a **wrong branch** to see what happens. The portal **saved it with no error**, so a wrong setting only fails later at token exchange. I deleted it.
+
+| Saved credential (`main`) | Wrong branch saved with no error |
+|---|---|
+| ![saved federated credential](evidence/federated-credential-p3-github-main-saved.png) | ![wrong branch saved](evidence/federated-credential-two-saved-wrong-branch-no-error.png) |
+
+### Sign-in review (tested, one month of service principal sign-ins)
+
+![Service principal sign-ins, 1 month](evidence/signins-service-principal-1-month.png)
+
+- Only **3 apps** signed in: `P1-OIDC-Test` (secret), `FrappeHR-Uploader` (secret) and `iam-lab-automation` (certificate).
+- **Two failures, both error 7000215 (invalid client secret):** 6 Dec on `FrappeHR-Uploader` and 17 Dec on `P1-OIDC-Test`. A wrong secret value is the cause (a common mistake is pasting the secret ID instead of the value). On 6 Dec there were three retries and then a success about five minutes later; on 17 Dec a success was followed by one failure. Both look like developer mistakes, not attacks.
+- **What I would alert on:** repeated failures from one app, an app that was silent for weeks and suddenly signs in, and a new location for a service principal.
+
+**Not tested:** a real GitHub Actions run. The credential is configured, but I did not prove it accepts `main` and refuses other branches.
+
+Reports: [05 Workload identity review](evidence/05-workload-identity-review.md), [06 Managed identity decision note](evidence/06-managed-identity-decision-note.md) (decision only, nothing built).
+
+---
+
+## 6. 3C: AI agent identity
+
+**Why.** An AI agent acts on its own, so it needs an identity like any other. Without a named human behind it, nobody is accountable when it misbehaves, and nobody inherits it when its owner leaves.
+
+**What I did (tested).**
+1. Created an **agent blueprint** with owner Abhi Admin and sponsor Anil Verma, deliberately different people.
+2. Checked credentials: **none**. Checked permissions: one **built-in** permission, `AgentIdentity.CreateAsManager`, which I had not expected.
+3. **Transferred the sponsor** from Anil Verma to Divya Shetty: add the new one first, then remove the old one. Creating a blueprint makes **two objects** (the blueprint and the blueprint principal), each with its own sponsor tab, so the transfer has **two tabs** to change.
+
+| Owner and sponsor | Credentials: none | Built-in permission |
+|---|---|---|
+| ![owner and sponsor](evidence/agent-blueprint-owner-and-sponsor.png) | ![no credentials](evidence/agent-blueprint-credentials-none.png) | ![granted permissions](evidence/agent-blueprint-granted-permissions.png) |
+
+| Sponsor after transfer (blueprint) | Sponsor after transfer (principal) | Audit log of the transfer |
+|---|---|---|
+| ![blueprint sponsor](evidence/agent-blueprint-sponsor-after-transfer.png) | ![principal sponsor](evidence/agent-blueprint-principal-sponsor-after-transfer.png) | ![transfer audit log](evidence/agent-blueprint-sponsor-transfer-audit-log.png) |
+
+### Seen but not built
+
+- **Conditional Access:** the policy form offers an **All agent resources** target. I did not build a policy, because with no agent identity there is nothing to evaluate. ![CA option](evidence/conditional-access-agent-resources-option.png)
+- **Lifecycle Workflows:** 16 templates, **none for agents**. The only sponsor-related one is for guests. ![templates](evidence/lifecycle-workflow-templates-agents-zero.png)
+
+Reports: [07 Agent governance record](evidence/07-agent-governance-record.md), [08 Agent risk assessment](evidence/08-agent-risk-assessment.md), [09 Agent scenarios](evidence/09-agent-scenarios.md), [10 Sponsor transfer runbook](evidence/10-sponsor-transfer-runbook.md), [11 Agent retirement runbook](evidence/11-agent-retirement-runbook.md) (written, never run), [12 Architecture and governance standard](evidence/12-agent-architecture-and-governance-standard.md).
+
+---
+
+## 7. What I learned
+
+1. **Removing a permission does not remove its consent.** The registration and the enterprise app are separate. Revoke consent on the enterprise app.
+2. **A wrong federated credential saves without error.** It only fails when the pipeline tries to sign in, so test it with a real run.
+3. **A new agent blueprint already holds a permission.** Check granted permissions right after creating one.
+4. **Sponsor transfer is two tabs, not one.** Missing the principal tab leaves the old sponsor in place.
+5. **An error like 7000215 is usually a developer mistake.** The pattern (retries, then success) tells you whether it is an attack.
+6. **Deleting the registration is the clean delete.** It removes the enterprise app too. Deleting only the enterprise app leaves the registration behind.
+
+## 8. Not done, and why
+
+| Item | Why |
+|---|---|
+| Real GitHub Actions run | Configured only. Needs a workflow file and a repo run |
+| Fix `ConnectSync` certificate and `iam-lab-automation` permissions | Real apps from earlier projects; left as recommendations |
+| Conditional Access and Lifecycle Workflow for agents | No agent identity to test on, and no agent template exists |
+| Managed identity | Needs an Azure subscription, which is deleted on 3 Jan 2027. Decision note only |
+
+## 9. Proposed for production (not tested)
+
+- Alerts on failed or unusual service principal sign-ins, using Log Analytics or Sentinel.
 - Creating an agent identity from the blueprint and checking its sign-in logs.
-- Conditional Access for agent identities, and an automatic sponsor hand-over.
+- Conditional Access for agent identities, and an automatic sponsor hand-over when a sponsor leaves.
 - Moving the remaining secret-based apps to certificates or federated credentials.
-- The retirement runbook for agents (written, never run).
+- Running the agent retirement runbook on a real agent.
 
-## Needs licensing
-- **Conditional Access for agents:** the policy form offers an **All agent resources** target. I did not build a policy, because with no agent identity there is nothing for it to evaluate.
-- **Lifecycle Workflows:** 16 templates, none under Agents. The only sponsor-related one is for guests. An agent sponsor workflow would need to be built from scratch, and I did not.
-- **Log Analytics, Sentinel and a managed identity** need an Azure subscription. The lab subscription is deleted on 3 Jan 2027, so the managed identity is a decision note only.
+## 10. Licensing
 
-## Documents
-All in [`evidence/`](evidence), together with the screenshots.
+- **Conditional Access for agents** and **Lifecycle Workflows** are available here through the Entra Suite trial, which ends about 4 Jan 2027.
+- **Log Analytics, Sentinel and managed identities** need an Azure subscription.
 
-| # | Document | Part |
-|---|---|---|
-| 01 | [Application inventory](evidence/01-application-inventory.md) | 3A |
-| 02 | [Credential expiry register](evidence/02-credential-expiry-register.md) | 3A |
-| 03 | [Risk assessment](evidence/03-risk-assessment.md) | 3A |
-| 04 | [Compromise report (draft)](evidence/04-compromise-report.md) | 3A |
-| 05 | [Workload identity review](evidence/05-workload-identity-review.md) | 3B |
-| 06 | [Managed identity decision note](evidence/06-managed-identity-decision-note.md) | 3B |
-| 07 | [Agent governance record](evidence/07-agent-governance-record.md) | 3C |
-| 08 | [Agent risk assessment](evidence/08-agent-risk-assessment.md) | 3C |
-| 09 | [Agent scenarios](evidence/09-agent-scenarios.md) | 3C |
-| 10 | [Sponsor transfer runbook](evidence/10-sponsor-transfer-runbook.md) | 3C |
-| 11 | [Agent retirement runbook](evidence/11-agent-retirement-runbook.md) | 3C |
-| 12 | [Architecture and governance standard](evidence/12-agent-architecture-and-governance-standard.md) | 3C |
+## 11. Cleanup
 
-## Evidence
-Screenshots are in [`evidence/`](evidence). Browser tabs, signed-in accounts, email and username columns, object and tenant IDs, IP addresses, and credential value and ID columns were blurred before publishing.
+On 20 Dec 2026 the test objects were deleted: `P3-Expiring-Test`, `P3-Ownerless-Test`, `P3-WideAccess-Test`, `P3-Workload-Test` and `P3-Agent-Blueprint`. Real apps were not touched.
 
-The second owner on the nine apps (Anita Rao) and the agent sponsors are test users, standing in for real business owners.
+| App registrations: 8 real apps remain | Agent blueprints: 0 |
+|---|---|
+| ![app registrations after cleanup](evidence/app-registrations-all-after-cleanup.png) | ![agent blueprints after cleanup](evidence/agent-blueprints-empty-after-cleanup.png) |
 
-## How to run
-Nothing to run. This is a portal review. The `scripts/` and `tests/` folders are empty on purpose.
+## 12. Evidence and repo layout
 
-## Cleanup
+```
+p3-identity-posture-report/
+├── README.md
+├── evidence/    12 documents (01 to 12) and all screenshots
+├── scripts/     empty on purpose, nothing to run
+└── tests/       empty on purpose
+```
 
-On 20 Dec 2026 the test objects were deleted: P3-Expiring-Test, P3-Ownerless-Test, P3-WideAccess-Test, P3-Workload-Test and P3-Agent-Blueprint. Evidence: app-registrations-all-after-cleanup.png and agent-blueprints-empty-after-cleanup.png. Real apps were not touched.
+Screenshots were blurred before publishing: browser tabs, signed-in accounts, email and username columns, object, tenant and application IDs, IP addresses, and credential value and ID columns. The second owner on the nine apps (Anita Rao) and the agent sponsors (Anil Verma, Divya Shetty) are **test users** standing in for real business owners.
