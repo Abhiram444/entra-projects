@@ -71,3 +71,7 @@ The second owner on the nine apps (Anita Rao) and the agent sponsors are test us
 
 ## How to run
 Nothing to run. This is a portal review. The `scripts/` and `tests/` folders are empty on purpose.
+
+## Cleanup
+
+On 20 Dec 2026 the test objects were deleted: P3-Expiring-Test, P3-Ownerless-Test, P3-WideAccess-Test, P3-Workload-Test and P3-Agent-Blueprint. Evidence: app-registrations-all-after-cleanup.png and agent-blueprints-empty-after-cleanup.png. Real apps were not touched.

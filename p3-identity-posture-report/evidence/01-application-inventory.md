@@ -28,3 +28,7 @@ This table above is the state before the fixes. After the fixes:
 - P3-Expiring-Test: secret P3-Expiring-v2, ends 18 Jun 2027.
 - P3-WideAccess-Test: only User.Read (delegated) remains.
 - sailpoint-lab-connector: only User.Read (delegated) remains.
+
+## Cleanup
+
+On 20 Dec 2026 the test objects were deleted: P3-Expiring-Test, P3-Ownerless-Test, P3-WideAccess-Test, P3-Workload-Test and P3-Agent-Blueprint. Evidence: app-registrations-all-after-cleanup.png and agent-blueprints-empty-after-cleanup.png. Real apps were not touched.

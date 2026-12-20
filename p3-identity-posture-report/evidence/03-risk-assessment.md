@@ -23,3 +23,7 @@ Removing a permission from the app registration does not revoke admin consent th
 - P3-WideAccess-Test: Directory.Read.All removed and its admin consent revoked.
 - sailpoint-lab-connector: Group.Read.All and User.Read.All removed (they were never granted).
 - Not changed: expired ConnectSync certificate, the 7 permissions on iam-lab-automation (report only).
+
+## Cleanup
+
+On 20 Dec 2026 the test objects were deleted: P3-Expiring-Test, P3-Ownerless-Test, P3-WideAccess-Test, P3-Workload-Test and P3-Agent-Blueprint. Evidence: app-registrations-all-after-cleanup.png and agent-blueprints-empty-after-cleanup.png. Real apps were not touched.
