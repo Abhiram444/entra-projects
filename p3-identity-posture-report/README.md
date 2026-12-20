@@ -32,7 +32,9 @@ People have joiner, mover and leaver processes. Apps and agents usually don't. T
 | **Agent blueprint** | The parent object for AI agents. Credentials and permissions are set here, agent identities are created from it |
 | **Sponsor (agents)** | The person accountable for the agent in business terms. Different from the owner, who makes the technical changes |
 
-## 3. How the three parts connect
+## 3. Architecture
+
+### 3.1 How the three parts connect
 
 ```mermaid
 flowchart TB
@@ -63,6 +65,65 @@ flowchart TB
 
   A --> B --> C
 ```
+
+### 3.2 Architecture: identity, credential, accountability, control
+
+Every non-human identity answers four questions: **what is it, how does it prove itself, who is accountable, and what watches it.**
+
+```mermaid
+flowchart LR
+  subgraph ID["1 - What it is"]
+    direction TB
+    App["Application<br/>app registration + enterprise app"]
+    WL["Workload<br/>GitHub Actions pipeline"]
+    AG["AI agent<br/>blueprint, then agent identities"]
+  end
+
+  subgraph CR["2 - How it proves itself"]
+    direction TB
+    Sec["Secret or certificate<br/>expiry register, rotation"]
+    Fed["Federated credential<br/>trust one repo and branch<br/>no secret stored"]
+    NoC["Blueprint credentials<br/>none by default"]
+  end
+
+  subgraph AC["3 - Who is accountable"]
+    direction TB
+    Own["Two owners per app"]
+    Spo["Owner and sponsor<br/>different people<br/>sponsor transfer on 2 tabs"]
+  end
+
+  subgraph CT["4 - What watches it"]
+    direction TB
+    Rev["Permission review<br/>consent revoked separately"]
+    Log["Service principal<br/>sign-in review"]
+    Pro["Proposed: alerts, Conditional Access<br/>for agents, sponsor workflow"]
+  end
+
+  App --> Sec
+  WL --> Fed
+  AG --> NoC
+  App --> Own
+  WL --> Own
+  AG --> Spo
+  Sec --> Rev
+  Fed --> Log
+  NoC --> Rev
+  Own --> Rev
+  Spo --> Log
+  Rev -.-> Pro
+  Log -.-> Pro
+```
+
+Solid arrows are what I built and tested. The dotted arrows lead to what is only proposed.
+
+| Layer | Apps | Workloads | AI agents | Status |
+|---|---|---|---|---|
+| What it is | App registration (blueprint) and enterprise app (copy in the tenant) | A pipeline that signs in as an app | Blueprint (parent), agent identities (created from it) | Tested; agent identity not created |
+| How it proves itself | Secret or certificate, with an expiry | Federated credential, no secret | None on a new blueprint, one built-in permission | Tested |
+| Who is accountable | 2 owners | 2 owners on the app | 1 owner and 1 sponsor, different people | Tested |
+| What watches it | Permission review, expiry register | Sign-in log review | Audit log of changes | Reviewed; alerts proposed |
+
+The rules I would hand to a team creating agents are in [12 Architecture and governance standard](evidence/12-agent-architecture-and-governance-standard.md).
 
 ---
 
