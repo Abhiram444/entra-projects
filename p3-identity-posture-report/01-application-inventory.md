@@ -21,3 +21,10 @@ The 7 read permissions on iam-lab-automation: Application.Read.All, AuditLog.Rea
 Notes
 - The "no owner" entries for 8 apps were noted from the Owners page review on 18 Dec 2026.
 - Not checked: app management policies (Graph only), directory roles assigned to the service principals.
+
+## Changes after the review (20 Dec 2026)
+This table above is the state before the fixes. After the fixes:
+- Owners: 9 apps have 2 owners. P3-Ownerless-Test and P3-WideAccess-Test are still ownerless (test apps, deleted at the end).
+- P3-Expiring-Test: secret P3-Expiring-v2, ends 18 Jun 2027.
+- P3-WideAccess-Test: only User.Read (delegated) remains.
+- sailpoint-lab-connector: only User.Read (delegated) remains.
