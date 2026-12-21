@@ -34,15 +34,17 @@ Partners and contractors get invited, and nobody removes them. Years later the t
 
 ## 3. Architecture
 
+### 3.1 Guest lifecycle
+
 ```mermaid
 flowchart LR
-  I["Invite guest<br/>and set sponsor"] --> G["Guest signs in<br/>one-time passcode"]
-  G --> M["Conditional Access<br/>MFA, Report-only"]
-  I --> P["Catalog and<br/>access package"]
+  I["Invite guests<br/>Guest tester, P4 Partner one<br/>sponsor set on each"] --> G["Guest tester signs in<br/>one-time passcode"]
+  G --> M["Conditional Access<br/>P4-Guests-Require-MFA<br/>Report-only"]
+  I --> P["Catalog P4-Partners<br/>Access package P4 Partner Access"]
   P -.-> R["Request, sponsor approval,<br/>30-day expiry"]
   R -.-> GR["Group P4-Partner-Access"]
-  GR --> AR["Access review<br/>of guests"]
-  AR --> D["Disable, then delete<br/>30-day recovery"]
+  GR --> AR["Access review<br/>P4-Guest-Review"]
+  AR --> D["Guest tester disabled<br/>P4 Partner one deleted<br/>30-day recovery"]
 
   classDef tested fill:#e6f4ea,stroke:#107c10,color:#1b1b1b;
   classDef untested fill:#f3f6fb,stroke:#8a8886,stroke-dasharray:4 3,color:#3b4a5c;
@@ -51,6 +53,52 @@ flowchart LR
 ```
 
 Solid green boxes were tested. The dashed box (request, approval, expiry) was built but **not tested**.
+
+### 3.2 Architecture: who comes in, what they get, who is accountable, what watches it
+
+Every guest answers four questions: **who is coming in, what do they get, who is accountable for them, and what checks it over time.**
+
+```mermaid
+flowchart LR
+  subgraph IN["1 - Who comes in"]
+    direction TB
+    GU["Guest tester<br/>P4 Partner one<br/>B2B guests, one-time passcode"]
+    CO["Connected organization<br/>per partner"]
+  end
+
+  subgraph GET["2 - What they get"]
+    direction TB
+    CAT["Catalog P4-Partners<br/>enabled for external users"]
+    PKG["Access package<br/>P4 Partner Access<br/>30-day expiry"]
+    GRP["Group P4-Partner-Access<br/>role Member"]
+    CAT --> PKG --> GRP
+  end
+
+  subgraph WHO["3 - Who is accountable"]
+    direction TB
+    SP["Sponsor set on<br/>each guest"]
+    AP["Approver: external sponsor<br/>fallback: Abhi Admin"]
+    RV["Reviewer of<br/>P4-Guest-Review"]
+  end
+
+  subgraph CTL["4 - What watches it"]
+    direction TB
+    MFA["P4-Guests-Require-MFA<br/>Report-only"]
+    REV["P4-Guest-Review<br/>no answer means remove"]
+    OFF["Guest tester: disabled<br/>P4 Partner one: deleted<br/>30-day recovery"]
+  end
+
+  IN --> GET
+  WHO -.-> GET
+  GET --> CTL
+  WHO --> CTL
+
+  classDef tested fill:#e6f4ea,stroke:#107c10,color:#1b1b1b;
+  classDef untested fill:#f3f6fb,stroke:#8a8886,stroke-dasharray:4 3,color:#3b4a5c;
+  class GU,CAT,PKG,GRP,SP,RV,MFA,REV,OFF tested;
+  class CO,AP untested;
+```
+Green boxes were tested. Dashed boxes (connected organization, approval) were **not tested**: the approval step needs the guest to request the package, which was blocked (section 6), and connected organizations are proposed in section 7.
 
 ## 4. What I tested
 
