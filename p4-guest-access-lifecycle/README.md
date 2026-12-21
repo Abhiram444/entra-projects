@@ -38,14 +38,14 @@ Partners and contractors get invited, and nobody removes them. Years later the t
 
 ```mermaid
 flowchart TD
-  A["1. Invite<br/>Guest tester and P4 Partner one are invited as B2B guests.<br/>A sponsor is set on each guest."]
-  B["2. Sign in<br/>Guest tester redeems the invite with a one-time passcode<br/>and reaches My Apps."]
-  C["3. Conditional Access<br/>P4-Guests-Require-MFA (Report-only) checks every guest sign-in<br/>and records whether MFA would have been required."]
-  D["4. Package<br/>Catalog P4-Partners (enabled for external users) holds the access package<br/>P4 Partner Access: justification, approval, 30-day expiry."]
-  E["5. Request and approval<br/>The guest requests the package. The external sponsor approves.<br/>Fallback approver: Abhi Admin."]
-  F["6. Access<br/>Guest becomes a Member of group P4-Partner-Access."]
-  G["7. Review<br/>Access review P4-Guest-Review checks the guests in the group.<br/>The reviewer approves or denies. No answer means remove."]
-  H["8. Remove<br/>Guest tester is disabled: sign-in is blocked.<br/>P4 Partner one is deleted: kept in Deleted users for 30 days."]
+  A["1. Invite<br/>Guest tester<br/>P4 Partner one"]
+  B["2. Sign in<br/>one-time passcode"]
+  C["3. Conditional Access<br/>P4-Guests-Require-MFA<br/>Report-only"]
+  D["4. Package<br/>Catalog P4-Partners<br/>P4 Partner Access"]
+  E["5. Request and approval<br/>sponsor, fallback Abhi Admin"]
+  F["6. Access<br/>Group P4-Partner-Access"]
+  G["7. Review<br/>P4-Guest-Review"]
+  H["8. Remove<br/>Guest tester disabled<br/>P4 Partner one deleted"]
 
   A --> B --> C --> D
   D -.-> E -.-> F
@@ -57,7 +57,18 @@ flowchart TD
   class E untested;
 ```
 
-Solid green steps were tested. Step 5 (dashed) was built but **not tested**: the guest could not request the package (section 6). In step 6 the guests were added to the group by hand so the access review had members to check.
+Solid green steps were tested. Step 5 (dashed) was built but **not tested**.
+
+| Step | What happens |
+|---|---|
+| 1. Invite | Guest tester and P4 Partner one are invited as B2B guests. A sponsor is set on each |
+| 2. Sign in | Guest tester redeems the invite with a one-time passcode and reaches My Apps |
+| 3. Conditional Access | `P4-Guests-Require-MFA` (Report-only) checks guest sign-ins and records whether MFA would have been required |
+| 4. Package | Catalog `P4-Partners` (enabled for external users) holds the access package `P4 Partner Access`: justification, approval, 30-day expiry |
+| 5. Request and approval | The guest requests the package and the external sponsor approves. Fallback approver: Abhi Admin. **Not tested**: the guest could not request it (section 6) |
+| 6. Access | The guest becomes a Member of group `P4-Partner-Access`. I added the guests by hand so the review had members |
+| 7. Review | `P4-Guest-Review` checks the guests in the group. The reviewer approves or denies. No answer means remove |
+| 8. Remove | Guest tester was disabled (sign-in blocked). P4 Partner one was deleted (kept in Deleted users for 30 days) |
 
 ## 4. What I tested
 
