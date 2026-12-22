@@ -1,4 +1,4 @@
-# P5: Secure App Onboarding and Bulk User Lifecycle (Entra ID lab)
+# P0: Secure App Onboarding and Bulk User Lifecycle (Entra ID lab)
 
 PowerShell and Microsoft Graph automation for creating and removing Entra ID users safely, plus a secret-less app identity for read-only automation.
 
@@ -27,7 +27,7 @@ PowerShell and Microsoft Graph automation for creating and removing Entra ID use
 - The key pair was created with `openssl`. Only the public `.cer` file was uploaded to the app registration.
 - Graph **application** permissions are read-only: `User.Read.All`, `Group.Read.All`, `Application.Read.All`, `Directory.Read.All`, `AuditLog.Read.All`, `Policy.Read.All`, `RoleManagement.Read.Directory`. An administrator granted consent.
 - The private key lives outside the repo (`~/.iam-lab/`, permissions `600`). `.gitignore` blocks `*.key`, `*.pem`, `*.pfx`, `*.p12`, `.env`, `config.json` and any file with `secret` or `token` in the name.
-- Verified sign-in: `Connect-MgGraph` with the certificate returns `AuthType: AppOnly`.
+- **Verified on 22 Dec 2026** (screenshots below): `Connect-MgGraph` with the certificate returns `AuthType: AppOnly` and `TokenCredentialType: ClientCertificate`, with `ClientSecret` empty. A read (`Get-MgUser`) works. A write (`New-MgUser`) is refused with `403 Authorization_RequestDenied`, so the app is read-only. The scopes line in the sign-in context is cut off by the terminal (`...`), so the screenshot shows four of them, not the full list.
 
 ## New-LabUserBatch
 
@@ -80,6 +80,13 @@ Remove-LabUserBatch -MaxCount 5      # refuses if more than 5 match
 
 ![Users created](evidence/users-created.png)
 ![Users deleted](evidence/users-deleted.png)
+
+Certificate sign-in, read allowed, write denied:
+
+![App-only session](evidence/app-only-session.png)
+![App-only context](evidence/app-only-context.png)
+
+The test table above was run in the terminal. Only the create run and the removal run have screenshots.
 
 ## Issues found and fixed
 
