@@ -9,9 +9,8 @@ Hands-on Microsoft Entra ID projects, built and tested in a dedicated Microsoft 
 | [p3-identity-posture-report](p3-identity-posture-report) | Non-human identity governance: apps, workload identity, AI agents | **Built and tested** (portal only) |
 | [p4-guest-access-lifecycle](p4-guest-access-lifecycle) | External and guest user lifecycle: sponsors, guest MFA, access review, disable and delete | **Built and tested** (the request, approval and expiry flow is documented as not tested) |
 | [p5-secure-app-onboarding](p5-secure-app-onboarding) | Bulk user onboarding, safe cleanup, certificate-based app identity (PowerShell). Earlier work, before the projects above were numbered | **Built and tested** |
-| [p6-nonhuman-identity-audit](p6-nonhuman-identity-audit) | Auditing app registrations and service identities | Parked (placeholder) |
-| p7-private-access | Entra Private Access, Application Proxy and Kerberos single sign-on | Planned |
-| p8-hybrid-directory | LDAPS, Entra Connect and ADFS to Entra SSO | Planned |
+| p6-private-access | Entra Private Access, Application Proxy and Kerberos single sign-on | Planned |
+| p7-hybrid-directory | LDAPS, Entra Connect and ADFS to Entra SSO | Planned |
 
 ## What each project covers
 
