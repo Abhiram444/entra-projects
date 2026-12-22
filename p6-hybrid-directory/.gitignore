@@ -1,0 +1,8 @@
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+config.json
+*secret*
+*token*

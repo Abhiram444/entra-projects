@@ -9,8 +9,8 @@ Hands-on Microsoft Entra ID projects, built and tested in a dedicated Microsoft 
 | [p2-privileged-access-governance](p2-privileged-access-governance) | Privileged roles, break-glass accounts, time-bound activation and access reviews | **Built and tested** |
 | [p3-identity-posture-report](p3-identity-posture-report) | Non-human identity governance: apps, workload identity, AI agents | **Built and tested** (portal only) |
 | [p4-guest-access-lifecycle](p4-guest-access-lifecycle) | External and guest user lifecycle: sponsors, guest MFA, access review, disable and delete | **Built and tested** (the request, approval and expiry flow is documented as not tested) |
-| p5-private-access | Entra Private Access, Application Proxy and Kerberos single sign-on | Planned |
-| p6-hybrid-directory | LDAPS, Entra Connect and ADFS to Entra SSO | Planned |
+| [p5-private-access](p5-private-access) | Entra Private Access, Application Proxy and Kerberos single sign-on | Planned (started 22 Dec 2026, nothing tested yet) |
+| [p6-hybrid-directory](p6-hybrid-directory) | LDAPS, Entra Connect and ADFS to Entra SSO | Planned |
 
 ## What each project covers
 

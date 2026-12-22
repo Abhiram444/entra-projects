@@ -45,7 +45,7 @@ Both were developer mistakes, not attacks. The pattern still matters: two of the
 - An app that has been silent for weeks and then signs in. An unused credential is being used.
 - A sign-in from an IP address the app has never used.
 
-In a real company these logs go to Log Analytics or Sentinel and the rules run there. My lab has no Azure subscription after 3 Jan, so this stays a proposal. Sign-in logs in the portal also only keep about a month.
+In a real company these logs go to Log Analytics or Sentinel and the rules run there. The test tenant has no Azure subscription, so this stays a proposal. Sign-in logs in the portal also only keep about a month.
 
 ## Limits of this review
 

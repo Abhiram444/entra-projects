@@ -3,6 +3,10 @@
 ![P1 architecture](architecture.png)
 
 
+> **Status: built and tested.** Joiner, Mover and Leaver were confirmed on schedule. Known limits are listed below.
+>
+> Environment: dedicated test tenant `iam-lab`.
+
 HR-driven joiner, mover and leaver (JML) automation, plus application sign-in tests on the same Entra users.
 
 - **Account lifecycle:** Frappe HR is the source of truth. Changes made by HR in Frappe are sent to Microsoft Entra ID through API-driven inbound provisioning (SCIM). Entra Lifecycle Workflows then run the joiner, mover and leaver tasks on the right dates.
