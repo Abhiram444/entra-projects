@@ -1,12 +1,73 @@
-# P5: Private Access and Hybrid App Access (Microsoft Entra)
+# P5: Private Access and Hybrid App Access
 
-**One line:** a remote user opens an app that sits inside a private network. No VPN. The user signs in to Entra, passes MFA, and reaches only that one app.
+### Secure access to a private app for a remote user: no VPN, no open port, MFA required
 
-> **Status: complete for the tested scope (24 Dec 2026).** Every result is marked **tested** (I did it and saw it) or **proposed for production** (not tested). Gaps are listed in section 6.
+![Microsoft Entra](https://img.shields.io/badge/Microsoft%20Entra-Private%20Access-0078D4) ![Status](https://img.shields.io/badge/status-complete%20(tested%20scope)-107C10) ![Date](https://img.shields.io/badge/built-22--24%20Dec%202026-5C6B7A)
 
-Environment: dedicated test tenant `iam-lab` (Entra ID P2 and Entra Suite trial), one Windows Server 2025 VM in Azure that stands in for the private network, and one Mac enrolled in Intune as the remote user's device.
+---
 
-**How to read this:** Issue → Planning → Steps → Troubleshooting → Solution.
+## The project in 60 seconds
+
+**What is this?** A company has an app inside its office network. Remote staff need it, and today the answer is a VPN. This project replaces the VPN with Microsoft Entra: the user signs in to Entra, passes MFA, and gets access to **that one app only**.
+
+**An easy way to see it:**
+
+| VPN | Entra Private Access |
+|---|---|
+| Gives the visitor the **master key** to the whole building | Gives the visitor a **key card for one door** |
+| Door to the building must be open to the internet | Nothing is opened. The building calls out, the visitor never calls in |
+| One stolen laptop can reach everything | One stolen laptop can reach one app, and only after MFA |
+
+**What I built:** a small test network in Azure (a domain controller, a web app, and an Entra connector) and a Mac that plays the remote worker. I published the app two ways, added MFA, and then broke it on purpose to prove I can find and fix the failure.
+
+### At a glance
+
+| | |
+|---|---|
+| **Problem** | VPNs expose the whole network. Legacy apps that use Kerberos do not work from outside |
+| **Solution** | Entra **Private Access** and **Application Proxy**, with Kerberos single sign-on and a **Conditional Access** MFA policy |
+| **Built with** | Microsoft Entra (Private Access, Application Proxy, Conditional Access), Intune, Windows Server 2025, Active Directory, IIS, Kerberos, PowerShell |
+| **Remote user device** | A Mac with the Global Secure Access client |
+| **Result** | The Mac reaches one private app through a tunnel with MFA. The same app signs the user in with Kerberos and no password prompt. A stopped connector breaks it, and one command fixes it |
+| **Evidence** | 9 redacted screenshots in `evidence/` |
+
+### What was proven
+
+| | Result |
+|---|---|
+| ✅ | A remote Mac reaches **one** private app through Entra, with no VPN |
+| ✅ | The connector makes **outbound** connections only, so **no inbound port** is opened |
+| ✅ | **Kerberos single sign-on**: the web app opens with no second password |
+| ✅ | **Conditional Access** requires MFA on the Private Access app (What If shows it is the only enforced policy) |
+| ✅ | **Break-it drill**: connector stopped, symptom recorded, fixed, verified |
+| ⚠️ | Not isolated: a sign-in log row where the MFA policy itself shows Success (section 5.2) |
+| ⚠️ | On-prem user was created manually, because directory sync is not set up yet. P6 fixes this |
+
+### The big picture
+
+```mermaid
+flowchart LR
+  A["Mac<br/>Global Secure Access client"] --> B["Microsoft Entra<br/>sign-in + MFA<br/>P5-PrivateAccess-RequireMFA"]
+  B --> C["P5 Private Access App<br/>segment iamlab-dc01.iamlab.local:8081"]
+  C --> D["Connector<br/>service WAPCSvc<br/>on iamlab-dc01"]
+  D --> E["IIS site kerbapp<br/>port 8081<br/>Windows authentication"]
+```
+
+Environment: dedicated test tenant `iam-lab` (Entra ID P2 and Entra Suite trial), one Windows Server 2025 VM in Azure that stands in for the private network, and one Mac enrolled in Intune.
+
+Every result in this README is marked **tested** (I did it and saw it) or **proposed for production** (not tested).
+
+### Contents
+
+1. [Issue](#1-issue)
+2. [Planning](#2-planning)
+3. [Steps](#3-steps-what-i-did)
+4. [Troubleshooting](#4-troubleshooting)
+5. [Solution](#5-solution)
+6. [Limits of this test](#6-limits-of-this-test)
+7. [Proposed for production](#7-proposed-for-production-not-tested)
+8. [Licensing](#8-licensing)
+9. [Evidence](#9-evidence)
 
 ---
 
@@ -52,15 +113,7 @@ The old answer is a VPN. A VPN has three problems:
 
 ### 2.3 Architecture
 
-```mermaid
-flowchart LR
-  A["Mac<br/>Global Secure Access client"] --> B["Microsoft Entra<br/>sign-in + MFA<br/>P5-PrivateAccess-RequireMFA"]
-  B --> C["P5 Private Access App<br/>segment iamlab-dc01.iamlab.local:8081"]
-  C --> D["Connector<br/>service WAPCSvc<br/>on iamlab-dc01"]
-  D --> E["IIS site kerbapp<br/>port 8081<br/>Windows authentication"]
-```
-
-Second path (Application Proxy with Kerberos SSO):
+The Private Access path is the big picture at the top. The second path uses Application Proxy with Kerberos SSO:
 
 ```mermaid
 flowchart LR
