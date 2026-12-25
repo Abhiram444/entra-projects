@@ -29,7 +29,7 @@
 | **Built with** | Microsoft Entra (Private Access, Application Proxy, Conditional Access), Intune, Windows Server 2025, Active Directory, IIS, Kerberos, PowerShell |
 | **Remote user device** | A Mac with the Global Secure Access client |
 | **Result** | The Mac reaches one private app through a tunnel with MFA. The same app signs the user in with Kerberos and no password prompt. A stopped connector breaks it, and one command fixes it |
-| **Evidence** | 9 redacted screenshots in `evidence/` |
+| **Evidence** | 24 redacted screenshots in `evidence/` |
 
 ### What was proven
 
@@ -37,10 +37,11 @@
 |---|---|
 | ✅ | A remote Mac reaches **one** private app through Entra, with no VPN |
 | ✅ | The connector makes **outbound** connections only, so **no inbound port** is opened |
-| ✅ | **Kerberos single sign-on**: the web app opens with no second password |
-| ✅ | **Conditional Access** requires MFA on the Private Access app (What If shows it is the only enforced policy) |
+| ✅ | **Kerberos single sign-on**: the web app opens with no second password. The domain controller log shows the user's Kerberos logon, with the connector computer account in Transited Services (section 5.3) |
+| ✅ | **Conditional Access** requires MFA on the Private Access app. A sign-in log row shows MFA completed and the policy result **Success** (section 5.3) |
 | ✅ | **Break-it drill**: connector stopped, symptom recorded, fixed, verified |
-| ⚠️ | Not isolated: a sign-in log row where the MFA policy itself shows Success (section 5.2) |
+| ✅ | **Denials work**: an unassigned user is blocked by Entra (AADSTS50105). A user with no AD account passes Entra but is refused by the backend (Forbidden) |
+| ⚠️ | The MFA policy covers the **Private Access app only**. The Application Proxy (Kerberos) path is single-factor (section 5.2) |
 | ⚠️ | On-prem user was created manually, because directory sync is not set up yet. P6 fixes this |
 
 ### The big picture
@@ -135,6 +136,16 @@ flowchart LR
 | 6 | Conditional Access (MFA) |
 | 7 | Break-it drill |
 | 8 | Evidence, README, diagram |
+
+### 2.5 Prerequisites
+
+| Needed | Detail |
+|---|---|
+| Licences | Application Proxy: Entra ID P1 or higher. Private Access: Entra Private Access (the Entra Suite trial here). Intune Plan 1 for the Mac (section 8) |
+| Windows Server | Domain-joined, with the connector installed. **TLS 1.2** on and **HTTP/2 off** for WinHTTP |
+| Active Directory | A test user, an SPN for the app, and constrained delegation set on the connector computer account |
+| Mac | Enrolled in Intune (Apple MDM push certificate Active), GSA client installed, network extension approved |
+| Entra | The two enterprise apps with the test user assigned, the *Private access* traffic forwarding profile on, and the MFA policy |
 
 ## 3. Steps (what I did)
 
@@ -283,8 +294,35 @@ See Stage 7. Symptom: "server unexpectedly dropped the connection". Cause: `WAPC
 
 ### 5.2 What the tests do not prove
 
-- **Not isolated:** a sign-in log row where `P5-PrivateAccess-RequireMFA` itself shows Success. The rows I found show "MFA requirement satisfied by claim in the token" with Conditional Access "Not applicable". The user did get an MFA prompt and completed it, but I cannot prove from the logs that this policy caused it, and not device registration after the SSO profile.
+- **Now isolated (25 Dec):** the sign-in log row of 24 Dec 09:22:51Z shows MFA required, MFA completed, and `P5-PrivateAccess-RequireMFA` = **Success** (`p5-15`, `p5-16`). The row one second later, from the Authentication Broker, only shows "MFA requirement satisfied by claim in the token" with Conditional Access "Not applicable". That row is what I found first, and it is why the earlier version of this README said the policy was not isolated.
+- **No prompt on reconnect:** on 25 Dec the GSA client reconnected with no password or MFA prompt. I did not test why. A saved sign-in is likely, but unverified.
+- **The MFA policy covers one app only.** Its target resources list is `P5 Private Access App` and nothing else (`p5-13`). The Application Proxy app `P5 Kerberos Test App` shows the policy as **Not applied** and the sign-in is single-factor (`p5-12`). So the Kerberos path has no MFA in this lab. This is a design gap I found while testing, not a fault.
+- **Transited Services is observed, not proven.** The DC logs show the connector computer account in the Transited Services field of the 4624 and 4769 events. Microsoft Learn describes the delegation mechanism, but I did not find a page that defines this field. I treat it as consistent with delegation, not as proof.
 - Kerberos SSO was proven through **Application Proxy** (`p5-01`). From the Mac the page shows "Auth type" blank, because the Mac is not domain-joined.
+
+### 5.3 Test results (all tested)
+
+| # | Test | Observed | Evidence |
+|---|---|---|---|
+| 1 | Kerberos SSO through Application Proxy | The page opens with no second prompt and shows `IAMLAB\p5.testuser` | `p5-01` |
+| 2 | Domain controller log for that sign-in | Event 4624 at 11:21:18 UTC: account `p5.testuser`, logon type 3, impersonation, Kerberos. The 4769 ticket request in the same second is from the connector computer account. Both list the connector computer account in Transited Services | `p5-10`, `p5-11` |
+| 3 | MFA on the Private Access app | 24 Dec 09:22:51Z: application "ZTNA Network Access Client -- Private", resource `P5 Private Access App`, authentication requirement **Multifactor authentication**, "MFA completed in Azure AD". Policy `P5-PrivateAccess-RequireMFA` = **Success** | `p5-15`, `p5-16` |
+| 4 | MFA on the Kerberos app | Single-factor sign-in. The same policy is listed as **Not applied**. Its target resources are the Private Access app only | `p5-12`, `p5-13` |
+| 5 | User not assigned to the app | `p6.user1` blocked by Entra: **AADSTS50105**. Log row: Failure, code 50105 | `p5-18`, `p5-19` |
+| 6 | Signed-in user with no AD account | The cloud-only admin passed Entra (log row 12:20:58Z, Success). Two seconds later the app showed **Forbidden: user is not defined or not authorized in the on-premises Active Directory**. The page does not show the account name, so I matched it to the log row by time | `p5-20`, `p5-21` |
+| 7 | Connector and client | Connector **Active** (version 1.5.5193.0, group Default). GSA client **Connected**, Entra and Private channels | `p5-17`, `p5-14` |
+| 8 | Device profile | Intune `macOS-Enterprise-SSO` **Succeeded** on the Mac. System Settings shows "Extensible Single Sign On Profile" | `p5-22`, `p5-23` |
+| 9 | Break-it drill | Connector stopped, app unreachable, restarted, reachable | `p5-08`, `p5-09` |
+
+Sign-in errors seen on the way (24 Dec, with Entra's own reason text): 50126 invalid username or password (four times), 50055 password expired, 50097 device authentication required, 501271 "Broker app needs to be installed for device authentication to succeed". After these, the log shows the Authentication Broker sign-in succeeding at 09:14:44Z, then the MFA sign-in above. This fits problem 4.1, but the log does not state what fixed it.
+
+### 5.4 Security controls observed
+
+- **No inbound port.** The connector only calls out.
+- **Pre-authentication is on**, so a request reaches the app only after an Entra sign-in. Test 5 shows an unassigned user stops at Entra.
+- **Assignment is required**: access follows the app assignment, not tenant membership (test 5).
+- **The backend still decides.** Passing Entra does not give access if the AD account is missing (test 6).
+- **Delegation is narrow by configuration**: the connector account may delegate only to the SPN `HTTP/iamlab-dc01.iamlab.local`. I did not test a second SPN.
 
 ## 6. Limits of this test
 
@@ -292,7 +330,9 @@ See Stage 7. Symptom: "server unexpectedly dropped the connection". Cause: `WAPC
 - **One VM does everything:** domain controller, IIS and connector. Fine for a test, not for production.
 - The Intune profile is assigned to **All users and All devices**. That is a lab shortcut: only one device is enrolled and the user is in no group.
 - The Mac is enrolled as a **personal device**.
-- No screenshots of: the connector showing Active, the GSA client showing Connected, the Intune `macOS-Enterprise-SSO` profile.
+- **The MFA policy does not cover the Kerberos app** (section 5.2). Both apps are tested, but only one is behind MFA.
+- **Intune compliance shows an unexplained Error.** The device is marked Compliant, but its only compliance entry, `Default Device Compliance Policy`, shows **Error** (`p5-24`). I did not investigate. No custom compliance policy exists, and the MFA policy does not require a compliant device, so the P5 results do not depend on it.
+- **Test 6 account match is by time**, because the Forbidden page does not name the account.
 - **Trials end:** Entra Suite about 4 Jan 2027, Intune Plan 1 on 24 Jan 2027. The Private Access tests cannot be repeated after that without a licence.
 
 ## 7. Proposed for production (not tested)
@@ -302,6 +342,8 @@ See Stage 7. Symptom: "server unexpectedly dropped the connection". Cause: `WAPC
 - A **dedicated connector server**, not a domain controller.
 - A **group** for the Enterprise SSO profile instead of All users and All devices.
 - **Monitor the service** (`WAPCSvc`), not only the portal status. The portal lagged during the drill.
+- **Put MFA on the Application Proxy app too**: add it to the same policy, or give it its own.
+- **Set "Mark devices with no compliance policy assigned as" to Not compliant** and assign a real compliance policy. Microsoft Learn recommends this, and the lab has no custom compliance policy.
 
 ## 8. Licensing
 
@@ -314,7 +356,7 @@ See Stage 7. Symptom: "server unexpectedly dropped the connection". Cause: `WAPC
 
 ## 9. Evidence
 
-Screenshots are cropped and redacted: no tenant IDs, IP addresses, emails or device names.
+Screenshots are cropped and redacted: no tenant IDs, IP addresses, emails, request IDs or the Mac's name. Lab server names (`iamlab-dc01`) stay visible.
 
 | File | Shows |
 |---|---|
@@ -327,3 +369,18 @@ Screenshots are cropped and redacted: no tenant IDs, IP addresses, emails or dev
 | `p5-07-conditional-access-what-if-policy-applies.png` | What If: the MFA policy is the only enforced one |
 | `p5-08-connector-stopped-app-unreachable.png` | Break: connector stopped, app unreachable |
 | `p5-09-connector-restored-app-reachable.png` | Fix: connector restarted, app reachable |
+| `p5-10-kerberos-dc-4624-new-logon-p5-testuser.png` | DC event 4624: `p5.testuser`, network logon |
+| `p5-11-kerberos-dc-4624-transited-services.png` | Same event: Kerberos, connector in Transited Services |
+| `p5-12-kerberos-app-signin-mfa-policy-not-applied.png` | Kerberos app sign-in: MFA policy Not applied |
+| `p5-13-ca-policy-targets-private-access-app-only.png` | MFA policy scope: Private Access app only |
+| `p5-14-gsa-client-connected-p5-test-user.png` | GSA client Connected, both channels |
+| `p5-15-private-access-signin-mfa-basic-info.png` | Sign-in log: MFA completed |
+| `p5-16-private-access-signin-ca-mfa-success.png` | Sign-in log: MFA policy Success |
+| `p5-17-connector-active.png` | Connector Active |
+| `p5-18-unassigned-user-denied-aadsts50105.png` | Unassigned user blocked (AADSTS50105) |
+| `p5-19-unassigned-user-signin-log-50105.png` | Log row for the blocked sign-in |
+| `p5-20-no-ad-account-forbidden.png` | User with no AD account: Forbidden |
+| `p5-21-no-ad-account-signin-log-admin.png` | Log row: Entra sign-in succeeded two seconds earlier |
+| `p5-22-intune-profile-enterprise-sso-succeeded.png` | Intune profile `macOS-Enterprise-SSO` Succeeded |
+| `p5-23-mac-device-management-sso-profile.png` | Mac shows the SSO profile installed |
+| `p5-24-intune-device-compliance-default-policy.png` | Compliance entry showing Error (not investigated) |
