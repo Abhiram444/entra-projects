@@ -2,6 +2,8 @@
 
 PowerShell and Microsoft Graph automation for creating and removing Entra ID users safely, plus a secret-less app identity for read-only automation.
 
+![P0 architecture](architecture.png)
+
 > **Status: built and tested (4 Dec 2026).** Scripts and a certificate-based app identity; the screenshots and the limits of the evidence are listed below. Groundwork for P1 to P6.
 >
 > **Environment:** dedicated test tenant (`iam-lab`), not a production system. All test users are tagged `Department = IAM-Lab-Test` so they can be found and removed safely.

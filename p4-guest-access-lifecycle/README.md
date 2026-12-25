@@ -36,23 +36,9 @@ Partners and contractors get invited, and nobody removes them. Years later the t
 
 ### Guest lifecycle flow
 
-```mermaid
-flowchart LR
-  A["1. Invite<br/>Guest tester<br/>P4 Partner one"] --> B["2. Sign in<br/>one-time<br/>passcode"]
-  B --> C["3. Conditional Access<br/>P4-Guests-Require-MFA<br/>Report-only"]
-  C --> D["4. Package<br/>Catalog P4-Partners<br/>P4 Partner Access"]
-  D -.-> E["5. Request, approval<br/>sponsor<br/>fallback Abhi Admin"]
-  E -.-> F["6. Access<br/>Group<br/>P4-Partner-Access"]
-  F --> G["7. Review<br/>P4-Guest-Review"]
-  G --> H["8. Remove<br/>Guest tester disabled<br/>P4 Partner one deleted"]
+![P4 architecture](architecture.png)
 
-  classDef tested fill:#e6f4ea,stroke:#107c10,color:#1b1b1b;
-  classDef untested fill:#f3f6fb,stroke:#8a8886,stroke-dasharray:4 3,color:#3b4a5c;
-  class A,B,C,D,F,G,H tested;
-  class E untested;
-```
-
-Solid green steps were tested. Step 5 (dashed) was built but **not tested**.
+Left to right: bring the guest in, protect and offer access, review and remove. Step 5 (dashed) was built but **not tested**. The red dashed boxes are problems seen while testing. Numbers 1 to 7 match the results strip.
 
 | Step | What happens |
 |---|---|

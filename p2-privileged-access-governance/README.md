@@ -72,72 +72,9 @@ The reviewer is set in the review form (PIM, Microsoft Entra roles, Access revie
 
 ## 2A. How everything is connected
 
-```mermaid
-flowchart TB
-  subgraph S1["1 - Sign-in protection"]
-    direction LR
-    BG["BreakGlass 01 and 02<br/>emergency accounts"]
-    Grp["Group<br/>CA-BreakGlass"]
-    CA["10 Conditional Access policies<br/>CA001 to CA502, Report-only"]
-    BG -->|"member of"| Grp
-    Grp -.->|"excluded from all 10"| CA
-  end
+![P2 architecture](architecture.png)
 
-  subgraph S2["2 - Just-in-time admin access (PIM)"]
-    direction LR
-    Abhi["Abhi Admin<br/>owner"]
-    Set["PIM role settings<br/>MFA and reason on every activation<br/>Global Admin: 2 h and approval<br/>User Admin: 4 h"]
-    PA1["PA Admin 1<br/>eligible"]
-    PA2["PA Admin 2<br/>eligible"]
-    Appr["PA Approver"]
-    UA["User Administrator<br/>role"]
-    GA["Global Administrator<br/>role"]
-    Log["PIM audit log"]
-    Abhi -->|"configures"| Set
-    Set -->|"enforces on"| UA
-    Set -->|"enforces on"| GA
-    PA1 -->|"activates"| UA
-    PA2 -->|"requests"| Appr
-    Appr -->|"approves"| GA
-    UA -->|"every activation"| Log
-    GA -->|"every request and approval"| Log
-  end
-
-  subgraph S3["3 - Access review and verification"]
-    direction LR
-    Rev["PA Reviewer"]
-    R1["P2 review<br/>User Administrator"]
-    R2["P2 review<br/>Global Administrator"]
-    Stale["pim test<br/>stale account<br/>REMOVED"]
-    Script["Get-PrivilegedRoleAudit.ps1<br/>read-only"]
-    Rev -->|"decides in"| R1
-    Rev -->|"decides in"| R2
-    R2 -->|"denied, auto applied"| Stale
-  end
-
-  CA -->|"guards sign-ins of"| PA1
-  CA -->|"guards sign-ins of"| PA2
-  BG -->|"permanent active"| GA
-  Abhi -->|"creates and owns"| R1
-  R1 -->|"reviews holders of"| UA
-  R2 -->|"reviews holders of"| GA
-  R2 -.->|"removal recorded"| Log
-  Script -.->|"reads active and eligible roles"| GA
-
-  classDef person fill:#BFE3FF,stroke:#0078D4,color:#3B4A5C
-  classDef role fill:#F3F6FB,stroke:#0078D4,color:#3B4A5C
-  classDef control fill:#E6F4E6,stroke:#107C10,color:#3B4A5C
-  classDef risk fill:#FBE9EA,stroke:#D13438,color:#3B4A5C
-  class Abhi,PA1,PA2,Appr,Rev,BG person
-  class UA,GA role
-  class CA,Grp,Set,Log,R1,R2,Script control
-  class Stale risk
-  style S1 fill:#FFFFFF,stroke:#D9E5F2
-  style S2 fill:#FFFFFF,stroke:#D9E5F2
-  style S3 fill:#FFFFFF,stroke:#D9E5F2
-```
-
-Top to bottom: sign-in protection, then just-in-time admin access with the audit log, then the access review and the audit script. Solid arrows are actions. Dotted arrows are references. Blue boxes are people and accounts, green boxes are controls and evidence, the red box is the stale account the review removed.
+Left to right: sign-in protection, just-in-time admin access with the audit log, then the access review and the audit script. Numbers 1 to 7 match the results strip under the diagram. Red is the one known gap, section 7.
 
 **Reading it in order**
 1. **Conditional Access** checks every sign-in. `CA-BreakGlass` (BreakGlass 01 and 02) is excluded from all 10 policies, so the emergency accounts can always get in.

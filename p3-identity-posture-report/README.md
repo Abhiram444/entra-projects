@@ -34,87 +34,9 @@ People have joiner, mover and leaver processes. Apps and agents usually don't. T
 
 ## 3. Architecture
 
-### 3.1 How the three parts connect
+![P3 architecture](architecture.png)
 
-```mermaid
-flowchart TB
-  subgraph A["3A - Application identity"]
-    direction LR
-    Apps["11 app registrations"]
-    Rev["Review: owner, credential,<br/>permissions, last sign-in"]
-    Fix["Fixes: owners, rotation,<br/>permission and consent removal"]
-    Apps --> Rev --> Fix
-  end
-
-  subgraph B["3B - Workload identity"]
-    direction LR
-    GH["GitHub repository<br/>and branch main"]
-    FC["Federated credential<br/>on a test app"]
-    SI["Service principal<br/>sign-in review"]
-    GH -->|"trusted by"| FC
-    FC -.->|"no secret stored"| SI
-  end
-
-  subgraph C["3C - AI agent identity"]
-    direction LR
-    BP["Agent blueprint"]
-    OS["Owner and sponsor<br/>(different people)"]
-    Tr["Sponsor transfer<br/>blueprint tab + principal tab"]
-    BP --> OS --> Tr
-  end
-
-  A --> B --> C
-```
-
-### 3.2 Architecture: identity, credential, accountability, control
-
-Every non-human identity answers four questions: **what is it, how does it prove itself, who is accountable, and what watches it.**
-
-```mermaid
-flowchart LR
-  subgraph ID["1 - What it is"]
-    direction TB
-    App["Application<br/>app registration + enterprise app"]
-    WL["Workload<br/>GitHub Actions pipeline"]
-    AG["AI agent<br/>blueprint, then agent identities"]
-  end
-
-  subgraph CR["2 - How it proves itself"]
-    direction TB
-    Sec["Secret or certificate<br/>expiry register, rotation"]
-    Fed["Federated credential<br/>trust one repo and branch<br/>no secret stored"]
-    NoC["Blueprint credentials<br/>none by default"]
-  end
-
-  subgraph AC["3 - Who is accountable"]
-    direction TB
-    Own["Two owners per app"]
-    Spo["Owner and sponsor<br/>different people<br/>sponsor transfer on 2 tabs"]
-  end
-
-  subgraph CT["4 - What watches it"]
-    direction TB
-    Rev["Permission review<br/>consent revoked separately"]
-    Log["Service principal<br/>sign-in review"]
-    Pro["Proposed: alerts, Conditional Access<br/>for agents, sponsor workflow"]
-  end
-
-  App --> Sec
-  WL --> Fed
-  AG --> NoC
-  App --> Own
-  WL --> Own
-  AG --> Spo
-  Sec --> Rev
-  Fed --> Log
-  NoC --> Rev
-  Own --> Rev
-  Spo --> Log
-  Rev -.-> Pro
-  Log -.-> Pro
-```
-
-Solid arrows are what I built and tested. The dotted arrows lead to what is only proposed.
+Left to right: what the identity is, how it proves itself, who is accountable, and what watches it. The three rows are 3A applications, 3B workloads and 3C AI agents. Numbers 1 to 8 match the results strip under the diagram. The dashed boxes are not tested or only proposed. The table below lists the same layers with status.
 
 | Layer | Apps | Workloads | AI agents | Status |
 |---|---|---|---|---|

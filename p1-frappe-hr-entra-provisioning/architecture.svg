@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1658" width="2200" height="1658" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#4A5668" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<defs><marker id="ah-dev" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#6B6A64" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<defs><marker id="ah-ent" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#0F6CBD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<defs><marker id="ah-win" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#1B7F4B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<defs><marker id="ah-mdm" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#5B4BB7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<defs><marker id="ah-code" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#B07A05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<defs><marker id="ah-gap" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#D13438" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<defs><marker id="ah-plan" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#8A94A3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="2200" height="1658" fill="#FFFFFF"/>
+<text x="40" y="58" font-size="40" font-weight="700" fill="#2E3A4A">P1: Frappe HR to Microsoft Entra ID provisioning, Lifecycle Workflows and SSO</text>
+<text x="40" y="94" font-size="22" fill="#6B7A8C">HR changes flow into Entra as users, workflows run joiner, mover and leaver tasks, and two test apps show who may sign in.</text>
+<rect x="30" y="130" width="2140" height="620" rx="26" fill="#FAFBFD" stroke="#D3DEEC" stroke-width="2.5"/>
+<text x="56" y="172" font-size="27" font-weight="700" fill="#3B4A5C">Account lifecycle</text>
+<text x="56" y="200" font-size="19" fill="#6B7A8C">From an HR change to the joiner, mover and leaver tasks</text>
+<rect x="60" y="245" width="380" height="130" rx="16" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2.5"/>
+<text x="250.0" y="294.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0E3B24">Frappe HR</text>
+<text x="250.0" y="325.0" text-anchor="middle" font-size="18.7" fill="#0E3B24" opacity="0.9">Employee DocType, webhook on_update</text>
+<text x="250.0" y="350.0" text-anchor="middle" font-size="18.7" fill="#0E3B24" opacity="0.9">Header X-Frappe-Webhook-Secret</text>
+<rect x="480" y="245" width="380" height="130" rx="16" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2.5"/>
+<text x="670.0" y="294.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#2B2A26">Cloudflare quick tunnel</text>
+<text x="670.0" y="325.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">cloudflared to 127.0.0.1:5000</text>
+<text x="670.0" y="350.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">Lab only, URL changes on restart</text>
+<rect x="900" y="245" width="380" height="130" rx="16" fill="#FFF4D6" stroke="#B07A05" stroke-width="2.5"/>
+<text x="1090.0" y="294.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#4A3300">Flask service app.py</text>
+<text x="1090.0" y="325.0" text-anchor="middle" font-size="19.0" fill="#4A3300" opacity="0.9">POST /webhook/employee</text>
+<text x="1090.0" y="350.0" text-anchor="middle" font-size="19.0" fill="#4A3300" opacity="0.9">Secret check, fetch, SCIM, retry</text>
+<circle cx="900" cy="245" r="19" fill="#fff" stroke="#B07A05" stroke-width="3"/>
+<text x="900" y="252" text-anchor="middle" font-size="21" font-weight="700" fill="#B07A05">2</text>
+<rect x="1320" y="245" width="380" height="130" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
+<text x="1510.0" y="294.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Entra provisioning API</text>
+<text x="1510.0" y="325.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">POST /bulkUpload (SCIM)</text>
+<text x="1510.0" y="350.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Answers HTTP 202</text>
+<rect x="1740" y="245" width="380" height="130" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
+<text x="1930.0" y="294.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Entra ID users</text>
+<text x="1930.0" y="325.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Matched on externalId</text>
+<text x="1930.0" y="350.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">499 users in iam-lab</text>
+<circle cx="1740" cy="245" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
+<text x="1740" y="252" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">1</text>
+<polyline points="440,310 480,310" fill="none" stroke="#4A5668" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<polyline points="860,310 900,310" fill="none" stroke="#4A5668" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<polyline points="1280,310 1320,310" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
+<polyline points="1700,310 1740,310" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
+<rect x="480" y="425" width="380" height="130" rx="16" fill="#FFF4D6" stroke="#B07A05" stroke-width="2.5"/>
+<text x="670.0" y="474.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#4A3300">Local state files</text>
+<text x="670.0" y="505.0" text-anchor="middle" font-size="16.4" fill="#4A3300" opacity="0.9">provisioning.log</text>
+<text x="670.0" y="530.0" text-anchor="middle" font-size="16.4" fill="#4A3300" opacity="0.9">processed_events.db, failed_events.jsonl</text>
+<rect x="900" y="425" width="380" height="130" rx="16" fill="#FFF4D6" stroke="#B07A05" stroke-width="2.5"/>
+<text x="1090.0" y="474.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#4A3300">bulk_push.py</text>
+<text x="1090.0" y="505.0" text-anchor="middle" font-size="19.0" fill="#4A3300" opacity="0.9">500 active employees</text>
+<text x="1090.0" y="530.0" text-anchor="middle" font-size="19.0" fill="#4A3300" opacity="0.9">Batches of 50, --dry-run</text>
+<circle cx="900" cy="425" r="19" fill="#fff" stroke="#B07A05" stroke-width="3"/>
+<text x="900" y="432" text-anchor="middle" font-size="21" font-weight="700" fill="#B07A05">3</text>
+<rect x="1740" y="425" width="380" height="130" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
+<text x="1930.0" y="474.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Lifecycle Workflows</text>
+<text x="1930.0" y="505.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Scope: employeeId HR-EMP*</text>
+<text x="1930.0" y="530.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Scheduled runs about every 3 hours</text>
+<circle cx="1740" cy="425" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
+<text x="1740" y="432" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">4</text>
+<polyline points="1030,375 1030,403 670,403 670,425" fill="none" stroke="#B07A05" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-code)"/>
+<polyline points="1280,490 1510,490 1510,375" fill="none" stroke="#B07A05" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-code)"/>
+<polyline points="1930,375 1930,425" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
+<rect x="900" y="605" width="380" height="130" rx="16" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2.5"/>
+<text x="1090.0" y="654.0" text-anchor="middle" font-size="22.3" font-weight="700" fill="#2B2A26">P01-Joiner-Onboard-New-Hire</text>
+<text x="1090.0" y="685.0" text-anchor="middle" font-size="16.8" fill="#2B2A26" opacity="0.9">Trigger: employeeHireDate</text>
+<text x="1090.0" y="710.0" text-anchor="middle" font-size="16.8" fill="#2B2A26" opacity="0.9">Enable account, add to SG-LAB-Employees</text>
+<rect x="1320" y="605" width="380" height="130" rx="16" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2.5"/>
+<text x="1510.0" y="654.0" text-anchor="middle" font-size="21.6" font-weight="700" fill="#2B2A26">P01-Mover-Job-Profile-Change</text>
+<text x="1510.0" y="685.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">Trigger: department change</text>
+<text x="1510.0" y="710.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">Remove and add groups</text>
+<rect x="1740" y="605" width="380" height="130" rx="16" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2.5"/>
+<text x="1930.0" y="654.0" text-anchor="middle" font-size="21.6" font-weight="700" fill="#2B2A26">P01-Leaver-Offboard-Employee</text>
+<text x="1930.0" y="685.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">Trigger: employeeLeaveDateTime</text>
+<text x="1930.0" y="710.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">Disable, remove groups and Teams</text>
+<polyline points="1930,555 1930,605" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
+<polyline points="1930,577 1510,577 1510,605" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
+<polyline points="1930,577 1090,577 1090,605" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
+<rect x="30" y="770" width="2140" height="470" rx="26" fill="#FAFBFD" stroke="#D3DEEC" stroke-width="2.5"/>
+<text x="56" y="812" font-size="27" font-weight="700" fill="#3B4A5C">Application sign-in</text>
+<text x="56" y="840" font-size="19" fill="#6B7A8C">Who may sign in to which app, using the same Entra users</text>
+<rect x="60" y="890" width="380" height="130" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
+<text x="250.0" y="939.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Entra ID users</text>
+<text x="250.0" y="970.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">The same users as above</text>
+<text x="250.0" y="995.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Test user: Fatima Khan</text>
+<rect x="480" y="890" width="380" height="130" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
+<text x="670.0" y="939.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Group P1-App-Access</text>
+<text x="670.0" y="970.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Assignment required = Yes</text>
+<text x="670.0" y="995.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Membership gives access</text>
+<circle cx="480" cy="890" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
+<text x="480" y="897" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">5</text>
+<rect x="900" y="890" width="380" height="130" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
+<text x="1090.0" y="939.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">P1-OIDC-Test (OIDC)</text>
+<text x="1090.0" y="970.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Code returned to the redirect URI</text>
+<text x="1090.0" y="995.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Client secret test</text>
+<rect x="1320" y="890" width="380" height="130" rx="16" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5"/>
+<text x="1510.0" y="939.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#5C1517">Sign-in logs</text>
+<text x="1510.0" y="970.0" text-anchor="middle" font-size="19.0" fill="#5C1517" opacity="0.9">AADSTS50105, 50011, 7000215</text>
+<text x="1510.0" y="995.0" text-anchor="middle" font-size="19.0" fill="#5C1517" opacity="0.9">Failures from both apps</text>
+<circle cx="1320" cy="890" r="19" fill="#fff" stroke="#D13438" stroke-width="3"/>
+<text x="1320" y="897" text-anchor="middle" font-size="21" font-weight="700" fill="#D13438">6</text>
+<rect x="900" y="1060" width="380" height="130" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
+<text x="1090.0" y="1109.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">P1-SAML-test (SAML)</text>
+<text x="1090.0" y="1140.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Signed assertion to the Reply URL</text>
+<text x="1090.0" y="1165.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Users assigned directly</text>
+<polyline points="440,955 480,955" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
+<polyline points="860,955 900,955" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
+<polyline points="1280,955 1320,955" fill="none" stroke="#D13438" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-gap)"/>
+<polyline points="250,1020 250,1125 900,1125" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
+<polyline points="1280,1125 1510,1125 1510,1020" fill="none" stroke="#D13438" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-gap)"/>
+<text x="1930" y="940" text-anchor="middle" font-size="19" font-weight="600" fill="#D13438" paint-order="stroke" stroke="#FAFBFD" stroke-width="7">Dashed arrows:</text>
+<text x="1930" y="966" text-anchor="middle" font-size="19" font-weight="600" fill="#D13438" paint-order="stroke" stroke="#FAFBFD" stroke-width="7">failure recorded</text>
+<line x1="40" y1="1262" x2="2160" y2="1262" stroke="#D9E5F2" stroke-width="2"/>
+<text x="40" y="1294" font-size="26" font-weight="700" fill="#3B4A5C">What each numbered point showed (all tested, details in the README)</text>
+<rect x="40.0" y="1324" width="512.0" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
+<circle cx="74.0" cy="1358" r="19" fill="#fff" stroke="#1B7F4B" stroke-width="3"/>
+<text x="74.0" y="1365" text-anchor="middle" font-size="21" font-weight="700" fill="#1B7F4B">1</text>
+<text x="106.0" y="1364" font-size="22.0" font-weight="700" fill="#2E3A4A">HR changes reach Entra</text>
+<text x="62.0" y="1398" font-size="19" fill="#44546A">Create, job title, department and status Left</text>
+<text x="62.0" y="1422" font-size="19" fill="#44546A">each updated the Entra user</text>
+<text x="534.0" y="1458" text-anchor="end" font-size="17" fill="#7A8AA0">README: Tested</text>
+<rect x="576.0" y="1324" width="512.0" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
+<circle cx="610.0" cy="1358" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
+<text x="610.0" y="1365" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">2</text>
+<text x="642.0" y="1364" font-size="22.0" font-weight="700" fill="#2E3A4A">Bad requests are refused</text>
+<text x="598.0" y="1398" font-size="19" fill="#44546A">Missing field: 422, nothing sent. Wrong secret:</text>
+<text x="598.0" y="1422" font-size="19" fill="#44546A">401. Same version twice: skipped</text>
+<text x="1070.0" y="1458" text-anchor="end" font-size="17" fill="#7A8AA0">README: Tested</text>
+<rect x="1112.0" y="1324" width="512.0" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
+<circle cx="1146.0" cy="1358" r="19" fill="#fff" stroke="#1B7F4B" stroke-width="3"/>
+<text x="1146.0" y="1365" text-anchor="middle" font-size="21" font-weight="700" fill="#1B7F4B">3</text>
+<text x="1178.0" y="1364" font-size="22.0" font-weight="700" fill="#2E3A4A">Bulk load of 500 employees</text>
+<text x="1134.0" y="1398" font-size="19" fill="#44546A">10 batches of 50, all accepted, 499 users created</text>
+<text x="1606.0" y="1458" text-anchor="end" font-size="17" fill="#7A8AA0">README: Tested</text>
+<rect x="1648.0" y="1324" width="512.0" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
+<circle cx="1682.0" cy="1358" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
+<text x="1682.0" y="1365" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">4</text>
+<text x="1714.0" y="1364" font-size="22.0" font-weight="700" fill="#2E3A4A">Workflows ran on schedule</text>
+<text x="1670.0" y="1398" font-size="19" fill="#44546A">Joiner 7 Dec. Mover 497 users, 0 failed. Leaver 8</text>
+<text x="1670.0" y="1422" font-size="19" fill="#44546A">Dec, 3 of 3 tasks completed</text>
+<text x="2142.0" y="1458" text-anchor="end" font-size="17" fill="#7A8AA0">README: Tested</text>
+<rect x="40.0" y="1486" width="512.0" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
+<circle cx="74.0" cy="1520" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
+<text x="74.0" y="1527" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">5</text>
+<text x="106.0" y="1526" font-size="22.0" font-weight="700" fill="#2E3A4A">Access follows assignment</text>
+<text x="62.0" y="1560" font-size="19" fill="#44546A">Unassigned or removed user blocked with</text>
+<text x="62.0" y="1584" font-size="19" fill="#44546A">AADSTS50105, in SAML and OIDC</text>
+<text x="534.0" y="1620" text-anchor="end" font-size="17" fill="#7A8AA0">evidence 23, 24, 31, 32</text>
+<rect x="576.0" y="1486" width="512.0" height="146" rx="14" fill="#FDF3F3" stroke="#D13438" stroke-width="2"/>
+<circle cx="610.0" cy="1520" r="19" fill="#fff" stroke="#D13438" stroke-width="3"/>
+<text x="610.0" y="1527" text-anchor="middle" font-size="21" font-weight="700" fill="#D13438">6</text>
+<text x="642.0" y="1526" font-size="22.0" font-weight="700" fill="#2E3A4A">Each failure has a log code</text>
+<text x="598.0" y="1560" font-size="19" fill="#44546A">50011 wrong redirect URI, 7000215 wrong client</text>
+<text x="598.0" y="1584" font-size="19" fill="#44546A">secret, 50105 not assigned</text>
+<text x="1070.0" y="1620" text-anchor="end" font-size="17" fill="#7A8AA0">evidence 26, 27</text>
+<rect x="1112.0" y="1486" width="512.0" height="146" rx="14" fill="#FFFFFF" stroke="#D9E5F2" stroke-width="2"/>
+<rect x="1132.0" y="1504" width="24" height="24" rx="5" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2"/>
+<text x="1166.0" y="1522" font-size="17" fill="#44546A">Source system</text>
+<rect x="1388.0" y="1504" width="24" height="24" rx="5" fill="#FFF4D6" stroke="#B07A05" stroke-width="2"/>
+<text x="1422.0" y="1522" font-size="17" fill="#44546A">Code written here</text>
+<rect x="1132.0" y="1538" width="24" height="24" rx="5" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2"/>
+<text x="1166.0" y="1556" font-size="17" fill="#44546A">Microsoft Entra ID</text>
+<rect x="1388.0" y="1538" width="24" height="24" rx="5" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2"/>
+<text x="1422.0" y="1556" font-size="17" fill="#44546A">Network / workflow</text>
+<rect x="1132.0" y="1572" width="24" height="24" rx="5" fill="#FDE9EA" stroke="#D13438" stroke-width="2"/>
+<text x="1166.0" y="1590" font-size="17" fill="#44546A">Failure recorded</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowMjNkZWM5OC04ZjMzLTQwNzctYTgwNy1iY2E4MGRmZGI5NGQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLyMGb0sldH89eAyQmJp19EAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphOWFkOTU0My0wYWU2LTQxMmUtYWQ5ZS02YmQ2NTVkYmU2OWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoeiMnAXrEOifkHERqFDMFlwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg5HISPenLHjkdq42gzEUqlk6NkkedVzEA58fr2c77ljKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHWhvLSGqLne2FR9MgX7M94AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINA66hA8WzZykvePRLffFY1qUNBMEcaPq9ZJwfDc0qQFZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GU9MZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjAyM2RlYzk4LThmMzMtNDA3Ny1hODA3LWJjYTgwZGZkYjk0ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRkYWMyYzU3LWMwMGYtNGI1ZC1hOWJmLWMzYzI0NGU3YTdlOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDkchI96cseOR2rjaDMRSqWTo2SR51XMQDnx+vZzvuWMqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggMtyk4GTI0iMq7lTjyl8mtCAK3Gtok2u1HKtzWE2ZkHuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggURee+vq+M9dGfu0HAfs6CcvFDiPrJyfnQ/tZcFpLkgx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMQWn9pwzRmEWzefetEteFQHwTLbnGUHPSpb5VjzECu5gXVjVon3m+cMxlIrDTwuGMVLeiFY8QO74QbADS2ZsH0=</c2pa:manifest></metadata></svg>

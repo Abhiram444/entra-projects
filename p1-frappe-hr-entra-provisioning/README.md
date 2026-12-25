@@ -14,7 +14,7 @@ HR-driven joiner, mover and leaver (JML) automation, plus application sign-in te
 
 ## Architecture
 
-The diagram has two parts. The top part (Frappe HR to the workflows) is the account lifecycle. The bottom part (below "SSO extension") is application sign-in. Both start from the same box, **Microsoft Entra ID users**.
+The diagram has two bands. The top band, **Account lifecycle**, runs from Frappe HR to the joiner, mover and leaver workflows. The bottom band, **Application sign-in**, shows who may sign in to the two test apps. The numbers 1 to 6 match the results strip under the diagram. Both start from the same box, **Microsoft Entra ID users**.
 
 **Account lifecycle (top of the diagram)**
 
