@@ -1,165 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1380" width="2400" height="1380" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
-<defs>
-<marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#4A5668" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
-</defs>
-<defs><marker id="ah-dev" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#6B6A64" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-ent" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#0F6CBD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-win" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#1B7F4B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-mdm" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#5B4BB7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-code" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#B07A05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-gap" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#D13438" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-plan" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#8A94A3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="2400" height="1380" fill="#FFFFFF"/>
-<text x="40" y="58" font-size="40" font-weight="700" fill="#2E3A4A">P4: Partner and guest access lifecycle</text>
-<text x="40" y="94" font-size="22" fill="#6B7A8C">An external partner is invited with a sponsor, signs in, is checked by Conditional Access, gets access, is reviewed, and is removed.</text>
-<rect x="30" y="130" width="566" height="640" rx="26" fill="#FAFBFD" stroke="#D3DEEC" stroke-width="2.5"/>
-<text x="56" y="172" font-size="27" font-weight="700" fill="#3B4A5C">Bring the guest in</text>
-<rect x="630" y="130" width="840" height="640" rx="26" fill="#FAFBFD" stroke="#D3DEEC" stroke-width="2.5"/>
-<text x="656" y="172" font-size="27" font-weight="700" fill="#3B4A5C">Protect and offer access</text>
-<rect x="1504" y="130" width="840" height="640" rx="26" fill="#FAFBFD" stroke="#D3DEEC" stroke-width="2.5"/>
-<text x="1530" y="172" font-size="27" font-weight="700" fill="#3B4A5C">Review and remove</text>
-<rect x="54" y="215" width="244" height="215" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="176.0" y="294.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">1  Invite</text>
-<text x="176.0" y="325.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Guest tester</text>
-<text x="176.0" y="350.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">P4 Partner one</text>
-<text x="176.0" y="375.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Sponsor set on each</text>
-<rect x="328" y="215" width="244" height="215" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="450.0" y="294.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">2  Sign in</text>
-<text x="450.0" y="325.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">One-time passcode</text>
-<text x="450.0" y="350.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Reaches My Apps</text>
-<text x="450.0" y="375.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">(no apps yet)</text>
-<circle cx="328" cy="215" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
-<text x="328" y="222" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">1</text>
-<rect x="654" y="215" width="244" height="215" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="776.0" y="294.0" text-anchor="middle" font-size="17.6" font-weight="700" fill="#0B2A4A">3  Conditional Access</text>
-<text x="776.0" y="325.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">P4-Guests-Require-MFA</text>
-<text x="776.0" y="350.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Report-only</text>
-<text x="776.0" y="375.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Guests only</text>
-<circle cx="654" cy="215" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
-<text x="654" y="222" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">2</text>
-<rect x="928" y="215" width="244" height="215" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="1050.0" y="294.0" text-anchor="middle" font-size="21.7" font-weight="700" fill="#0B2A4A">4  Access package</text>
-<text x="1050.0" y="325.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Catalog P4-Partners</text>
-<text x="1050.0" y="350.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">P4 Partner Access</text>
-<text x="1050.0" y="375.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">30-day expiry</text>
-<circle cx="928" cy="215" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
-<text x="928" y="222" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">3</text>
-<rect x="1202" y="215" width="244" height="215" rx="16" fill="#FFFFFF" stroke="#8A94A3" stroke-width="2.5" stroke-dasharray="9 6"/>
-<text x="1324.0" y="294.0" text-anchor="middle" font-size="18.4" font-weight="700" fill="#4A5668">5  Request, approval</text>
-<text x="1324.0" y="325.0" text-anchor="middle" font-size="19.0" fill="#4A5668" opacity="0.9">Sponsor approves</text>
-<text x="1324.0" y="350.0" text-anchor="middle" font-size="19.0" fill="#4A5668" opacity="0.9">Fallback: Abhi Admin</text>
-<text x="1324.0" y="375.0" text-anchor="middle" font-size="19.0" fill="#4A5668" opacity="0.9">NOT TESTED</text>
-<circle cx="1202" cy="215" r="19" fill="#fff" stroke="#8A94A3" stroke-width="3"/>
-<text x="1202" y="222" text-anchor="middle" font-size="21" font-weight="700" fill="#8A94A3">7</text>
-<rect x="1528" y="215" width="244" height="215" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="1650.0" y="294.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">6  Group access</text>
-<text x="1650.0" y="325.0" text-anchor="middle" font-size="16.0" fill="#0B2A4A" opacity="0.9">P4-Partner-Access</text>
-<text x="1650.0" y="350.0" text-anchor="middle" font-size="16.0" fill="#0B2A4A" opacity="0.9">Guests added by hand</text>
-<text x="1650.0" y="375.0" text-anchor="middle" font-size="16.0" fill="#0B2A4A" opacity="0.9">so the review has members</text>
-<rect x="1802" y="215" width="244" height="215" rx="16" fill="#EEEAFB" stroke="#5B4BB7" stroke-width="2.5"/>
-<text x="1924.0" y="294.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#2A2159">7  Access review</text>
-<text x="1924.0" y="325.0" text-anchor="middle" font-size="19.0" fill="#2A2159" opacity="0.9">P4-Guest-Review</text>
-<text x="1924.0" y="350.0" text-anchor="middle" font-size="19.0" fill="#2A2159" opacity="0.9">Guests only</text>
-<text x="1924.0" y="375.0" text-anchor="middle" font-size="19.0" fill="#2A2159" opacity="0.9">No answer = remove</text>
-<rect x="2076" y="215" width="244" height="215" rx="16" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2.5"/>
-<text x="2198.0" y="294.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0E3B24">8  Remove</text>
-<text x="2198.0" y="325.0" text-anchor="middle" font-size="16.0" fill="#0E3B24" opacity="0.9">Disabled: sign-in blocked</text>
-<text x="2198.0" y="350.0" text-anchor="middle" font-size="16.0" fill="#0E3B24" opacity="0.9">Deleted: 30-day recovery</text>
-<text x="2198.0" y="375.0" text-anchor="middle" font-size="16.0" fill="#0E3B24" opacity="0.9">Audit log entries</text>
-<circle cx="2076" cy="215" r="19" fill="#fff" stroke="#1B7F4B" stroke-width="3"/>
-<text x="2076" y="222" text-anchor="middle" font-size="21" font-weight="700" fill="#1B7F4B">6</text>
-<polyline points="298,322.5 328,322.5" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="572,322.5 654,322.5" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="898,322.5 928,322.5" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1172,322.5 1202,322.5" fill="none" stroke="#8A94A3" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-plan)"/>
-<polyline points="1446,322.5 1528,322.5" fill="none" stroke="#8A94A3" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-plan)"/>
-<polyline points="1772,322.5 1802,322.5" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="2046,322.5 2076,322.5" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<text x="1054" y="480" text-anchor="middle" font-size="21" font-weight="700" fill="#D13438" paint-order="stroke" stroke="#FAFBFD" stroke-width="7">Red dashed boxes are problems seen while testing</text>
-<rect x="54" y="525" width="244" height="190" rx="16" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5" stroke-dasharray="9 6"/>
-<text x="176.0" y="604.0" text-anchor="middle" font-size="19.4" font-weight="700" fill="#5C1517">One guest per email</text>
-<text x="176.0" y="635.0" text-anchor="middle" font-size="14.3" fill="#5C1517" opacity="0.9">A second invite for an</text>
-<text x="176.0" y="660.0" text-anchor="middle" font-size="14.3" fill="#5C1517" opacity="0.9">existing address was refused</text>
-<polyline points="176.0,430 176.0,525" fill="none" stroke="#D13438" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-gap)"/>
-<rect x="328" y="525" width="244" height="190" rx="16" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5" stroke-dasharray="9 6"/>
-<text x="450.0" y="604.0" text-anchor="middle" font-size="15.4" font-weight="700" fill="#5C1517">Invitation email missing</text>
-<text x="450.0" y="635.0" text-anchor="middle" font-size="14.3" fill="#5C1517" opacity="0.9">It never arrived. Redemption</text>
-<text x="450.0" y="660.0" text-anchor="middle" font-size="14.3" fill="#5C1517" opacity="0.9">worked. Cause not found</text>
-<polyline points="450.0,430 450.0,525" fill="none" stroke="#D13438" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-gap)"/>
-<rect x="1528" y="525" width="244" height="190" rx="16" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5" stroke-dasharray="9 6"/>
-<text x="1650.0" y="604.0" text-anchor="middle" font-size="17.6" font-weight="700" fill="#5C1517">Review on empty group</text>
-<text x="1650.0" y="635.0" text-anchor="middle" font-size="14.8" fill="#5C1517" opacity="0.9">A one-time review snapshots</text>
-<text x="1650.0" y="660.0" text-anchor="middle" font-size="14.8" fill="#5C1517" opacity="0.9">members when it starts</text>
-<circle cx="1528" cy="525" r="19" fill="#fff" stroke="#D13438" stroke-width="3"/>
-<text x="1528" y="532" text-anchor="middle" font-size="21" font-weight="700" fill="#D13438">4</text>
-<polyline points="1650.0,430 1650.0,525" fill="none" stroke="#D13438" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-gap)"/>
-<rect x="1802" y="525" width="244" height="190" rx="16" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5" stroke-dasharray="9 6"/>
-<text x="1924.0" y="604.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#5C1517">Helper said Deny</text>
-<text x="1924.0" y="635.0" text-anchor="middle" font-size="16.0" fill="#5C1517" opacity="0.9">Reviewer approved against</text>
-<text x="1924.0" y="660.0" text-anchor="middle" font-size="16.0" fill="#5C1517" opacity="0.9">the recommendation</text>
-<circle cx="1802" cy="525" r="19" fill="#fff" stroke="#D13438" stroke-width="3"/>
-<text x="1802" y="532" text-anchor="middle" font-size="21" font-weight="700" fill="#D13438">5</text>
-<polyline points="1924.0,430 1924.0,525" fill="none" stroke="#D13438" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-gap)"/>
-<rect x="2076" y="525" width="244" height="190" rx="16" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5" stroke-dasharray="9 6"/>
-<text x="2198.0" y="604.0" text-anchor="middle" font-size="15.4" font-weight="700" fill="#5C1517">Two guests, two outcomes</text>
-<text x="2198.0" y="635.0" text-anchor="middle" font-size="13.8" fill="#5C1517" opacity="0.9">One was disabled, a different</text>
-<text x="2198.0" y="660.0" text-anchor="middle" font-size="13.8" fill="#5C1517" opacity="0.9">one was deleted</text>
-<polyline points="2198.0,430 2198.0,525" fill="none" stroke="#D13438" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-gap)"/>
-<line x1="40" y1="822" x2="2360" y2="822" stroke="#D9E5F2" stroke-width="2"/>
-<text x="40" y="854" font-size="26" font-weight="700" fill="#3B4A5C">What each numbered point showed</text>
-<rect x="40.0" y="884" width="757.3333333333334" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
-<circle cx="74.0" cy="918" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
-<text x="74.0" y="925" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">1</text>
-<text x="106.0" y="924" font-size="22.0" font-weight="700" fill="#2E3A4A">Passcode sign-in works</text>
-<text x="62.0" y="958" font-size="19" fill="#44546A">Guest redeemed the invite with a one-time passcode and reached My Apps</text>
-<text x="779.3333333333334" y="1018" text-anchor="end" font-size="17" fill="#7A8AA0">README 4.1</text>
-<rect x="821.3333333333334" y="884" width="757.3333333333334" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
-<circle cx="855.3333333333334" cy="918" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
-<text x="855.3333333333334" y="925" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">2</text>
-<text x="887.3333333333334" y="924" font-size="22.0" font-weight="700" fill="#2E3A4A">Guest MFA is recorded</text>
-<text x="843.3333333333334" y="958" font-size="19" fill="#44546A">Report-only tab: MFA would be required. CA301 showed the same result</text>
-<text x="1560.6666666666667" y="1018" text-anchor="end" font-size="17" fill="#7A8AA0">p4-14, p4-15</text>
-<rect x="1602.6666666666667" y="884" width="757.3333333333334" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
-<circle cx="1636.6666666666667" cy="918" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
-<text x="1636.6666666666667" y="925" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">3</text>
-<text x="1668.6666666666667" y="924" font-size="22.0" font-weight="700" fill="#2E3A4A">Catalog and package built</text>
-<text x="1624.6666666666667" y="958" font-size="19" fill="#44546A">External users enabled. Sponsor approval, justification, 30-day expiry</text>
-<text x="2342.0" y="1018" text-anchor="end" font-size="17" fill="#7A8AA0">p4-02, p4-06, p4-07</text>
-<rect x="40.0" y="1046" width="757.3333333333334" height="146" rx="14" fill="#FDF3F3" stroke="#D13438" stroke-width="2"/>
-<circle cx="74.0" cy="1080" r="19" fill="#fff" stroke="#D13438" stroke-width="3"/>
-<text x="74.0" y="1087" text-anchor="middle" font-size="21" font-weight="700" fill="#D13438">4</text>
-<text x="106.0" y="1086" font-size="22.0" font-weight="700" fill="#2E3A4A">A review takes a snapshot</text>
-<text x="62.0" y="1120" font-size="19" fill="#44546A">The first review ran on an empty group and had nothing to review. Recreated</text>
-<text x="62.0" y="1144" font-size="19" fill="#44546A">after adding guests</text>
-<text x="779.3333333333334" y="1180" text-anchor="end" font-size="17" fill="#7A8AA0">p4-18 to p4-20</text>
-<rect x="821.3333333333334" y="1046" width="757.3333333333334" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
-<circle cx="855.3333333333334" cy="1080" r="19" fill="#fff" stroke="#5B4BB7" stroke-width="3"/>
-<text x="855.3333333333334" y="1087" text-anchor="middle" font-size="21" font-weight="700" fill="#5B4BB7">5</text>
-<text x="887.3333333333334" y="1086" font-size="22.0" font-weight="700" fill="#2E3A4A">Reviewer overrode the helper</text>
-<text x="843.3333333333334" y="1120" font-size="19" fill="#44546A">Helper recommended Deny (30 days with no sign-in). The reviewer approved</text>
-<text x="1560.6666666666667" y="1180" text-anchor="end" font-size="17" fill="#7A8AA0">p4-19</text>
-<rect x="1602.6666666666667" y="1046" width="757.3333333333334" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
-<circle cx="1636.6666666666667" cy="1080" r="19" fill="#fff" stroke="#1B7F4B" stroke-width="3"/>
-<text x="1636.6666666666667" y="1087" text-anchor="middle" font-size="21" font-weight="700" fill="#1B7F4B">6</text>
-<text x="1668.6666666666667" y="1086" font-size="22.0" font-weight="700" fill="#2E3A4A">Disable blocks, delete is recoverable</text>
-<text x="1624.6666666666667" y="1120" font-size="19" fill="#44546A">Disabled guest: &quot;Your account has been locked&quot;, failure in the sign-in log.</text>
-<text x="1624.6666666666667" y="1144" font-size="19" fill="#44546A">Deleted guest: kept in Deleted users for 30 days</text>
-<text x="2342.0" y="1180" text-anchor="end" font-size="17" fill="#7A8AA0">p4-22 to p4-24</text>
-<rect x="40.0" y="1208" width="757.3333333333334" height="146" rx="14" fill="#FFFFFF" stroke="#8A94A3" stroke-width="2" stroke-dasharray="9 6"/>
-<circle cx="74.0" cy="1242" r="19" fill="#fff" stroke="#8A94A3" stroke-width="3"/>
-<text x="74.0" y="1249" text-anchor="middle" font-size="21" font-weight="700" fill="#8A94A3">7</text>
-<text x="106.0" y="1248" font-size="22.0" font-weight="700" fill="#2E3A4A">Not tested: request and approval</text>
-<text x="62.0" y="1282" font-size="19" fill="#44546A">The guest could not request the package, so sponsor approval and expiry</text>
-<text x="62.0" y="1306" font-size="19" fill="#44546A">were not run (README section 6)</text>
-<rect x="821.3333333333334" y="1208" width="757.3333333333334" height="146" rx="14" fill="#FFFFFF" stroke="#D9E5F2" stroke-width="2"/>
-<rect x="841.3333333333334" y="1226" width="24" height="24" rx="5" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2"/>
-<text x="875.3333333333334" y="1244" font-size="17" fill="#44546A">Microsoft Entra</text>
-<rect x="1220.0" y="1226" width="24" height="24" rx="5" fill="#EEEAFB" stroke="#5B4BB7" stroke-width="2"/>
-<text x="1254.0" y="1244" font-size="17" fill="#44546A">Governance control</text>
-<rect x="841.3333333333334" y="1260" width="24" height="24" rx="5" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2"/>
-<text x="875.3333333333334" y="1278" font-size="17" fill="#44546A">Result seen</text>
-<rect x="1220.0" y="1260" width="24" height="24" rx="5" fill="#FDE9EA" stroke="#D13438" stroke-width="2"/>
-<text x="1254.0" y="1278" font-size="17" fill="#44546A">Found in testing</text>
-<rect x="841.3333333333334" y="1294" width="24" height="24" rx="5" fill="#FFFFFF" stroke="#8A94A3" stroke-width="2" stroke-dasharray="5 3"/>
-<text x="875.3333333333334" y="1312" font-size="17" fill="#44546A">Built, not tested</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMGNlMmQ0Mi01OGFmLTRmYzgtYjFiNS00ZjM3ODU2MGE0MmMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLSnjWqMidggqL4QWn8Ru9kAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkNzdjZjEwNy1lNDVlLTQ4ZTUtODQwMy0zZDhkYmFiYWUwMzhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoGYxVK3LQaPYvV2R3pRDi+QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggcFjTxtPyh6EPuRbKN0ic3n3jxDYUpTHQKxMPgj8JRaqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMYISVQGumYMimFvGiME+o0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIvX2urKbQLdOOJEkkXQSsOFVVbqzVqgJdsOWaKUvtO/ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GU+qZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmEwY2UyZDQyLTU4YWYtNGZjOC1iMWI1LTRmMzc4NTYwYTQyYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJjMjAxNjE3LWJlNWItNDI0OC04MjM5LTA3ZTU1ZmY1M2Y3NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBwWNPG0/KHoQ+5Fso3SJzefePENhSlMdArEw+CPwlFqqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggfjKLjl55NBGHSylgHaaSlOFJRvYrDLrq1YOjaeARTnCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg67hstcBubW/p+dRYZqFu9oSebQUSYDkPT4VT9DOZS0x0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOgX990cT/0MIy9cGrYSn6e/7B3qI7kakn88DMBTnxNxGE992o2Sxus+abHZxok4ri6xIprDALJiWPj9RsBYac8=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1353" width="2200" height="1353" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="2200" height="1353" fill="#FFFFFF"/>
+<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P4: Guest access lifecycle</text>
+<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">A partner guest climbs from invitation to removal. Each step builds on the one before.</text>
+<rect x="60" y="780" width="262" height="230" rx="18" fill="#E6F0FA"/>
+<rect x="60" y="780" width="262" height="10" rx="5" fill="#0F6CBD"/>
+<text x="82" y="832" font-size="19" font-weight="700" fill="#0F6CBD" text-anchor="start">STEP 1</text>
+<text x="82" y="872" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Invite</text>
+<text x="82" y="909" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Guest tester and P4</text>
+<text x="82" y="934" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Partner one, each</text>
+<text x="82" y="959" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">with a sponsor</text>
+<rect x="326" y="728" width="262" height="282" rx="18" fill="#E6F0FA"/>
+<rect x="326" y="728" width="262" height="10" rx="5" fill="#0F6CBD"/>
+<text x="348" y="780" font-size="19" font-weight="700" fill="#0F6CBD" text-anchor="start">STEP 2</text>
+<text x="348" y="820" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Sign in</text>
+<text x="348" y="857" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">One-time passcode,</text>
+<text x="348" y="882" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">then My Apps</text>
+<circle cx="558" cy="724" r="19" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="558" y="731.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<rect x="592" y="676" width="262" height="334" rx="18" fill="#E1F3F3"/>
+<rect x="592" y="676" width="262" height="10" rx="5" fill="#038387"/>
+<text x="614" y="728" font-size="19" font-weight="700" fill="#038387" text-anchor="start">STEP 3</text>
+<text x="614" y="768" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Conditional</text>
+<text x="614" y="797" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Access</text>
+<text x="614" y="834" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">P4-Guests-Require-MFA,</text>
+<text x="614" y="859" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Report-only</text>
+<circle cx="824" cy="672" r="19" fill="#038387" stroke="#038387" stroke-width="3"/>
+<text x="824" y="679.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<rect x="858" y="624" width="262" height="386" rx="18" fill="#E1F3F3"/>
+<rect x="858" y="624" width="262" height="10" rx="5" fill="#038387"/>
+<text x="880" y="676" font-size="19" font-weight="700" fill="#038387" text-anchor="start">STEP 4</text>
+<text x="880" y="716" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Access package</text>
+<text x="880" y="753" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Catalog P4-Partners,</text>
+<text x="880" y="778" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">package P4 Partner</text>
+<text x="880" y="803" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Access, 30-day expiry</text>
+<circle cx="1090" cy="620" r="19" fill="#038387" stroke="#038387" stroke-width="3"/>
+<text x="1090" y="627.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<rect x="1124" y="572" width="262" height="438" rx="18" fill="#FFFFFF" stroke="#6B7A8C" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="1124" y1="572" x2="1386" y2="572" stroke="#6B7A8C" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="1146" y="624" font-size="19" font-weight="700" fill="#6B7A8C" text-anchor="start">STEP 5</text>
+<text x="1146" y="664" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Request and</text>
+<text x="1146" y="693" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">approval</text>
+<text x="1146" y="730" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Guest could not</text>
+<text x="1146" y="755" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">request the package</text>
+<circle cx="1356" cy="568" r="19" fill="#fff" stroke="#6B7A8C" stroke-width="3"/>
+<text x="1356" y="575.5" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="middle">7</text>
+<rect x="1390" y="520" width="262" height="490" rx="18" fill="#E3F3EA"/>
+<rect x="1390" y="520" width="262" height="10" rx="5" fill="#1B7F4B"/>
+<text x="1412" y="572" font-size="19" font-weight="700" fill="#1B7F4B" text-anchor="start">STEP 6</text>
+<text x="1412" y="612" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Group access</text>
+<text x="1412" y="649" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Membership of</text>
+<text x="1412" y="674" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">P4-Partner-Access</text>
+<text x="1412" y="699" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">gives the app</text>
+<rect x="1656" y="468" width="262" height="542" rx="18" fill="#EEEAFB"/>
+<rect x="1656" y="468" width="262" height="10" rx="5" fill="#5B4BB7"/>
+<text x="1678" y="520" font-size="19" font-weight="700" fill="#5B4BB7" text-anchor="start">STEP 7</text>
+<text x="1678" y="560" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Access review</text>
+<text x="1678" y="597" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">P4-Guest-Review. No</text>
+<text x="1678" y="622" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">answer = remove</text>
+<circle cx="1888" cy="464" r="19" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="1888" y="471.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<circle cx="1838" cy="464" r="19" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="1838" y="471.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<rect x="1922" y="416" width="262" height="594" rx="18" fill="#FDE9EA"/>
+<rect x="1922" y="416" width="262" height="10" rx="5" fill="#D13438"/>
+<text x="1944" y="468" font-size="19" font-weight="700" fill="#D13438" text-anchor="start">STEP 8</text>
+<text x="1944" y="508" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Remove</text>
+<text x="1944" y="545" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Disable, delete,</text>
+<text x="1944" y="570" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">audit log</text>
+<circle cx="2154" cy="412" r="19" fill="#D13438" stroke="#D13438" stroke-width="3"/>
+<text x="2154" y="419.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="60" y="196" font-size="20" font-weight="700" fill="#D13438" text-anchor="start">ISSUES SEEN ON THE WAY</text>
+<line x1="60" y1="208" x2="900" y2="208" stroke="#D13438" stroke-width="2" stroke-linecap="round"/>
+<circle cx="72" cy="243" r="6" fill="#D13438"/>
+<text x="92" y="250" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">One guest per email address: a second invite for the same email needs a</text>
+<text x="92" y="276" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">different address</text>
+<text x="92" y="250" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">One guest per email address: a second invite for the same email needs a</text>
+<text x="92" y="276" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">different address</text>
+<circle cx="72" cy="309" r="6" fill="#D13438"/>
+<text x="92" y="316" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The invitation email did not arrive: redeemed through the invite link</text>
+<text x="92" y="342" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">instead</text>
+<text x="92" y="316" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The invitation email did not arrive: redeemed through the invite link</text>
+<text x="92" y="342" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">instead</text>
+<circle cx="72" cy="375" r="6" fill="#D13438"/>
+<text x="92" y="382" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The first review ran on an empty group, so it had nothing to review</text>
+<text x="92" y="382" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The first review ran on an empty group, so it had nothing to review</text>
+<circle cx="72" cy="415" r="6" fill="#D13438"/>
+<text x="92" y="422" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The helper recommended Deny, the reviewer approved</text>
+<text x="92" y="422" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The helper recommended Deny, the reviewer approved</text>
+<circle cx="72" cy="455" r="6" fill="#D13438"/>
+<text x="92" y="462" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">Two guests, two outcomes: one disabled and still recoverable, one</text>
+<text x="92" y="488" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">deleted</text>
+<text x="92" y="462" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">Two guests, two outcomes: one disabled and still recoverable, one</text>
+<text x="92" y="488" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">deleted</text>
+<line x1="40" y1="1058" x2="2160" y2="1058" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
+<text x="40" y="1092" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
+<line x1="40" y1="1150" x2="2160" y2="1150" stroke="#D9E5F2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="60.0" cy="1150" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="60.0" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="44.0" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Passcode sign-in works</text>
+<text x="44.0" y="1228" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Guest signs in with a</text>
+<text x="44.0" y="1251" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">one-time passcode and</text>
+<text x="44.0" y="1274" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">reaches My Apps</text>
+<circle cx="362.85714285714283" cy="1150" r="18" fill="#038387" stroke="#038387" stroke-width="3"/>
+<text x="362.85714285714283" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="346.85714285714283" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Guest MFA is recorded</text>
+<text x="346.85714285714283" y="1228" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">CA policy is Report-only.</text>
+<text x="346.85714285714283" y="1251" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">The log shows what it would</text>
+<text x="346.85714285714283" y="1274" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">have done. CA301 the same</text>
+<circle cx="665.7142857142857" cy="1150" r="18" fill="#038387" stroke="#038387" stroke-width="3"/>
+<text x="665.7142857142857" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="649.7142857142857" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Catalog and package</text>
+<text x="649.7142857142857" y="1224" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">built</text>
+<text x="649.7142857142857" y="1254" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Sponsor approval,</text>
+<text x="649.7142857142857" y="1277" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">justification required,</text>
+<text x="649.7142857142857" y="1300" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">30-day expiry</text>
+<circle cx="968.5714285714284" cy="1150" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="968.5714285714284" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="952.5714285714284" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">A review takes a</text>
+<text x="952.5714285714284" y="1224" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">snapshot</text>
+<text x="952.5714285714284" y="1254" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">The first review ran on an</text>
+<text x="952.5714285714284" y="1277" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">empty group and reviewed</text>
+<text x="952.5714285714284" y="1300" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">nobody</text>
+<circle cx="1271.4285714285713" cy="1150" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="1271.4285714285713" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1255.4285714285713" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Reviewer overrode the</text>
+<text x="1255.4285714285713" y="1224" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">helper</text>
+<text x="1255.4285714285713" y="1254" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Helper recommended Deny, the</text>
+<text x="1255.4285714285713" y="1277" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">reviewer approved</text>
+<circle cx="1574.2857142857142" cy="1150" r="18" fill="#D13438" stroke="#D13438" stroke-width="3"/>
+<text x="1574.2857142857142" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1558.2857142857142" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Disable blocks, delete</text>
+<text x="1558.2857142857142" y="1224" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">is recoverable</text>
+<text x="1558.2857142857142" y="1254" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">&quot;Your account has been</text>
+<text x="1558.2857142857142" y="1277" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">locked&quot;. A deleted guest is</text>
+<text x="1558.2857142857142" y="1300" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">kept for 30 days</text>
+<circle cx="1877.1428571428569" cy="1150" r="18" fill="#fff" stroke="#6B7A8C" stroke-width="3"/>
+<text x="1877.1428571428569" y="1157.5" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="middle">7</text>
+<text x="1861.1428571428569" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Not tested: request</text>
+<text x="1861.1428571428569" y="1224" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">and approval</text>
+<text x="1861.1428571428569" y="1254" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">The guest could not request</text>
+<text x="1861.1428571428569" y="1277" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">the package (README section</text>
+<text x="1861.1428571428569" y="1300" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">6)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2NmE1ZTkzOS03OWViLTQ3MzItYTFjNS1hZmQ4MGNlYzU3ZGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBZU76p42ud2x1ohVVAkGsAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjNWUzNzM3Ni03OTJlLTQ1ZWYtYWIzNS0xNmFkNjZlNmE5NGJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoUBlRxeCnV5EbGyfEA50sRwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggPhZkryrcc27EU4z9XwLzz3ZXgmF1Yb4rgJgmh2ghm3ukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaG/+AOO2pY64FXV/k8EkXCIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPWfk2WWHLn1GvYcuKKNlmMlUdIAAZV7Jm+2PZwIXw1vZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GT9IZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjY2YTVlOTM5LTc5ZWItNDczMi1hMWM1LWFmZDgwY2VjNTdkYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmIzZWI5OTc0LWQyYTctNGNlYi04MmI4LTM0MWU5OWQ0MDI0MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA+FmSvKtxzbsRTjP1fAvPPdleCYXVhviuAmCaHaCGbe6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggd1BKgo3nOzDAlq8tGvqDV39RK7FY/4h7xtgvH8gq4N6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggZUa2Ybabb1Y8GyJbKeAYWo+5FrTLftq3DQFkqnykzOl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAz6yt3W1QAMdQDJlOA513Gts+L4TnWhTpFaCLzQe1BMD3Ga/oZfusZBKLz92uBIs9VUuuUMReBfCsbZ8QbX11U=</c2pa:manifest></metadata></svg>
