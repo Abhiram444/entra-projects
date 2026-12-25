@@ -1,208 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1854" width="2400" height="1854" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
-<defs>
-<marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#4A5668" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
-</defs>
-<defs><marker id="ah-dev" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#6B6A64" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-ent" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#0F6CBD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-win" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#1B7F4B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-mdm" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#5B4BB7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-code" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#B07A05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-gap" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#D13438" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<defs><marker id="ah-plan" viewBox="0 0 12 12" refX="10" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#8A94A3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="2400" height="1854" fill="#FFFFFF"/>
-<text x="40" y="58" font-size="40" font-weight="700" fill="#2E3A4A">Entra Projects: one tenant, every kind of identity</text>
-<text x="40" y="94" font-size="22" fill="#6B7A8C">Seven projects in one dedicated test tenant. Each row follows one kind of identity from where it starts to what the test showed.</text>
-<rect x="30" y="130" width="570" height="1438" rx="26" fill="#FAFBFD" stroke="#D3DEEC" stroke-width="2.5"/>
-<text x="56" y="172" font-size="27" font-weight="700" fill="#3B4A5C">Who or what</text>
-<text x="56" y="200" font-size="19" fill="#6B7A8C">The kind of identity</text>
-<rect x="620" y="130" width="570" height="1438" rx="26" fill="#FAFBFD" stroke="#D3DEEC" stroke-width="2.5"/>
-<text x="646" y="172" font-size="27" font-weight="700" fill="#3B4A5C">What I built</text>
-<text x="646" y="200" font-size="19" fill="#6B7A8C">Controls and services</text>
-<rect x="1210" y="130" width="570" height="1438" rx="26" fill="#FAFBFD" stroke="#D3DEEC" stroke-width="2.5"/>
-<text x="1236" y="172" font-size="27" font-weight="700" fill="#3B4A5C">What it protects</text>
-<text x="1236" y="200" font-size="19" fill="#6B7A8C">The result in the tenant</text>
-<rect x="1800" y="130" width="570" height="1438" rx="26" fill="#FAFBFD" stroke="#D3DEEC" stroke-width="2.5"/>
-<text x="1826" y="172" font-size="27" font-weight="700" fill="#3B4A5C">What the test showed</text>
-<text x="1826" y="200" font-size="19" fill="#6B7A8C">Tested, with screenshots</text>
-<rect x="60" y="230" width="298" height="38" rx="19" fill="#6B7A8C"/>
-<text x="209.0" y="256" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">P0  FOUNDATION</text>
-<rect x="60" y="278" width="510" height="118" rx="16" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2.5"/>
-<text x="315.0" y="321.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#2B2A26">Admin scripts</text>
-<text x="315.0" y="352.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">PowerShell 7, Graph SDK</text>
-<text x="315.0" y="377.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">CSV of test users</text>
-<rect x="650" y="278" width="510" height="118" rx="16" fill="#FFF4D6" stroke="#B07A05" stroke-width="2.5"/>
-<text x="905.0" y="321.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#4A3300">Safe automation</text>
-<text x="905.0" y="352.0" text-anchor="middle" font-size="19.0" fill="#4A3300" opacity="0.9">Validation, -WhatIf, safety cap</text>
-<text x="905.0" y="377.0" text-anchor="middle" font-size="19.0" fill="#4A3300" opacity="0.9">Certificate sign-in, read-only</text>
-<rect x="1240" y="278" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="1495.0" y="321.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Test users in iam-lab</text>
-<text x="1495.0" y="352.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Tagged IAM-Lab-Test</text>
-<text x="1495.0" y="377.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Removable by tag</text>
-<rect x="1830" y="278" width="510" height="118" rx="16" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2.5"/>
-<text x="2085.0" y="321.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0E3B24">Test result</text>
-<text x="2085.0" y="352.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">20 users created, re-run skipped all 20</text>
-<text x="2085.0" y="377.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">Write by the app identity refused (403)</text>
-<polyline points="570,337.0 650,337.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1160,337.0 1240,337.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1750,337.0 1830,337.0" fill="none" stroke="#1B7F4B" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-win)"/>
-<rect x="60" y="420" width="286" height="38" rx="19" fill="#0F6CBD"/>
-<text x="203.0" y="446" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">P1  EMPLOYEES</text>
-<rect x="60" y="468" width="510" height="118" rx="16" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2.5"/>
-<text x="315.0" y="511.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#2B2A26">Frappe HR</text>
-<text x="315.0" y="542.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">The HR record is the source</text>
-<text x="315.0" y="567.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">Webhook to a Flask service</text>
-<rect x="650" y="468" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="905.0" y="511.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Provisioning and workflows</text>
-<text x="905.0" y="542.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">API-driven inbound provisioning</text>
-<text x="905.0" y="567.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Joiner, Mover and Leaver workflows</text>
-<rect x="1240" y="468" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="1495.0" y="511.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Users and two SSO test apps</text>
-<text x="1495.0" y="542.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">SAML and OIDC</text>
-<text x="1495.0" y="567.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Assignment decides who signs in</text>
-<rect x="1830" y="468" width="510" height="118" rx="16" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2.5"/>
-<text x="2085.0" y="511.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0E3B24">Test result</text>
-<text x="2085.0" y="542.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">500 employees loaded, 499 users created</text>
-<text x="2085.0" y="567.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">Workflows ran on schedule</text>
-<polyline points="570,527.0 650,527.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1160,527.0 1240,527.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1750,527.0 1830,527.0" fill="none" stroke="#1B7F4B" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-win)"/>
-<rect x="60" y="610" width="250" height="38" rx="19" fill="#8764B8"/>
-<text x="185.0" y="636" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">P2  ADMINS</text>
-<rect x="60" y="658" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="315.0" y="701.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Admin accounts</text>
-<text x="315.0" y="732.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Test admins</text>
-<text x="315.0" y="757.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Two break-glass accounts</text>
-<rect x="650" y="658" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="905.0" y="701.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">PIM, Conditional Access, reviews</text>
-<text x="905.0" y="732.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Eligible roles with MFA and approval</text>
-<text x="905.0" y="757.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Break-glass outside the policies</text>
-<rect x="1240" y="658" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="1495.0" y="701.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Directory roles</text>
-<text x="1495.0" y="732.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">User Administrator</text>
-<text x="1495.0" y="757.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Global Administrator</text>
-<rect x="1830" y="658" width="510" height="118" rx="16" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2.5"/>
-<text x="2085.0" y="701.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0E3B24">Test result</text>
-<text x="2085.0" y="732.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">Roles activate for 2 hours only</text>
-<text x="2085.0" y="757.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">A review removed a stale admin</text>
-<polyline points="570,717.0 650,717.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1160,717.0 1240,717.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1750,717.0 1830,717.0" fill="none" stroke="#1B7F4B" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-win)"/>
-<rect x="60" y="800" width="358" height="38" rx="19" fill="#1B7F4B"/>
-<text x="239.0" y="826" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">P3  APPS AND AGENTS</text>
-<rect x="60" y="848" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="315.0" y="891.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Apps, pipelines, AI agents</text>
-<text x="315.0" y="922.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">11 apps, a GitHub repository</text>
-<text x="315.0" y="947.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">An AI agent blueprint</text>
-<rect x="650" y="848" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="905.0" y="891.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Owners and credentials</text>
-<text x="905.0" y="922.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Owners added, secret rotated</text>
-<text x="905.0" y="947.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Federated credential, agent sponsor</text>
-<rect x="1240" y="848" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="1495.0" y="891.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Reviewed access</text>
-<text x="1495.0" y="922.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Permissions and consent</text>
-<text x="1495.0" y="947.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Sign-in log review</text>
-<rect x="1830" y="848" width="510" height="118" rx="16" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2.5"/>
-<text x="2085.0" y="891.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0E3B24">Test result</text>
-<text x="2085.0" y="922.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">8 of 11 apps had no owner, all have one now</text>
-<text x="2085.0" y="947.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">Federated credential saved</text>
-<polyline points="570,907.0 650,907.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1160,907.0 1240,907.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1750,907.0 1830,907.0" fill="none" stroke="#1B7F4B" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-win)"/>
-<rect x="60" y="990" width="274" height="38" rx="19" fill="#B07A05"/>
-<text x="197.0" y="1016" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">P4  PARTNERS</text>
-<rect x="60" y="1038" width="510" height="118" rx="16" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2.5"/>
-<text x="315.0" y="1081.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#2B2A26">Partner guests</text>
-<text x="315.0" y="1112.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">Invited with an internal sponsor</text>
-<text x="315.0" y="1137.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">One-time passcode sign-in</text>
-<rect x="650" y="1038" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="905.0" y="1081.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Access and review</text>
-<text x="905.0" y="1112.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Access package, guest MFA policy</text>
-<text x="905.0" y="1137.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Access review</text>
-<rect x="1240" y="1038" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="1495.0" y="1081.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Lifecycle end</text>
-<text x="1495.0" y="1112.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Disable, then delete</text>
-<text x="1495.0" y="1137.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">30 days to recover</text>
-<rect x="1830" y="1038" width="510" height="118" rx="16" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2.5"/>
-<text x="2085.0" y="1081.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0E3B24">Test result</text>
-<text x="2085.0" y="1112.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">Guest MFA recorded in Report-only</text>
-<text x="2085.0" y="1137.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">A disabled guest was blocked</text>
-<polyline points="570,1097.0 650,1097.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1160,1097.0 1240,1097.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1750,1097.0 1830,1097.0" fill="none" stroke="#1B7F4B" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-win)"/>
-<rect x="60" y="1180" width="334" height="38" rx="19" fill="#038387"/>
-<text x="227.0" y="1206" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">P5  REMOTE ACCESS</text>
-<rect x="60" y="1228" width="510" height="118" rx="16" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2.5"/>
-<text x="315.0" y="1271.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#2B2A26">Remote Mac</text>
-<text x="315.0" y="1302.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">Global Secure Access client</text>
-<text x="315.0" y="1327.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">Enrolled in Intune</text>
-<rect x="650" y="1228" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="905.0" y="1271.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Private Access, Application Proxy</text>
-<text x="905.0" y="1302.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">MFA from Conditional Access</text>
-<text x="905.0" y="1327.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Connector makes outbound calls only</text>
-<rect x="1240" y="1228" width="510" height="118" rx="16" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2.5"/>
-<text x="1495.0" y="1271.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#2B2A26">Private app on Windows Server</text>
-<text x="1495.0" y="1302.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">IIS app with Kerberos SSO</text>
-<text x="1495.0" y="1327.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">No VPN, no inbound port</text>
-<rect x="1830" y="1228" width="510" height="118" rx="16" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2.5"/>
-<text x="2085.0" y="1271.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0E3B24">Test result</text>
-<text x="2085.0" y="1302.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">The Mac reached one app with MFA</text>
-<text x="2085.0" y="1327.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">A stopped connector was found and fixed</text>
-<polyline points="570,1287.0 650,1287.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1160,1287.0 1240,1287.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1750,1287.0 1830,1287.0" fill="none" stroke="#1B7F4B" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-win)"/>
-<rect x="60" y="1370" width="430" height="38" rx="19" fill="#CA5010"/>
-<text x="275.0" y="1396" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">P6  ON-PREMISES DIRECTORY</text>
-<rect x="60" y="1418" width="510" height="118" rx="16" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2.5"/>
-<text x="315.0" y="1461.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#2B2A26">Active Directory on a DC</text>
-<text x="315.0" y="1492.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">iamlab.local, AD CS root CA</text>
-<text x="315.0" y="1517.0" text-anchor="middle" font-size="19.0" fill="#2B2A26" opacity="0.9">AD FS farm</text>
-<rect x="650" y="1418" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="905.0" y="1461.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Entra Connect, LDAPS, AD FS</text>
-<text x="905.0" y="1492.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Password hash sync of one OU</text>
-<text x="905.0" y="1517.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">AD FS trust for a test app</text>
-<rect x="1240" y="1418" width="510" height="118" rx="16" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5"/>
-<text x="1495.0" y="1461.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0B2A4A">Synced users and an SSO app</text>
-<text x="1495.0" y="1492.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Three test users in Entra</text>
-<text x="1495.0" y="1517.0" text-anchor="middle" font-size="19.0" fill="#0B2A4A" opacity="0.9">Test app moved to Entra SSO</text>
-<rect x="1830" y="1418" width="510" height="118" rx="16" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2.5"/>
-<text x="2085.0" y="1461.0" text-anchor="middle" font-size="23.0" font-weight="700" fill="#0E3B24">Test result</text>
-<text x="2085.0" y="1492.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">LDAPS works, 84 sync runs all success</text>
-<text x="2085.0" y="1517.0" text-anchor="middle" font-size="19.0" fill="#0E3B24" opacity="0.9">Synced user signed in, NameID = UPN</text>
-<polyline points="570,1477.0 650,1477.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1160,1477.0 1240,1477.0" fill="none" stroke="#0F6CBD" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah-ent)"/>
-<polyline points="1750,1477.0 1830,1477.0" fill="none" stroke="#1B7F4B" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-win)"/>
-<polyline points="905.0,1418 905.0,1347" fill="none" stroke="#0F6CBD" stroke-width="3" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ah-ent)"/>
-<text x="935.0" y="1372" text-anchor="start" font-size="18" font-weight="600" fill="#3B4A5C" paint-order="stroke" stroke="#FAFBFD" stroke-width="7">P5 used a hand-made AD user. P6 adds the directory sync.</text>
-<line x1="40" y1="1610" x2="2360" y2="1610" stroke="#D9E5F2" stroke-width="2"/>
-<text x="40" y="1642" font-size="26" font-weight="700" fill="#3B4A5C">What connects the projects</text>
-<rect x="40.0" y="1672" width="562.0" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
-<circle cx="74.0" cy="1706" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
-<text x="74.0" y="1713" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">1</text>
-<text x="106.0" y="1712" font-size="22.0" font-weight="700" fill="#2E3A4A">One tenant, one test tag</text>
-<text x="62.0" y="1746" font-size="19" fill="#44546A">All seven run in tenant iam-lab. Test users are tagged</text>
-<text x="62.0" y="1770" font-size="19" fill="#44546A">IAM-Lab-Test (set in P0), so cleanup is safe</text>
-<text x="584.0" y="1806" text-anchor="end" font-size="17" fill="#7A8AA0">P0 to P6</text>
-<rect x="626.0" y="1672" width="562.0" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
-<circle cx="660.0" cy="1706" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
-<text x="660.0" y="1713" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">2</text>
-<text x="692.0" y="1712" font-size="22.0" font-weight="700" fill="#2E3A4A">Same controls, other identities</text>
-<text x="648.0" y="1746" font-size="19" fill="#44546A">Conditional Access, access reviews and owners are used</text>
-<text x="648.0" y="1770" font-size="19" fill="#44546A">for admins, apps, guests and remote users</text>
-<text x="1170.0" y="1806" text-anchor="end" font-size="17" fill="#7A8AA0">P2 to P5</text>
-<rect x="1212.0" y="1672" width="562.0" height="146" rx="14" fill="#F3F6FB" stroke="#D9E5F2" stroke-width="2"/>
-<circle cx="1246.0" cy="1706" r="19" fill="#fff" stroke="#0F6CBD" stroke-width="3"/>
-<text x="1246.0" y="1713" text-anchor="middle" font-size="21" font-weight="700" fill="#0F6CBD">3</text>
-<text x="1278.0" y="1712" font-size="22.0" font-weight="700" fill="#2E3A4A">Cloud meets on-premises</text>
-<text x="1234.0" y="1746" font-size="19" fill="#44546A">P5 reaches a private app. P6 syncs a directory and</text>
-<text x="1234.0" y="1770" font-size="19" fill="#44546A">moves an app from AD FS to Entra SSO</text>
-<text x="1756.0" y="1806" text-anchor="end" font-size="17" fill="#7A8AA0">P5, P6</text>
-<rect x="1798.0" y="1672" width="562.0" height="146" rx="14" fill="#FFFFFF" stroke="#D9E5F2" stroke-width="2"/>
-<rect x="1818.0" y="1690" width="24" height="24" rx="5" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2"/>
-<text x="1852.0" y="1708" font-size="17" fill="#44546A">Microsoft Entra</text>
-<rect x="2099.0" y="1690" width="24" height="24" rx="5" fill="#F4F1EA" stroke="#6B6A64" stroke-width="2"/>
-<text x="2133.0" y="1708" font-size="17" fill="#44546A">Source, client or server</text>
-<rect x="1818.0" y="1724" width="24" height="24" rx="5" fill="#FFF4D6" stroke="#B07A05" stroke-width="2"/>
-<text x="1852.0" y="1742" font-size="17" fill="#44546A">Scripts</text>
-<rect x="2099.0" y="1724" width="24" height="24" rx="5" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="2"/>
-<text x="2133.0" y="1742" font-size="17" fill="#44546A">Test result</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmMGU2NDJlYy04Y2E5LTRiMmMtOTA3NS1lYTI2YjQzYTdlMDEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMTbsLcRD/FU9U1U/SAJ5N4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2MjM2ZWQzOC1mNzU4LTQ5ZjQtOGZjOS1iMjczYzljM2VjN2NscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoXm33eDtMgzy5vLM314N18AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggpOHQ1oa/Vkh6Ajf7tUZs560o4VdCJC3G/f7reo2nDjWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKtd9F56jzrTn+pDO03pdVcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBKld8qQJ2jUxq05wUm00F1O2zFsdrsJmiFpvwRABMU0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWRRZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmYwZTY0MmVjLThjYTktNGIyYy05MDc1LWVhMjZiNDNhN2UwMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNlMWZkZTE4LWM5YzItNGYwYi05ODAyLTdiZjg4ZDI3MTk2YnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCk4dDWhr9WSHoCN/u1RmznrSjhV0IkLcb9/ut6jacONaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbVJY6RPsDh8Xi45LpMZCTdz8UY8xi30XGXvu7whfcpGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggixhtI1ox0WckPWgaml/FaECSun6fvJStR6W0uSZc0iZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAmvg6OU9Zu0m5jGW9L6Op5jTbK3PY217QoMvNg1fmnxprBPeFQivBhmTjHeN2BjhZv4TPOxgId1UaiENNexYS4=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="912" viewBox="0 0 1700 912" font-family="Inter,Arial,sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="100%" height="100%" fill="#fff"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#7C8DA0"/></marker></defs>
+<text x="30" y="40" font-size="26" font-weight="700" fill="#34495E">Seven identity projects in one Microsoft Entra test tenant</text>
+<text x="30" y="66" font-size="15" fill="#5F7084">Each project solves one identity problem in the same dedicated test tenant, iam-lab. The lines show what they share.</text>
+<rect x="30" y="90" width="1640" height="610" rx="16" fill="#E3EEF9" fill-opacity="0.35" stroke="#8FB3D9" stroke-width="1.5" stroke-dasharray="7 6"/><text x="46" y="116" font-size="14" font-weight="700" fill="#8FB3D9" style="letter-spacing:.5px">TEST TENANT iam-lab (trial licences, test users tagged Department = IAM-Lab-Test)</text>
+<polyline points="335,405.0 377.5,405.0 377.5,190.0 420,190.0" fill="none" stroke="#7C8DA0" stroke-width="1.6"  marker-end="url(#ar)"/>
+<polyline points="335,405.0 377.5,405.0 377.5,340.0 420,340.0" fill="none" stroke="#7C8DA0" stroke-width="1.6"  marker-end="url(#ar)"/>
+<polyline points="335,405.0 377.5,405.0 377.5,490.0 420,490.0" fill="none" stroke="#7C8DA0" stroke-width="1.6"  marker-end="url(#ar)"/>
+<polyline points="335,405.0 377.5,405.0 377.5,640.0 420,640.0" fill="none" stroke="#7C8DA0" stroke-width="1.6"  marker-end="url(#ar)"/>
+<polyline points="840,340.0 925.0,340.0 925.0,365.0 1010,365.0" fill="none" stroke="#7C8DA0" stroke-width="1.6"  marker-end="url(#ar)"/>
+<polyline points="840,640.0 925.0,640.0 925.0,365.0 1010,365.0" fill="none" stroke="#7C8DA0" stroke-width="1.6"  marker-end="url(#ar)"/>
+<polyline points="1175.0,430 1175.0,480" fill="none" stroke="#7C8DA0" stroke-width="1.6"  marker-end="url(#ar)"/>
+<rect x="1077.0" y="443.0" width="196" height="24" rx="12" fill="#fff" stroke="#C9D2DC"/><text x="1175.0" y="460.0" font-size="13" text-anchor="middle" fill="#34495E">same Windows Server and AD</text>
+<rect x="55" y="330" width="280" height="150" rx="12" fill="#F0F2F6" stroke="#A9B4C1" stroke-width="1.5" />
+<text x="195.0" y="391.0" font-size="16" font-weight="700" text-anchor="middle" fill="#34495E">P0 Foundation</text>
+<text x="195.0" y="413.0" font-size="13" text-anchor="middle" fill="#5F7084">Safe user scripts and a certificate</text>
+<text x="195.0" y="430.0" font-size="13" text-anchor="middle" fill="#5F7084">app that can only read</text>
+<rect x="420" y="135" width="420" height="110" rx="12" fill="#E3EEF9" stroke="#8FB3D9" stroke-width="1.5" />
+<text x="630.0" y="176.0" font-size="16" font-weight="700" text-anchor="middle" fill="#34495E">P1 Employees</text>
+<text x="630.0" y="198.0" font-size="13" text-anchor="middle" fill="#5F7084">HR changes reach Entra. 499 users created. Access follows</text>
+<text x="630.0" y="215.0" font-size="13" text-anchor="middle" fill="#5F7084">assignment</text>
+<rect x="420" y="285" width="420" height="110" rx="12" fill="#ECE6F6" stroke="#AA9ECF" stroke-width="1.5" />
+<text x="630.0" y="326.0" font-size="16" font-weight="700" text-anchor="middle" fill="#34495E">P2 Admins</text>
+<text x="630.0" y="348.0" font-size="13" text-anchor="middle" fill="#5F7084">Eligible roles in PIM, approval, access review, audit</text>
+<text x="630.0" y="365.0" font-size="13" text-anchor="middle" fill="#5F7084">script</text>
+<rect x="420" y="435" width="420" height="110" rx="12" fill="#E2F1E3" stroke="#92C397" stroke-width="1.5" />
+<text x="630.0" y="476.0" font-size="16" font-weight="700" text-anchor="middle" fill="#34495E">P3 Apps and agents</text>
+<text x="630.0" y="498.0" font-size="13" text-anchor="middle" fill="#5F7084">Owners, secret rotation, federated credential, agent</text>
+<text x="630.0" y="515.0" font-size="13" text-anchor="middle" fill="#5F7084">blueprint</text>
+<rect x="420" y="585" width="420" height="110" rx="12" fill="#DDF1EF" stroke="#86C2BB" stroke-width="1.5" />
+<text x="630.0" y="634.5" font-size="16" font-weight="700" text-anchor="middle" fill="#34495E">P4 Partners</text>
+<text x="630.0" y="656.5" font-size="13" text-anchor="middle" fill="#5F7084">Guest invite, access package, review, removal</text>
+<rect x="1010" y="300" width="330" height="130" rx="12" fill="#FBF0D8" stroke="#DDBA70" stroke-width="1.5" />
+<text x="1175.0" y="351.0" font-size="16" font-weight="700" text-anchor="middle" fill="#34495E">P5 Remote users</text>
+<text x="1175.0" y="373.0" font-size="13" text-anchor="middle" fill="#5F7084">Private Access and Application Proxy,</text>
+<text x="1175.0" y="390.0" font-size="13" text-anchor="middle" fill="#5F7084">Kerberos single sign-on</text>
+<rect x="1010" y="480" width="330" height="130" rx="12" fill="#F9E3E3" stroke="#D99C9C" stroke-width="1.5" />
+<text x="1175.0" y="531.0" font-size="16" font-weight="700" text-anchor="middle" fill="#34495E">P6 Directory</text>
+<text x="1175.0" y="553.0" font-size="13" text-anchor="middle" fill="#5F7084">LDAPS, Entra Connect sync, AD FS, app moved</text>
+<text x="1175.0" y="570.0" font-size="13" text-anchor="middle" fill="#5F7084">to Entra</text>
+<text x="30" y="750" font-size="16" font-weight="700" fill="#34495E">HOW IT WORKS</text>
+<circle cx="42.0" cy="775" r="12" fill="#fff" stroke="#8FA3B8"/><text x="42.0" y="780" font-size="12" font-weight="700" text-anchor="middle" fill="#34495E">1</text>
+<text x="64.0" y="780" font-size="14" fill="#34495E">P0 builds the safe scripts and the certificate app. The later projects run in the same tenant and use</text>
+<text x="64.0" y="799" font-size="14" fill="#34495E">the same test tag.</text>
+<circle cx="42.0" cy="825" r="12" fill="#fff" stroke="#8FA3B8"/><text x="42.0" y="830" font-size="12" font-weight="700" text-anchor="middle" fill="#34495E">2</text>
+<text x="64.0" y="830" font-size="14" fill="#34495E">P1 to P4 cover people and access: employees, admins, apps and agents, partners.</text>
+<circle cx="42.0" cy="856" r="12" fill="#fff" stroke="#8FA3B8"/><text x="42.0" y="861" font-size="12" font-weight="700" text-anchor="middle" fill="#34495E">3</text>
+<text x="64.0" y="861" font-size="14" fill="#34495E">P2, P4 and P5 each use Conditional Access policies.</text>
+<circle cx="862.0" cy="775" r="12" fill="#fff" stroke="#8FA3B8"/><text x="862.0" y="780" font-size="12" font-weight="700" text-anchor="middle" fill="#34495E">4</text>
+<text x="884.0" y="780" font-size="14" fill="#34495E">P5 and P6 run on one Windows Server VM with a lab Active Directory. P5 used a hand-made AD user, P6 adds</text>
+<text x="884.0" y="799" font-size="14" fill="#34495E">directory sync and AD FS.</text>
+<circle cx="862.0" cy="825" r="12" fill="#fff" stroke="#8FA3B8"/><text x="862.0" y="830" font-size="12" font-weight="700" text-anchor="middle" fill="#34495E">5</text>
+<text x="884.0" y="830" font-size="14" fill="#34495E">P1 and P6 both give single sign-on to test apps.</text>
+<circle cx="862.0" cy="856" r="12" fill="#fff" stroke="#8FA3B8"/><text x="862.0" y="861" font-size="12" font-weight="700" text-anchor="middle" fill="#34495E">6</text>
+<text x="884.0" y="861" font-size="14" fill="#34495E">Everything was built and tested in a dedicated test tenant. Items not tested are listed in each README.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3ZTRmNjRjNi04NGY2LTRjYmMtYjY5MS1kMWJhMGNhYjkxMjYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKcnzk6TETfEom+HkWpyWacAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjZTIyYTA5Ny1mMmQ0LTRkZjItYjFjMi05MjZjNjBhZjMwYzRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNowi8MubrytfE50fRsEFqjXAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqc2/gyajtOTiNoDvxA6bmqZ+UrWkoWgvwcpqKfS3G9OkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaP9CJOBnpE7mSp//gTrBJdwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKUh6+WOX1lBzVIQjQtInuyp/fIjrFeE/YWNHvtMcPOlZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRy7Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjdlNGY2NGM2LTg0ZjYtNGNiYy1iNjkxLWQxYmEwY2FiOTEyNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE5YmUzNjQ1LTZiMDgtNGMyMC04OWM3LTRiNzZiMDMzMzYxNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCpzb+DJqO05OI2gO/EDpuapn5StaShaC/Bymop9Lcb06JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggP+2CFvh7+tx30OYytLASV7TjCIc+J4LEGdXPFG9WdoqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggbeIrRndlYX0nRiP8fKUrAFdwDQcMSrjtpP0bYwXPqUx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEcqnWFN8Aj6QHRR/hJoI1e0xwgiyFP0W5UblWnvjzw8+OnPUHqagGk/ux1sRGj2nj1pMIwnEbYgpoxq+5mEFi4=</c2pa:manifest></metadata></svg>
