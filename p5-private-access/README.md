@@ -46,13 +46,9 @@
 
 ### The big picture
 
-```mermaid
-flowchart LR
-  A["Mac<br/>Global Secure Access client"] --> B["Microsoft Entra<br/>sign-in + MFA<br/>P5-PrivateAccess-RequireMFA"]
-  B --> C["P5 Private Access App<br/>segment iamlab-dc01.iamlab.local:8081"]
-  C --> D["Connector<br/>service WAPCSvc<br/>on iamlab-dc01"]
-  D --> E["IIS site kerbapp<br/>port 8081<br/>Windows authentication"]
-```
+![P5 architecture: Private Access and Application Proxy](architecture.png)
+
+The numbers on the diagram match the test results listed under the image and in section 5.3. Source file: [`architecture.svg`](architecture.svg).
 
 Environment: dedicated test tenant `iam-lab` (Entra ID P2 and Entra Suite trial), one Windows Server 2025 VM in Azure that stands in for the private network, and one Mac enrolled in Intune.
 
@@ -114,15 +110,9 @@ The old answer is a VPN. A VPN has three problems:
 
 ### 2.3 Architecture
 
-The Private Access path is the big picture at the top. The second path uses Application Proxy with Kerberos SSO:
+The full picture is the architecture image at the top. Path A is Private Access, path B is Application Proxy with Kerberos SSO.
 
-```mermaid
-flowchart LR
-  A["Browser"] --> B["Entra pre-authentication<br/>P5 Kerberos Test App"]
-  B --> C["Connector<br/>iamlab-dc01"]
-  C --> D["Kerberos ticket<br/>SPN HTTP/iamlab-dc01.iamlab.local"]
-  D --> E["IIS kerbapp<br/>shows the signed-in user"]
-```
+Path B in the diagram above: the browser signs in to Entra (pre-authentication), the connector asks Active Directory for a Kerberos ticket as that user (constrained delegation to `HTTP/iamlab-dc01.iamlab.local`), and IIS `kerbapp` shows the signed-in user.
 
 ### 2.4 Plan
 
