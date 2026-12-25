@@ -1,4 +1,49 @@
-# P2: Privileged Access Governance (Microsoft Entra)
+# P2: Privileged Access Governance
+
+### Admins hold powerful roles only when they need them, emergency accounts stay reachable, and stale admins are removed
+
+![Microsoft Entra](https://img.shields.io/badge/Microsoft%20Entra-PIM%20and%20Access%20Reviews-0078D4) ![Status](https://img.shields.io/badge/status-complete%20(one%20exception)-107C10) ![Date](https://img.shields.io/badge/built-11--14%20Dec%202026-5C6B7A)
+
+---
+
+## The project in 60 seconds
+
+**What is this?** A typical tenant has admins who hold Global Administrator all day, old accounts nobody removed, and no safe way in if Conditional Access locks everyone out. This project fixes those three things with Microsoft Entra.
+
+**An easy way to see it:**
+
+| Standing admin access | This project |
+|---|---|
+| A master key in the admin's pocket all year | A key from reception for a few hours, after MFA and a reason |
+| Nobody checks who still holds it | A reviewer decides, and denied holders are removed |
+| If the front door locks, nobody gets in | Two emergency accounts always have a way in |
+
+### At a glance
+
+| | |
+|---|---|
+| **Problem** | Standing admin access, stale role holders, and a lockout risk |
+| **Solution** | PIM eligible roles with MFA, justification and approval, two break-glass accounts outside Conditional Access, and access reviews of privileged roles |
+| **Built with** | Microsoft Entra PIM, Conditional Access (Report-only), access reviews, a read-only PowerShell audit script |
+| **Evidence** | 30 screenshots and an audit CSV in `evidence/` |
+
+### What was proven
+
+| | Result |
+|---|---|
+| ✅ | Roles are activated for a limited time. User Administrator needs no approval, Global Administrator needs the approver, and both ended after 2 hours |
+| ✅ | Two break-glass accounts are excluded from all 10 Conditional Access policies, and a break-glass sign-in worked |
+| ✅ | An access review removed a stale admin (`pim test`) from Global Administrator on 14 Dec |
+| ✅ | A read-only script lists permanent assignments and flags them |
+| ⚠️ | Abhi Admin stays a permanent Global Administrator by choice, so there is still one standing admin besides the break-glass accounts |
+| ⚠️ | All policies are Report-only, so the break-glass exclusion was not tested against a policy that blocks |
+| ⚠️ | CA150 (phishing-resistant MFA on activation) is not linked to Global Administrator activation |
+
+### The big picture
+
+![P2 architecture](architecture.png)
+
+---
 
 Replace standing admin access with **time-bound, approved role activation**, keep two **break-glass accounts** outside Conditional Access, and **review privileged role holders** so stale access gets removed.
 
@@ -72,7 +117,7 @@ The reviewer is set in the review form (PIM, Microsoft Entra roles, Access revie
 
 ## 2A. How everything is connected
 
-![P2 architecture](architecture.png)
+[Open the architecture diagram](architecture.png)
 
 Left to right: sign-in protection, just-in-time admin access with the audit log, then the access review and the audit script. Numbers 1 to 7 match the results strip under the diagram. Red is the one known gap, section 7.
 

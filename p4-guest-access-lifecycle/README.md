@@ -1,4 +1,48 @@
-# P4: Partner and Guest Access Lifecycle (Microsoft Entra)
+# P4: Partner and Guest Access Lifecycle
+
+### Bring partners in with a sponsor and MFA, review their access, and remove them when they leave
+
+![Microsoft Entra](https://img.shields.io/badge/Microsoft%20Entra-Guest%20Access-0078D4) ![Status](https://img.shields.io/badge/status-complete%20(tested%20scope)-107C10) ![Date](https://img.shields.io/badge/built-21%20Dec%202026-5C6B7A)
+
+---
+
+## The project in 60 seconds
+
+**What is this?** Partners and contractors get invited and nobody removes them. Years later the tenant has guests whose project ended and whose sponsor left. This project invites guests with an internal sponsor, requires MFA, reviews who still needs access, and removes guests.
+
+**An easy way to see it:**
+
+| A guest list nobody checks | This project |
+|---|---|
+| A guest with nobody accountable | Every guest has an internal sponsor |
+| Weak sign-in | A Conditional Access policy for guests that requires MFA (Report-only) |
+| Access that never ends | An access review. No answer means removal |
+
+### At a glance
+
+| | |
+|---|---|
+| **Problem** | Guests stay on after the work ends, with nobody accountable |
+| **Solution** | Sponsors, a catalog and access package, a guest MFA policy, an access review, and disable then delete |
+| **Built with** | Microsoft Entra admin portal only. No scripts in the tested work |
+| **Evidence** | 25 screenshots in `evidence/` |
+
+### What was proven
+
+| | Result |
+|---|---|
+| ✅ | Guests were invited with a sponsor and signed in with a one-time passcode |
+| ✅ | The guest MFA policy in Report-only recorded that MFA would be required |
+| ✅ | An access review of the guest group ran. The reviewer approved against the helper's Deny recommendation |
+| ✅ | A disabled guest was blocked at sign-in. A deleted guest stayed in Deleted users for 30 days |
+| ⚠️ | A guest requesting the package, sponsor approval and expiry were not tested. No Azure subscription is linked to this tenant |
+| ⚠️ | Deny and automatic removal were not tested. The invitation email did not arrive, cause not found |
+
+### The big picture
+
+![P4 architecture](architecture.png)
+
+---
 
 Bring **external partners** into a tenant as guests, give each guest an **internal sponsor**, require **MFA**, **review** who still needs access, and **remove** guests when they leave.
 
@@ -36,7 +80,7 @@ Partners and contractors get invited, and nobody removes them. Years later the t
 
 ### Guest lifecycle flow
 
-![P4 architecture](architecture.png)
+[Open the architecture diagram](architecture.png)
 
 Left to right: bring the guest in, protect and offer access, review and remove. Step 5 (dashed) was built but **not tested**. The red dashed boxes are problems seen while testing. Numbers 1 to 7 match the results strip.
 

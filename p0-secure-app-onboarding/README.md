@@ -1,8 +1,49 @@
-# P0: Secure App Onboarding and Bulk User Lifecycle (Entra ID lab)
+# P0: Secure App Onboarding and Bulk User Lifecycle
 
-PowerShell and Microsoft Graph automation for creating and removing Entra ID users safely, plus a secret-less app identity for read-only automation.
+### Create and remove users safely with PowerShell, and let automation sign in with a certificate, not a secret
+
+![Microsoft Entra](https://img.shields.io/badge/Microsoft%20Entra-Graph%20PowerShell-0078D4) ![Status](https://img.shields.io/badge/status-built%20and%20tested-107C10) ![Date](https://img.shields.io/badge/built-4%20Dec%202026-5C6B7A)
+
+---
+
+## The project in 60 seconds
+
+**What is this?** Before building anything else in a tenant you need two things: a safe way to create and delete many users, and a way for automation to sign in without a password that can leak. This project builds both with PowerShell and Microsoft Graph.
+
+**An easy way to see it:**
+
+| A careless script | This project |
+|---|---|
+| Creates whatever the file says, even if it is wrong | Checks the file first and skips users that already exist |
+| Deletes everything that matches | Deletes only tagged users, and stops if too many match |
+| App signs in with a secret that can leak or expire | App signs in with a certificate. The private key never leaves the Mac |
+
+### At a glance
+
+| | |
+|---|---|
+| **Problem** | Bulk user changes are risky, and app secrets leak |
+| **Solution** | Two scripts with validation, `-WhatIf` and a safety cap, plus an app identity that uses a certificate and read-only permissions |
+| **Built with** | PowerShell 7, Microsoft Graph PowerShell SDK, an Entra app registration, `openssl` |
+| **Evidence** | 4 screenshots in `evidence/`. The test table was run in the terminal |
+
+### What was proven
+
+| | Result |
+|---|---|
+| ✅ | 20 users created from a CSV. A re-run skipped all 20 |
+| ✅ | A removal with `-MaxCount 5` was refused when 20 users matched. The real removal deleted 20, restorable for 30 days |
+| ✅ | The app signs in with a certificate (`AppOnly`, `ClientCertificate`, no secret). Read works, write is refused with 403 |
+| ⚠️ | The scope check proves "can write", not "least privilege" |
+| ⚠️ | The write scripts still run with a delegated admin sign-in, not the app identity |
+
+### The big picture
 
 ![P0 architecture](architecture.png)
+
+---
+
+PowerShell and Microsoft Graph automation for creating and removing Entra ID users safely, plus a secret-less app identity for read-only automation.
 
 > **Status: built and tested (4 Dec 2026).** Scripts and a certificate-based app identity; the screenshots and the limits of the evidence are listed below. Groundwork for P1 to P6.
 >

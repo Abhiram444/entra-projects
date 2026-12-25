@@ -1,4 +1,50 @@
-# P3: Non-human Identity Governance (Microsoft Entra)
+# P3: Non-human Identity Governance
+
+### Every app, pipeline and AI agent gets an owner, a safe way to sign in and a review
+
+![Microsoft Entra](https://img.shields.io/badge/Microsoft%20Entra-Workload%20and%20Agent%20Identity-0078D4) ![Status](https://img.shields.io/badge/status-complete%20(portal%20only)-107C10) ![Date](https://img.shields.io/badge/built-20%20Dec%202026-5C6B7A)
+
+---
+
+## The project in 60 seconds
+
+**What is this?** People have joiner, mover and leaver processes. Apps, pipelines and AI agents usually do not. They get created, a secret ends up in a config file, and years later nobody knows who owns them. This project finds them, gives each an owner, and sets the same controls for workload and agent identities.
+
+**An easy way to see it:**
+
+| An app nobody owns | This project |
+|---|---|
+| No named owner | Two owners per app |
+| A secret in a pipeline | A federated credential that trusts one repository and branch |
+| An AI agent with nobody accountable | A blueprint with an owner and a different sponsor |
+
+### At a glance
+
+| | |
+|---|---|
+| **Problem** | Non-human identities have no owner, old secrets and permissions wider than needed |
+| **Solution** | An app review with fixes, a federated credential, a service principal sign-in review, and an agent blueprint with owner and sponsor |
+| **Built with** | Microsoft Entra admin portal only. No scripts |
+| **Evidence** | 37 screenshots and reports in `evidence/` |
+
+### What was proven
+
+| | Result |
+|---|---|
+| ✅ | 8 of 11 apps had no owner. All now have one, and 9 have two |
+| ✅ | A secret was rotated safely. A permission was removed and its consent revoked separately |
+| ✅ | A federated credential was saved for one repository and branch `main`. A wrong branch also saved with no error |
+| ✅ | One month of sign-ins reviewed: two failures, both 7000215 (wrong client secret value) |
+| ✅ | An agent blueprint with a different owner and sponsor, and a sponsor transfer on both tabs |
+| ⚠️ | A real GitHub Actions run was not tested |
+| ⚠️ | No agent identity was created, so Conditional Access and workflows for agents were seen but not built |
+| ⚠️ | `ConnectSync` and `iam-lab-automation` are real apps. Their findings are recommendations, not edits |
+
+### The big picture
+
+![P3 architecture](architecture.png)
+
+---
 
 Find the **apps, pipelines and AI agents** in a tenant, give each one an **owner**, remove the access it should not have, and set up the same controls for **workload identity** and **AI agent identity**.
 
@@ -34,7 +80,7 @@ People have joiner, mover and leaver processes. Apps and agents usually don't. T
 
 ## 3. Architecture
 
-![P3 architecture](architecture.png)
+[Open the architecture diagram](architecture.png)
 
 Left to right: what the identity is, how it proves itself, who is accountable, and what watches it. The three rows are 3A applications, 3B workloads and 3C AI agents. Numbers 1 to 8 match the results strip under the diagram. The dashed boxes are not tested or only proposed. The table below lists the same layers with status.
 

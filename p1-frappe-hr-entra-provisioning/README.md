@@ -1,7 +1,49 @@
-# Project 1: Frappe HR to Microsoft Entra ID Provisioning
+# P1: Frappe HR to Microsoft Entra ID Provisioning
+
+### HR changes create, update and disable Entra accounts on their own, and decide who can sign in to apps
+
+![Microsoft Entra](https://img.shields.io/badge/Microsoft%20Entra-Provisioning%20and%20SSO-0078D4) ![Status](https://img.shields.io/badge/status-built%20and%20tested-107C10) ![Date](https://img.shields.io/badge/built-Dec%202026-5C6B7A)
+
+---
+
+## The project in 60 seconds
+
+**What is this?** HR saves an employee in Frappe HR. A small service sends the record to Entra, which creates or updates the user. Entra Lifecycle Workflows then run the joiner, mover and leaver tasks. Two test apps show who may sign in and how each failure looks in the logs.
+
+**An easy way to see it:**
+
+| By hand | This project |
+|---|---|
+| IT creates accounts from emails | The HR record is the source. The account follows it |
+| A leaver's account stays on until someone remembers | The Leaver workflow disables it on the leave date |
+| Access is given when someone asks | A group or assignment decides who can sign in |
+
+### At a glance
+
+| | |
+|---|---|
+| **Problem** | Accounts are created, changed and removed by hand, late and inconsistently |
+| **Solution** | API-driven inbound provisioning (SCIM) from Frappe HR, Lifecycle Workflows for joiner, mover and leaver, and SAML and OIDC test apps |
+| **Built with** | Frappe HR, Python Flask, Cloudflare quick tunnel, Microsoft Entra provisioning API and Lifecycle Workflows |
+| **Evidence** | 38 screenshots in `evidence/` |
+
+### What was proven
+
+| | Result |
+|---|---|
+| ✅ | An HR change reaches Entra: create, job title, department and status Left each updated the user |
+| ✅ | A bulk load of 500 active employees: 10 batches of 50, 499 users created |
+| ✅ | Workflows ran on schedule: Joiner on 7 Dec, Mover on 497 users with 0 failed, Leaver on 8 Dec with 3 of 3 tasks |
+| ✅ | An unassigned or removed user is blocked (AADSTS50105). Failures show in the logs by code (50011, 7000215) |
+| ⚠️ | The `mail` attribute shows empty in Graph although the provisioning log says it was set. Cause not found |
+| ⚠️ | Retry logic is written but was never exercised by a real failure |
+| ⚠️ | The Flask development server and the Cloudflare quick tunnel are for the lab only |
+
+### The big picture
 
 ![P1 architecture](architecture.png)
 
+---
 
 > **Status: built and tested.** Joiner, Mover and Leaver were confirmed on schedule. Known limits are listed below.
 >
