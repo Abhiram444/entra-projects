@@ -1,123 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1606" width="2200" height="1606" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
-<defs><marker id="ah6B7A8C" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#6B7A8C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="2200" height="1606" fill="#FFFFFF"/>
-<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P2: Privileged access governance</text>
-<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Admins hold roles only when they need them. Read each row as time moving left to right.</text>
-<text x="600" y="160" font-size="17" font-weight="700" fill="#6B7A8C" text-anchor="start">TIME</text>
-<path d="M660,152 L2150,152" fill="none" stroke="#6B7A8C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah6B7A8C)"/>
-<line x1="700" y1="164" x2="700" y2="1100" stroke="#EEF3F9" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 8"/>
-<text x="700" y="194" font-size="19" font-weight="600" fill="#44546A" text-anchor="middle">Eligible, no access</text>
-<line x1="930" y1="164" x2="930" y2="1100" stroke="#EEF3F9" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 8"/>
-<text x="930" y="194" font-size="19" font-weight="600" fill="#44546A" text-anchor="middle">Activate</text>
-<line x1="1330" y1="164" x2="1330" y2="1100" stroke="#EEF3F9" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 8"/>
-<text x="1330" y="194" font-size="19" font-weight="600" fill="#44546A" text-anchor="middle">Active, up to 2 h</text>
-<line x1="1720" y1="164" x2="1720" y2="1100" stroke="#EEF3F9" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 8"/>
-<text x="1720" y="194" font-size="19" font-weight="600" fill="#44546A" text-anchor="middle">Role ends</text>
-<line x1="1940" y1="164" x2="1940" y2="1100" stroke="#EEF3F9" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 8"/>
-<text x="1940" y="194" font-size="19" font-weight="600" fill="#44546A" text-anchor="middle">Eligible again</text>
-<text x="40" y="280" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Break-glass accounts</text>
-<text x="40" y="308" font-size="19" font-weight="400" fill="#6B7A8C" text-anchor="start">BreakGlass 01 and 02, cloud-only</text>
-<rect x="600" y="270" width="1550" height="56" rx="28.0" fill="#0F6CBD"/>
-<text x="630" y="306" font-size="20" font-weight="600" fill="#fff" text-anchor="start">Permanent Global Administrator. In group CA-BreakGlass, excluded from all 10 Conditional Access policies. Sign-in worked</text>
-<circle cx="600" cy="270" r="19" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="600" y="277.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<text x="40" y="440" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">User Administrator</text>
-<text x="40" y="468" font-size="19" font-weight="400" fill="#6B7A8C" text-anchor="start">PA Admin 1, eligible 11 Dec to 11 Feb</text>
-<rect x="600" y="430" width="1550" height="56" rx="28.0" fill="#EEF3F9"/>
-<rect x="930" y="430" width="790" height="56" rx="28.0" fill="#1B7F4B"/>
-<text x="1325" y="466" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Active</text>
-<circle cx="930" cy="458" r="17" fill="#fff" stroke="#1B7F4B" stroke-width="4"/>
-<circle cx="1720" cy="458" r="17" fill="#fff" stroke="#1B7F4B" stroke-width="4"/>
-<text x="962" y="422" font-size="19" font-weight="600" fill="#1B7F4B" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">MFA and a reason: active in 12 s</text>
-<text x="1720" y="528" font-size="19" font-weight="600" fill="#1B7F4B" text-anchor="middle">Ended after 2 h. No standing access</text>
-<circle cx="930" cy="414" r="17" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="930" y="421.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
-<text x="40" y="600" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Global Administrator</text>
-<text x="40" y="628" font-size="19" font-weight="400" fill="#6B7A8C" text-anchor="start">PA Admin 2, eligible, needs approval</text>
-<rect x="600" y="590" width="1550" height="56" rx="28.0" fill="#EEF3F9"/>
-<rect x="930" y="590" width="160" height="56" rx="28.0" fill="#B07A05"/>
-<rect x="1090" y="590" width="630" height="56" rx="28.0" fill="#1B7F4B"/>
-<text x="1405" y="626" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Active 11 s after approval</text>
-<circle cx="930" cy="618" r="17" fill="#fff" stroke="#B07A05" stroke-width="4"/>
-<circle cx="1720" cy="618" r="17" fill="#fff" stroke="#1B7F4B" stroke-width="4"/>
-<text x="962" y="582" font-size="19" font-weight="600" fill="#B07A05" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">PA Approver approves, then the role is active</text>
-<text x="1720" y="688" font-size="19" font-weight="600" fill="#1B7F4B" text-anchor="middle">Ended after 2 h</text>
-<circle cx="930" cy="574" r="17" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
-<text x="930" y="581.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<text x="40" y="770" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Access review</text>
-<text x="40" y="798" font-size="19" font-weight="400" fill="#6B7A8C" text-anchor="start">PA Reviewer, 14 Dec 2026</text>
-<line x1="600" y1="788" x2="2150" y2="788" stroke="#5B4BB7" stroke-width="5" stroke-linecap="round"/>
-<circle cx="1180" cy="788" r="20" fill="#5B4BB7"/>
-<circle cx="1700" cy="788" r="20" fill="#fff" stroke="#5B4BB7" stroke-width="5"/>
-<text x="1180" y="838" font-size="20" font-weight="600" fill="#2E3A4A" text-anchor="middle">Reviewer denied pim test.</text>
-<text x="1180" y="863" font-size="20" font-weight="600" fill="#2E3A4A" text-anchor="middle">Removed from Global</text>
-<text x="1180" y="888" font-size="20" font-weight="600" fill="#2E3A4A" text-anchor="middle">Administrator</text>
-<text x="1700" y="838" font-size="20" font-weight="600" fill="#2E3A4A" text-anchor="middle">Break-glass were recommended</text>
-<text x="1700" y="863" font-size="20" font-weight="600" fill="#2E3A4A" text-anchor="middle">for Deny. &quot;No response = no</text>
-<text x="1700" y="888" font-size="20" font-weight="600" fill="#2E3A4A" text-anchor="middle">change&quot; kept them</text>
-<circle cx="1180" cy="754" r="19" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="1180" y="761.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
-<circle cx="1700" cy="754" r="19" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="1700" y="761.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
-<text x="40" y="940" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Audit script</text>
-<text x="40" y="968" font-size="19" font-weight="400" fill="#6B7A8C" text-anchor="start">Read-only, writes a CSV</text>
-<line x1="600" y1="958" x2="2150" y2="958" stroke="#038387" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 8"/>
-<circle cx="1100" cy="958" r="20" fill="#038387"/>
-<circle cx="1500" cy="958" r="20" fill="#038387"/>
-<circle cx="1900" cy="958" r="20" fill="#fff" stroke="#038387" stroke-width="5"/>
-<text x="1100" y="1010" font-size="20" font-weight="600" fill="#2E3A4A" text-anchor="middle">Abhi Admin: flagged</text>
-<text x="1500" y="1010" font-size="20" font-weight="600" fill="#2E3A4A" text-anchor="middle">Directory Readers: flagged</text>
-<text x="1900" y="1010" font-size="20" font-weight="600" fill="#2E3A4A" text-anchor="middle">Break-glass: not flagged, by design</text>
-<circle cx="630" cy="958" r="19" fill="#038387" stroke="#038387" stroke-width="3"/>
-<text x="630" y="965.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
-<text x="40" y="1110" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Not done, by choice</text>
-<text x="40" y="1138" font-size="19" font-weight="400" fill="#6B7A8C" text-anchor="start">Abhi Admin, tenant owner</text>
-<rect x="600" y="1100" width="1550" height="56" rx="28.0" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5" stroke-dasharray="10 8"/>
-<text x="630" y="1136" font-size="20" font-weight="600" fill="#D13438" text-anchor="start">Permanent Global Administrator, so one standing admin remains besides the break-glass accounts</text>
-<circle cx="600" cy="1100" r="19" fill="#D13438" stroke="#D13438" stroke-width="3"/>
-<text x="600" y="1107.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
-<line x1="40" y1="1228" x2="2160" y2="1228" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
-<text x="40" y="1262" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
-<line x1="40.0" y1="1302" x2="543.0" y2="1302" stroke="#0F6CBD" stroke-width="3" stroke-linecap="round"/>
-<circle cx="58.0" cy="1336" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="58.0" y="1343.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<text x="88.0" y="1342" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Break-glass stay reachable</text>
-<text x="40.0" y="1385" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Two cloud-only Global Admins in CA-BreakGlass,</text>
-<text x="40.0" y="1410" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">excluded from all 10 policies. Sign-in worked</text>
-<line x1="579.0" y1="1302" x2="1082.0" y2="1302" stroke="#1B7F4B" stroke-width="3" stroke-linecap="round"/>
-<circle cx="597.0" cy="1336" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="597.0" y="1343.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
-<text x="627.0" y="1342" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Activation is time-bound</text>
-<text x="579.0" y="1385" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">User Administrator active in 12 s with MFA and a</text>
-<text x="579.0" y="1410" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">reason. Ended after 2 h, no standing access</text>
-<line x1="1118.0" y1="1302" x2="1621.0" y2="1302" stroke="#B07A05" stroke-width="3" stroke-linecap="round"/>
-<circle cx="1136.0" cy="1336" r="18" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
-<text x="1136.0" y="1343.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<text x="1166.0" y="1342" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Global Admin needs approval</text>
-<text x="1118.0" y="1385" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">PA Approver approved, role active 11 s later,</text>
-<text x="1118.0" y="1410" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">ended after 2 h</text>
-<line x1="1657.0" y1="1302" x2="2160.0" y2="1302" stroke="#5B4BB7" stroke-width="3" stroke-linecap="round"/>
-<circle cx="1675.0" cy="1336" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="1675.0" y="1343.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
-<text x="1705.0" y="1342" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Review removed a stale admin</text>
-<text x="1657.0" y="1385" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">PA Reviewer denied pim test. Removed from Global</text>
-<text x="1657.0" y="1410" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Administrator on 14 Dec</text>
-<line x1="40.0" y1="1449" x2="543.0" y2="1449" stroke="#5B4BB7" stroke-width="3" stroke-linecap="round"/>
-<circle cx="58.0" cy="1483" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="58.0" y="1490.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
-<text x="88.0" y="1489" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">No response changed nothing</text>
-<text x="40.0" y="1532" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Break-glass were recommended for Deny. &quot;No</text>
-<text x="40.0" y="1557" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">response = no change&quot; protected them</text>
-<line x1="579.0" y1="1449" x2="1082.0" y2="1449" stroke="#038387" stroke-width="3" stroke-linecap="round"/>
-<circle cx="597.0" cy="1483" r="18" fill="#038387" stroke="#038387" stroke-width="3"/>
-<text x="597.0" y="1490.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
-<text x="627.0" y="1489" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Audit script flags permanent roles</text>
-<text x="579.0" y="1532" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Flagged Abhi Admin and Directory Readers.</text>
-<text x="579.0" y="1557" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Break-glass not flagged, by design</text>
-<line x1="1118.0" y1="1449" x2="1621.0" y2="1449" stroke="#D13438" stroke-width="3" stroke-linecap="round"/>
-<circle cx="1136.0" cy="1483" r="18" fill="#fff" stroke="#D13438" stroke-width="3"/>
-<text x="1136.0" y="1490.5" font-size="21" font-weight="700" fill="#D13438" text-anchor="middle">7</text>
-<text x="1166.0" y="1489" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Not done: zero standing admin</text>
-<text x="1118.0" y="1532" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Abhi Admin stays a permanent Global</text>
-<text x="1118.0" y="1557" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Administrator by choice (README section 7)</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmYjI5YWUyNS02OWE1LTRkMDEtOGJjNC03MzA2ZTQxYjJlMTYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGEHDgwuDN5efkZ0uy+tFrsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozMGQ1MWVkZi1lZGNkLTQ0YmEtYjc2Zi01NGUwNWU0Yzc0MzZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoqyKEeAvL4ndyqOMvskOWkQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg9YwK5W5f84vgVGcoJ0H5yUycqu2oLYkF3DHAwSmoXvqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAZJZYsDHblli9RCNDHreh0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPAgKdWPQ42TMqeEYvuNic5ZK1rxoDVvR1T2Nnlbq6SRZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTg2Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmZiMjlhZTI1LTY5YTUtNGQwMS04YmM0LTczMDZlNDFiMmUxNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE3YzU3NjVhLWIxZTctNGQzZi1hYjZiLThmMDY5YzdjNDRhZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD1jArlbl/zi+BUZygnQfnJTJyq7agtiQXcMcDBKahe+qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggAP0uajCeljnbRHZLx5MKU9rcLxWwru9uGZdxl4CNYyuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggqAFrrovdrO1t/HlchCvsx+5b+M25RNDHrvl4w3FthNJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPRnXLn3ZVKM8ptFaZrFwEKkVOylUKrABsO3jBxUbglnOtd50J77Cm3PKByzKp8OQTEbCv97oEcVG0ynHK1PRJA=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1610" width="2200" height="1610" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah0F6CBD" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#0F6CBD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="2200" height="1610" fill="#FFFFFF"/>
+<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P2: Admins get powerful roles only when they need them</text>
+<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Nobody keeps Global Administrator all day. They ask, use it for up to 2 hours, and it ends by itself.</text>
+<text x="60" y="190" font-size="22" font-weight="700" fill="#0F6CBD" text-anchor="start">THE NORMAL DAY OF AN ADMIN</text>
+<line x1="60" y1="204" x2="2140" y2="204" stroke="#E3EAF3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="260" cy="380" r="108" fill="#F1F4F8" stroke="#6B7A8C" stroke-width="6"/>
+<text x="260" y="372" font-size="34" font-weight="700" fill="#2E3A4A" text-anchor="middle">Eligible</text>
+<text x="260" y="530" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">The admin can see the role but</text>
+<text x="260" y="560" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">cannot use it. No power while idle</text>
+<path d="M380,380 L700,380" fill="none" stroke="#0F6CBD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah0F6CBD)"/>
+<circle cx="820" cy="380" r="108" fill="#FFF4D6" stroke="#B07A05" stroke-width="6"/>
+<text x="820" y="372" font-size="34" font-weight="700" fill="#2E3A4A" text-anchor="middle">Asks</text>
+<text x="820" y="530" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Signs in with MFA and gives a</text>
+<text x="820" y="560" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">reason. For Global Administrator,</text>
+<text x="820" y="590" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">an approver must say yes</text>
+<path d="M940,380 L1260,380" fill="none" stroke="#0F6CBD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah0F6CBD)"/>
+<circle cx="1380" cy="380" r="108" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="6"/>
+<text x="1380" y="372" font-size="34" font-weight="700" fill="#2E3A4A" text-anchor="middle">Active</text>
+<text x="1380" y="530" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Role works for up to 2 hours. User</text>
+<text x="1380" y="560" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Administrator took 12 s, Global</text>
+<text x="1380" y="590" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Administrator 11 s after approval</text>
+<path d="M1500,380 L1820,380" fill="none" stroke="#0F6CBD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah0F6CBD)"/>
+<circle cx="1940" cy="380" r="108" fill="#F1F4F8" stroke="#6B7A8C" stroke-width="6"/>
+<text x="1940" y="372" font-size="34" font-weight="700" fill="#2E3A4A" text-anchor="middle">Ended</text>
+<text x="1940" y="530" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">The role is removed automatically.</text>
+<text x="1940" y="560" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Back to no standing access</text>
+<circle cx="904" cy="296" r="22" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
+<text x="904" y="303.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<circle cx="1464" cy="296" r="22" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="1464" y="303.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="60" y="720" font-size="22" font-weight="700" fill="#1B7F4B" text-anchor="start">WHAT KEEPS IT SAFE</text>
+<line x1="60" y1="734" x2="2140" y2="734" stroke="#E3EAF3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="330" cy="880" r="96" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="6"/>
+<text x="330" y="872" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">Break-glass</text>
+<circle cx="396" cy="814" r="22" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="396" y="821.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="330" y="1005" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Two emergency admins, always Global</text>
+<text x="330" y="1035" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Administrator, excluded from all 10</text>
+<text x="330" y="1065" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Conditional Access policies. Sign-in worked</text>
+<circle cx="1100" cy="880" r="96" fill="#EEEAFB" stroke="#5B4BB7" stroke-width="6"/>
+<text x="1100" y="872" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">Access</text>
+<text x="1100" y="902" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">review</text>
+<circle cx="1166" cy="814" r="22" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="1166" y="821.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="1100" y="1005" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">The reviewer removed a stale admin from</text>
+<text x="1100" y="1035" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Global Administrator. If nobody answers,</text>
+<text x="1100" y="1065" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">nothing changes, so break-glass stays safe</text>
+<circle cx="1870" cy="880" r="96" fill="#E1F3F3" stroke="#038387" stroke-width="6"/>
+<text x="1870" y="872" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">Audit</text>
+<text x="1870" y="902" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">script</text>
+<circle cx="1936" cy="814" r="22" fill="#038387" stroke="#038387" stroke-width="3"/>
+<text x="1936" y="821.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1870" y="1005" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Lists every permanent role. It flagged Abhi</text>
+<text x="1870" y="1035" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Admin and Directory Readers, and left</text>
+<text x="1870" y="1065" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">break-glass alone by design</text>
+<text x="112" y="1220" font-size="22" font-weight="700" fill="#D13438" text-anchor="start">NOT DONE, BY CHOICE</text>
+<text x="112" y="1262" font-size="23" font-weight="400" fill="#2E3A4A" text-anchor="start">Abhi Admin is still a permanent Global Administrator. Zero standing admin was not reached.</text>
+<circle cx="70" cy="1212" r="22" fill="#fff" stroke="#D13438" stroke-width="3"/>
+<text x="70" y="1219.5" font-size="21" font-weight="700" fill="#D13438" text-anchor="middle">7</text>
+<line x1="40" y1="1338" x2="2160" y2="1338" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
+<text x="40" y="1372" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
+<line x1="40" y1="1430" x2="2160" y2="1430" stroke="#D9E5F2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="60.0" cy="1430" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="60.0" y="1437.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="44.0" y="1478" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Break-glass stay</text>
+<text x="44.0" y="1504" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">reachable</text>
+<text x="44.0" y="1534" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Sign-in worked with both</text>
+<text x="44.0" y="1557" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">emergency accounts</text>
+<circle cx="362.85714285714283" cy="1430" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="362.85714285714283" y="1437.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="346.85714285714283" y="1478" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Activation is</text>
+<text x="346.85714285714283" y="1504" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">time-bound</text>
+<text x="346.85714285714283" y="1534" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Active in 12 s with MFA and</text>
+<text x="346.85714285714283" y="1557" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">a reason. Ended after 2 h</text>
+<circle cx="665.7142857142857" cy="1430" r="18" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
+<text x="665.7142857142857" y="1437.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="649.7142857142857" y="1478" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Global Admin needs</text>
+<text x="649.7142857142857" y="1504" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">approval</text>
+<text x="649.7142857142857" y="1534" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">PA Approver approved. Active</text>
+<text x="649.7142857142857" y="1557" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">11 s later, ended after 2 h</text>
+<circle cx="968.5714285714284" cy="1430" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="968.5714285714284" y="1437.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="952.5714285714284" y="1478" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Review removed a stale</text>
+<text x="952.5714285714284" y="1504" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">admin</text>
+<text x="952.5714285714284" y="1534" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">PA Reviewer denied pim test.</text>
+<text x="952.5714285714284" y="1557" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Removed on 14 Dec</text>
+<circle cx="1271.4285714285713" cy="1430" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="1271.4285714285713" y="1437.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1255.4285714285713" y="1478" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">No response changed</text>
+<text x="1255.4285714285713" y="1504" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">nothing</text>
+<text x="1255.4285714285713" y="1534" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Break-glass were recommended</text>
+<text x="1255.4285714285713" y="1557" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">for Deny and stayed safe</text>
+<circle cx="1574.2857142857142" cy="1430" r="18" fill="#038387" stroke="#038387" stroke-width="3"/>
+<text x="1574.2857142857142" y="1437.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1558.2857142857142" y="1478" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Audit script flags</text>
+<text x="1558.2857142857142" y="1504" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">permanent roles</text>
+<text x="1558.2857142857142" y="1534" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Break-glass not flagged, by</text>
+<text x="1558.2857142857142" y="1557" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">design</text>
+<circle cx="1877.1428571428569" cy="1430" r="18" fill="#fff" stroke="#D13438" stroke-width="3"/>
+<text x="1877.1428571428569" y="1437.5" font-size="21" font-weight="700" fill="#D13438" text-anchor="middle">7</text>
+<text x="1861.1428571428569" y="1478" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Not done: zero</text>
+<text x="1861.1428571428569" y="1504" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">standing admin</text>
+<text x="1861.1428571428569" y="1534" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Abhi Admin stays permanent</text>
+<text x="1861.1428571428569" y="1557" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">by choice</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1YTE5MmQ0Ny0wNjM4LTRmNmEtOGU1Zi03MWE4OTQyOTFlYmEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOI9UVIjZzCYk/d4jAAlgfkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjZWM1YWQxMi0yMmM1LTRmNTAtYjc4YS0wNmQ0MWQ2MjJhM2JscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoZFpR4g+kuGQDfZ3ElxaZbAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggchRRNeT7D7GwZd5y8fQJiqsw7EvmFm/W8joKMIKk+xqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDvFR4cB+DnuWSnK4hiP10IAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJXI4ZVAKbhgv60Qnk9rIphdDFcYm9TrO1ssUMrO4zoFZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTLdZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVhMTkyZDQ3LTA2MzgtNGY2YS04ZTVmLTcxYTg5NDI5MWViYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjlkODUxODgzLTBkYTAtNDMwMy05MzAyLWM0M2JkOWZkYTMyN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCByFFE15PsPsbBl3nLx9AmKqzDsS+YWb9byOgowgqT7GqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg6mfeJ3G0APSEH5X8AonNpaz4Q0aMHN3bL1UZt12c/jOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggwnkaQZy0o3t/IxWrp08Ej2qFbhnh+h+7idUy/fU0nbt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQD40iqCckrfDAXj9qNjljXnWlrOiBQCvzmbtgCwS7UnpSBTZ5GsLAa2QhgnVI4qJr1kWIpoMTpcURf4/spT8fHE=</c2pa:manifest></metadata></svg>

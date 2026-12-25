@@ -1,116 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1373" width="2200" height="1373" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
-<defs><marker id="ah1B7F4B" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#1B7F4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ahD13438" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#D13438" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="2200" height="1373" fill="#FFFFFF"/>
-<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P0: Secure app onboarding and bulk user lifecycle</text>
-<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">PowerShell and Microsoft Graph create and remove users safely. A second identity signs in with a certificate and can only read.</text>
-<rect x="40" y="138" width="179.2" height="38" rx="19.0" fill="#0F6CBD"/>
-<text x="129.6" y="164.0" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">CREATE USERS</text>
-<polygon points="40,190 539,190 585,260.0 539,330 40,330" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="301.0" y="246.0" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">newusers.csv</text>
-<text x="301.0" y="276.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Number, GivenName, Surname,</text>
-<text x="301.0" y="301.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Department, City</text>
-<polygon points="565,190 1064,190 1110,260.0 1064,330 565,330 611,260.0" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="849.0" y="246.0" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">New-LabUserBatch.ps1</text>
-<text x="849.0" y="276.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Checks the file, -WhatIf,</text>
-<text x="849.0" y="301.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">skips users that exist</text>
-<circle cx="651" cy="190" r="19" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="651" y="197.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<polygon points="1090,190 1589,190 1635,260.0 1589,330 1090,330 1136,260.0" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="1374.0" y="246.0" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">Admin signs in</text>
-<text x="1374.0" y="276.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">User.ReadWrite.All,</text>
-<text x="1374.0" y="301.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">scope check first</text>
-<polygon points="1615,190 2114,190 2160,260.0 2114,330 1615,330 1661,260.0" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="1899.0" y="246.0" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">20 users created</text>
-<text x="1899.0" y="276.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Tag Department = IAM-Lab-Test</text>
-<text x="1899.0" y="301.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Re-run: 20 skipped</text>
-<circle cx="1701" cy="190" r="19" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="1701" y="197.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
-<rect x="40" y="363" width="179.2" height="38" rx="19.0" fill="#D13438"/>
-<text x="129.6" y="389.0" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">REMOVE USERS</text>
-<polygon points="40,415 539,415 585,485.0 539,555 40,555" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="301.0" y="471.0" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">Tag filter only</text>
-<text x="301.0" y="501.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Department =</text>
-<text x="301.0" y="526.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">IAM-Lab-Test</text>
-<polygon points="565,415 1064,415 1110,485.0 1064,555 565,555 611,485.0" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="849.0" y="471.0" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">Remove-LabUserBatch.ps1</text>
-<text x="849.0" y="501.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">-WhatIf first,</text>
-<text x="849.0" y="526.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">-MaxCount cap, default 25</text>
-<circle cx="651" cy="415" r="19" fill="#D13438" stroke="#D13438" stroke-width="3"/>
-<text x="651" y="422.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<polygon points="1090,415 1589,415 1635,485.0 1589,555 1090,555 1136,485.0" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="1374.0" y="471.0" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">Stops before deleting</text>
-<text x="1374.0" y="501.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">If more users match</text>
-<text x="1374.0" y="526.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">than the cap</text>
-<polygon points="1615,415 2114,415 2160,485.0 2114,555 1615,555 1661,485.0" fill="#FDE9EA" stroke="#D13438" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="1899.0" y="471.0" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="middle">Deleted users</text>
-<text x="1899.0" y="501.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">20 removed, 0 remain</text>
-<text x="1899.0" y="526.0" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Restorable for 30 days</text>
-<circle cx="1701" cy="415" r="19" fill="#D13438" stroke="#D13438" stroke-width="3"/>
-<text x="1701" y="422.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
-<rect x="40" y="588" width="399.59999999999997" height="38" rx="19.0" fill="#1B7F4B"/>
-<text x="239.79999999999998" y="614.0" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">APP IDENTITY WITH A CERTIFICATE</text>
-<circle cx="170" cy="750" r="78" fill="#F4F1EA" stroke="#8A8473" stroke-width="3"/>
-<text x="170" y="742" font-size="24" font-weight="700" fill="#2E3A4A" text-anchor="middle">Private key</text>
-<text x="170" y="772" font-size="20" font-weight="400" fill="#44546A" text-anchor="middle">on the Mac</text>
-<text x="170" y="862" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">~/.iam-lab/, mode 600,</text>
-<text x="170" y="888" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">never in the repo</text>
-<path d="M262,750 L740,750" fill="none" stroke="#1B7F4B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah1B7F4B)"/>
-<text x="500" y="724" font-size="22" font-weight="600" fill="#1B7F4B" text-anchor="middle">Connect-MgGraph signs in</text>
-<text x="500" y="790" font-size="22" font-weight="600" fill="#1B7F4B" text-anchor="middle">with the certificate</text>
-<circle cx="500" cy="754" r="19" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="500" y="761.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
-<circle cx="820" cy="760" r="70" fill="#E6F0FA"/>
-<circle cx="920" cy="710" r="90" fill="#E6F0FA"/>
-<circle cx="1070" cy="720" r="85" fill="#E6F0FA"/>
-<circle cx="1180" cy="760" r="68" fill="#E6F0FA"/>
-<circle cx="1010" cy="780" r="80" fill="#E6F0FA"/>
-<rect x="820" y="760" width="360" height="68" rx="0" fill="#E6F0FA"/>
-<circle cx="820" cy="760" r="70" fill="none"/>
-<circle cx="920" cy="710" r="90" fill="none"/>
-<circle cx="1070" cy="720" r="85" fill="none"/>
-<circle cx="1180" cy="760" r="68" fill="none"/>
-<circle cx="1010" cy="780" r="80" fill="none"/>
-<text x="1010" y="736" font-size="26" font-weight="700" fill="#2E3A4A" text-anchor="middle">App registration</text>
-<text x="1010" y="768" font-size="23" font-weight="600" fill="#0F6CBD" text-anchor="middle">iam-lab-automation</text>
-<text x="1010" y="798" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">public certificate, no client secret</text>
-<text x="1010" y="822" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">7 read-only application permissions</text>
-<path d="M1240,750 C1380.0,750 1380.0,688 1520,688" fill="none" stroke="#1B7F4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah1B7F4B)"/>
-<path d="M1240,750 C1380.0,750 1380.0,812 1520,812" fill="none" stroke="#D13438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 7" marker-end="url(#ahD13438)"/>
-<circle cx="1560" cy="688" r="38" fill="#1B7F4B"/>
-<path d="M1544,688 L1555,700 L1578,676" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="1560" cy="812" r="38" fill="#D13438"/>
-<path d="M1546,798 L1574,826 M1574,798 L1546,826" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1620" y="680" font-size="25" font-weight="700" fill="#1B7F4B" text-anchor="start">Read allowed</text>
-<text x="1620" y="708" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">Get-MgUser works</text>
-<text x="1620" y="804" font-size="25" font-weight="700" fill="#D13438" text-anchor="start">Write refused</text>
-<text x="1620" y="832" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">New-MgUser: 403 Authorization_RequestDenied</text>
-<circle cx="1450" cy="834" r="19" fill="#D13438" stroke="#D13438" stroke-width="3"/>
-<text x="1450" y="841.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
-<line x1="40" y1="978" x2="2160" y2="978" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
-<text x="40" y="1012" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
-<text x="40.0" y="1096" font-size="54" font-weight="700" fill="#0F6CBD" text-anchor="start" opacity="0.9">1</text>
-<text x="114.0" y="1074" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Input is checked first</text>
-<text x="114.0" y="1105" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Not connected, missing file, wrong domain, missing column: all refused. One blank row: 1</text>
-<text x="114.0" y="1130" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Failed, 19 processed</text>
-<line x1="114.0" y1="1155" x2="1070.0" y2="1155" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="40.0" y="1213" font-size="54" font-weight="700" fill="#1B7F4B" text-anchor="start" opacity="0.9">2</text>
-<text x="114.0" y="1191" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Safe to re-run</text>
-<text x="114.0" y="1222" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">-WhatIf created 0 users. Real run created 20. Re-run: 20 Skipped</text>
-<line x1="114.0" y1="1247" x2="1070.0" y2="1247" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="40.0" y="1305" font-size="54" font-weight="700" fill="#D13438" text-anchor="start" opacity="0.9">3</text>
-<text x="114.0" y="1283" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Cleanup has a hard cap</text>
-<text x="114.0" y="1314" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">-MaxCount 5 with 20 matching users: refused, 0 deleted</text>
-<line x1="114.0" y1="1339" x2="1070.0" y2="1339" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="1130.0" y="1096" font-size="54" font-weight="700" fill="#D13438" text-anchor="start" opacity="0.9">4</text>
-<text x="1204.0" y="1074" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Removal can be undone</text>
-<text x="1204.0" y="1105" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">20 removed, 0 remain, all listed in Deleted users for 30 days</text>
-<line x1="1204.0" y1="1130" x2="2160.0" y2="1130" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="1130.0" y="1188" font-size="54" font-weight="700" fill="#1B7F4B" text-anchor="start" opacity="0.9">5</text>
-<text x="1204.0" y="1166" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">App signs in with a certificate</text>
-<text x="1204.0" y="1197" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Session shows AppOnly and ClientCertificate. ClientSecret is empty</text>
-<line x1="1204.0" y1="1222" x2="2160.0" y2="1222" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="1130.0" y="1280" font-size="54" font-weight="700" fill="#1B7F4B" text-anchor="start" opacity="0.9">6</text>
-<text x="1204.0" y="1258" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">App is read-only</text>
-<text x="1204.0" y="1289" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Get-MgUser works. New-MgUser is refused: 403 Authorization_RequestDenied</text>
-<line x1="1204.0" y1="1314" x2="2160.0" y2="1314" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxMGRlN2ZhNy0wNGNhLTQwNWItYWUxYi01MDY2NmZjZWQwMTMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLbZZ/v0OGaeK/Ew9vc5GbAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiYWVhMWIxYS02MjViLTQ3ZGEtYjRjZi1kZGRkOGU5YjhlZDFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo29tEoD3XM/Ika1HdHgM4JQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggtjOSOhoCyfQMqATI/UM6Jlh2b8Xv0ZNiI87TwM3NdDWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHww8mcDyy5luGUeRkFy6Y8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIM/5O8iVoUU8pMmtRRWRXwebzn9TQTZnGkcgKOTDQzlzZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTadZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjEwZGU3ZmE3LTA0Y2EtNDA1Yi1hZTFiLTUwNjY2ZmNlZDAxMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjMxN2Y3NzczLTRkM2QtNDY0OS04M2RiLWE4YTc2YWI3OWUxYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC2M5I6GgLJ9AyoBMj9QzomWHZvxe/Rk2IjztPAzc10NaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggZr3KLpGqEU75nU6CSmnmx32MEWHI91rvVKuB9TLzQ/WiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg5j0q4mNlxKjy2LMjf8cYxzsQ6PJJ/ZURaBlsa2qRS/J0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHrbpl64RytYgmTcPBgipFiTksu0yEq8h2yXn2qb87Bkd8/6G25Pbv0xU05/90FgmY6oOYvClu3shtw8mxN/vc0=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1460" width="2200" height="1460" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ah0F6CBD" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#0F6CBD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah1B7F4B" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#1B7F4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ahD13438" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#D13438" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="2200" height="1460" fill="#FFFFFF"/>
+<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P0: Safe scripts to create and remove users, and an app that signs in with a certificate</text>
+<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Bulk user changes are risky and app passwords leak. These scripts check first, cap the damage, and the app can only read.</text>
+<text x="60" y="200" font-size="23" font-weight="700" fill="#0F6CBD" text-anchor="start">CREATE USERS</text>
+<line x1="60" y1="214" x2="2140" y2="214" stroke="#E3EAF3" stroke-width="2" stroke-linecap="round"/>
+<rect x="100" y="260" width="520" height="110" rx="55.0" fill="#E6F0FA"/>
+<text x="360.0" y="324.0" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">newusers.csv</text>
+<text x="360.0" y="406" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">20 users listed in a file</text>
+<path d="M640,315 L780,315" fill="none" stroke="#0F6CBD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah0F6CBD)"/>
+<rect x="800" y="260" width="520" height="110" rx="55.0" fill="#E6F0FA"/>
+<text x="1060.0" y="324.0" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">Script checks first</text>
+<text x="1060.0" y="406" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Bad input is refused. Safe to re-run</text>
+<circle cx="1296" cy="268" r="22" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="1296" y="275.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<path d="M1340,315 L1480,315" fill="none" stroke="#0F6CBD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah0F6CBD)"/>
+<rect x="1500" y="260" width="520" height="110" rx="55.0" fill="#E6F0FA"/>
+<text x="1760.0" y="324.0" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">20 users created</text>
+<text x="1760.0" y="406" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Tagged IAM-Lab-Test. Re-run: 20 skipped</text>
+<circle cx="1996" cy="268" r="22" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="1996" y="275.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="60" y="530" font-size="23" font-weight="700" fill="#D13438" text-anchor="start">REMOVE USERS</text>
+<line x1="60" y1="544" x2="2140" y2="544" stroke="#E3EAF3" stroke-width="2" stroke-linecap="round"/>
+<rect x="100" y="590" width="520" height="110" rx="55.0" fill="#FDE9EA"/>
+<text x="360.0" y="654.0" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">Tag filter only</text>
+<text x="360.0" y="736" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Only users tagged IAM-Lab-Test</text>
+<path d="M640,645 L780,645" fill="none" stroke="#D13438" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahD13438)"/>
+<rect x="800" y="590" width="520" height="110" rx="55.0" fill="#FDE9EA"/>
+<text x="1060.0" y="654.0" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">Cap of 25</text>
+<text x="1060.0" y="736" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">More matches than the cap: stops, 0 deleted</text>
+<circle cx="1296" cy="598" r="22" fill="#D13438" stroke="#D13438" stroke-width="3"/>
+<text x="1296" y="605.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<path d="M1340,645 L1480,645" fill="none" stroke="#D13438" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahD13438)"/>
+<rect x="1500" y="590" width="520" height="110" rx="55.0" fill="#FDE9EA"/>
+<text x="1760.0" y="654.0" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">20 removed</text>
+<text x="1760.0" y="736" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Kept in Deleted users for 30 days</text>
+<circle cx="1996" cy="598" r="22" fill="#D13438" stroke="#D13438" stroke-width="3"/>
+<text x="1996" y="605.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="60" y="860" font-size="23" font-weight="700" fill="#1B7F4B" text-anchor="start">APP WITH A CERTIFICATE</text>
+<line x1="60" y1="874" x2="2140" y2="874" stroke="#E3EAF3" stroke-width="2" stroke-linecap="round"/>
+<rect x="100" y="920" width="520" height="110" rx="55.0" fill="#E3F3EA"/>
+<text x="360.0" y="984.0" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">Private key on the Mac</text>
+<text x="360.0" y="1066" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Never in the repo. No client secret</text>
+<circle cx="596" cy="928" r="22" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="596" y="935.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<path d="M640,975 L780,975" fill="none" stroke="#1B7F4B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah1B7F4B)"/>
+<rect x="800" y="920" width="520" height="110" rx="55.0" fill="#E3F3EA"/>
+<text x="1060.0" y="984.0" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">App in Entra</text>
+<text x="1060.0" y="1066" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">iam-lab-automation, 7 read-only permissions</text>
+<path d="M1340,975 L1480,975" fill="none" stroke="#1B7F4B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah1B7F4B)"/>
+<rect x="1500" y="920" width="520" height="110" rx="55.0" fill="#E3F3EA"/>
+<text x="1760.0" y="984.0" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">Read yes, write no</text>
+<text x="1760.0" y="1066" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Get-MgUser works. New-MgUser: 403</text>
+<circle cx="1996" cy="928" r="22" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="1996" y="935.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<line x1="40" y1="1188" x2="2160" y2="1188" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
+<text x="40" y="1222" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
+<line x1="40" y1="1280" x2="2160" y2="1280" stroke="#D9E5F2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="60.0" cy="1280" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="60.0" y="1287.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="44.0" y="1328" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Input is checked first</text>
+<text x="44.0" y="1358" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Not connected, missing file,</text>
+<text x="44.0" y="1381" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">wrong domain, missing column: all</text>
+<text x="44.0" y="1404" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">refused</text>
+<circle cx="413.3333333333333" cy="1280" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="413.3333333333333" y="1287.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="397.3333333333333" y="1328" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Safe to re-run</text>
+<text x="397.3333333333333" y="1358" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">-WhatIf created 0 users. Real run</text>
+<text x="397.3333333333333" y="1381" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">created 20. Re-run: 20 Skipped</text>
+<circle cx="766.6666666666666" cy="1280" r="18" fill="#D13438" stroke="#D13438" stroke-width="3"/>
+<text x="766.6666666666666" y="1287.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="750.6666666666666" y="1328" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Cleanup has a hard cap</text>
+<text x="750.6666666666666" y="1358" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">-MaxCount 5 with 20 matching</text>
+<text x="750.6666666666666" y="1381" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">users: refused, 0 deleted</text>
+<circle cx="1120.0" cy="1280" r="18" fill="#D13438" stroke="#D13438" stroke-width="3"/>
+<text x="1120.0" y="1287.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="1104.0" y="1328" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Removal can be undone</text>
+<text x="1104.0" y="1358" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">20 removed, 0 remain, listed in</text>
+<text x="1104.0" y="1381" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Deleted users for 30 days</text>
+<circle cx="1473.3333333333333" cy="1280" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="1473.3333333333333" y="1287.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1457.3333333333333" y="1328" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">App signs in with a</text>
+<text x="1457.3333333333333" y="1354" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">certificate</text>
+<text x="1457.3333333333333" y="1384" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">AppOnly and ClientCertificate.</text>
+<text x="1457.3333333333333" y="1407" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">ClientSecret is empty</text>
+<circle cx="1826.6666666666665" cy="1280" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="1826.6666666666665" y="1287.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1810.6666666666665" y="1328" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">App is read-only</text>
+<text x="1810.6666666666665" y="1358" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Get-MgUser works. New-MgUser</text>
+<text x="1810.6666666666665" y="1381" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">refused: 403</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowYmQ4MjIwOC0wMDE2LTRhNzMtOWIxMy0zOWNjYTJiMzRmNGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDVEFGKplFiqkHPY/lVziKIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2M2QzNWRjNy02MTQxLTQ2MWQtYWIxOS1kMDIzYzAxZDEwYmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoWYyQW03gSr8LOMumM64wuwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggmD8B3oF/hxAsVjl/gL29Dfsz2I1Pjo68N/nL/HsGOpSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFkoRvjR4vOfVzXnthK7QQcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOadybSes9tpxZjPoY3JfywdgaD6EPfIC9ZD8jaao+W7ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS1rZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjBiZDgyMjA4LTAwMTYtNGE3My05YjEzLTM5Y2NhMmIzNGY0Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNhNGU1NTQ1LTkwNjQtNDFlNS04MGI1LWNhZTBkZWYyYTAwM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCYPwHegX+HECxWOX+Avb0N+zPYjU+Ojrw3+cv8ewY6lKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbTeGb0+lJ+GSss3Ksy/nrS9mxUzhfl6PczV5Mvg0Pi+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggajJQy19VSDfLeVAeavVCy54Pou38CbDi587xJClZHJt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDtV0dLH+8CtzrjF2rO1FwR9Q+SkqGcuis8NELAL10ymfLlKadf6n2HgkQz0Ipq/Ky3kfIthc67lWaOvs7QtSi8=</c2pa:manifest></metadata></svg>

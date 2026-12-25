@@ -1,157 +1,138 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1366" width="2200" height="1366" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
-<defs><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah5B4BB7" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#5B4BB7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah0F6CBD" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#0F6CBD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="2200" height="1366" fill="#FFFFFF"/>
-<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P6: Hybrid directory with LDAPS, Entra Connect and AD FS</text>
-<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Three services on one domain controller, each with a break-it drill. The test app is then rebuilt as an Entra single sign-on app.</text>
-<rect x="40" y="150" width="2120" height="250" rx="30" fill="#E6F0FA" opacity="0.5"/>
-<rect x="40" y="420" width="2120" height="350" rx="30" fill="#E3F3EA" opacity="0.5"/>
-<rect x="40" y="790" width="2120" height="240" rx="30" fill="#FFF4D6" opacity="0.5"/>
-<text x="70" y="190" font-size="19" font-weight="700" fill="#0F6CBD" text-anchor="start">MICROSOFT ENTRA, IN THE CLOUD</text>
-<text x="70" y="460" font-size="19" font-weight="700" fill="#1B7F4B" text-anchor="start">ON-PREMISES: iamlab-dc01, domain iamlab.local</text>
-<text x="70" y="830" font-size="19" font-weight="700" fill="#B07A05" text-anchor="start">BREAK-IT DRILLS: what each test showed</text>
-<line x1="40" y1="410" x2="2160" y2="410" stroke="#6B7A8C" stroke-width="2" stroke-linecap="round" stroke-dasharray="12 10"/>
-<text x="70" y="398" font-size="17" font-weight="600" fill="#6B7A8C" text-anchor="start">sync and sign-in cross this line</text>
-<circle cx="190" cy="600" r="66" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="4"/>
-<text x="190" y="594" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">AD CS</text>
-<text x="190" y="619" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">root CA</text>
-<text x="190" y="698" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">IAMLAB-Root-CA, the lab</text>
-<text x="190" y="722" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">certificate authority</text>
-<circle cx="470" cy="600" r="66" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="4"/>
-<text x="470" y="594" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">DC</text>
-<text x="470" y="619" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">certificate</text>
-<text x="470" y="698" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Issued by IAMLAB-Root-CA.</text>
-<text x="470" y="722" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Name must match the DC</text>
-<circle cx="750" cy="600" r="66" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="4"/>
-<text x="750" y="607" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">LDAPS test</text>
-<text x="750" y="698" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">LDAP over TLS to the DC.</text>
-<text x="750" y="722" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Passed with the lab</text>
-<text x="750" y="746" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">certificate</text>
-<circle cx="800" cy="550" r="19" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="800" y="557.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<text x="470" y="490" font-size="22" font-weight="700" fill="#1B7F4B" text-anchor="middle">LDAPS</text>
-<line x1="260" y1="600" x2="400" y2="600" stroke="#1B7F4B" stroke-width="5" stroke-linecap="round"/>
-<line x1="540" y1="600" x2="680" y2="600" stroke="#1B7F4B" stroke-width="5" stroke-linecap="round"/>
-<circle cx="1040" cy="600" r="66" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="4"/>
-<text x="1040" y="607" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">Test OU</text>
-<text x="1040" y="698" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">P6-Sync-Test holds the</text>
-<text x="1040" y="722" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">test users</text>
-<circle cx="1290" cy="600" r="76" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="4"/>
-<text x="1290" y="594" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">Entra</text>
-<text x="1290" y="619" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">Connect</text>
-<text x="1290" y="708" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Version 2.6.92.0 on the DC.</text>
-<text x="1290" y="732" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Password hash sync, OU filter</text>
-<text x="1290" y="756" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">P6-Sync-Test</text>
-<circle cx="1346" cy="538" r="19" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="1346" y="545.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<text x="1165" y="490" font-size="22" font-weight="700" fill="#1B7F4B" text-anchor="middle">SYNC</text>
-<line x1="1110" y1="600" x2="1210" y2="600" stroke="#1B7F4B" stroke-width="5" stroke-linecap="round"/>
-<circle cx="1290" cy="275" r="76" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="4"/>
-<text x="1290" y="269" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">Entra ID</text>
-<text x="1290" y="294" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">users</text>
-<text x="1194" y="265" font-size="19" font-weight="400" fill="#44546A" text-anchor="end">Synced test users in</text>
-<text x="1194" y="289" font-size="19" font-weight="400" fill="#44546A" text-anchor="end">tenant iam-lab</text>
-<path d="M1290,520 L1290,355" fill="none" stroke="#0F6CBD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah0F6CBD)"/>
-<circle cx="1600" cy="600" r="76" fill="#FFF4D6" stroke="#B07A05" stroke-width="4"/>
-<text x="1600" y="607" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">AD FS farm</text>
-<text x="1600" y="708" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">adfs.iamlab.local. Trust</text>
-<text x="1600" y="732" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">IAMShowcase-TestSP</text>
-<circle cx="1656" cy="538" r="19" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
-<text x="1656" y="545.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
-<text x="1600" y="488" font-size="22" font-weight="700" fill="#B07A05" text-anchor="middle">FEDERATION</text>
-<circle cx="1930" cy="600" r="66" fill="#F1F4F8" stroke="#6B7A8C" stroke-width="4"/>
-<text x="1930" y="607" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">Test service</text>
-<text x="1930" y="698" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">sptest.iamshowcase.com. Two</text>
-<text x="1930" y="722" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">claim rules</text>
-<line x1="1682" y1="600" x2="1858" y2="600" stroke="#B07A05" stroke-width="5" stroke-linecap="round"/>
-<circle cx="1930" cy="275" r="76" fill="#EEEAFB" stroke="#5B4BB7" stroke-width="4"/>
-<text x="1930" y="269" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">Entra SSO</text>
-<text x="1930" y="294" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="middle">app</text>
-<text x="1834" y="257" font-size="19" font-weight="400" fill="#44546A" text-anchor="end">P6 Test SP, non-gallery SAML.</text>
-<text x="1834" y="281" font-size="19" font-weight="400" fill="#44546A" text-anchor="end">Same Identifier and Reply URL</text>
-<circle cx="1986" cy="213" r="19" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="1986" y="220.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
-<path d="M1930,355 L1930,530" fill="none" stroke="#5B4BB7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah5B4BB7)"/>
-<path d="M1684,570 C1765.0,570 1765.0,315 1846,315" fill="none" stroke="#5B4BB7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8" marker-end="url(#ah5B4BB7)"/>
-<text x="1560" y="372" font-size="19" font-weight="600" fill="#5B4BB7" text-anchor="middle">same app, rebuilt</text>
-<circle cx="380" cy="910" r="40" fill="#fff" stroke="#B07A05" stroke-width="5" stroke-dasharray="6 5"/>
-<text x="380" y="918" font-size="30" font-weight="700" fill="#B07A05" text-anchor="middle">!</text>
-<circle cx="414" cy="876" r="19" fill="#fff" stroke="#B07A05" stroke-width="3"/>
-<text x="414" y="883.5" font-size="21" font-weight="700" fill="#B07A05" text-anchor="middle">2</text>
-<text x="440" y="900" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Wrong name, untrusted root</text>
-<text x="440" y="930" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Both gave Error 81. Schannel</text>
-<text x="440" y="954" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">36882 told them apart</text>
-<circle cx="1010" cy="910" r="40" fill="#fff" stroke="#6B7A8C" stroke-width="5" stroke-dasharray="6 5"/>
-<text x="1010" y="918" font-size="30" font-weight="700" fill="#6B7A8C" text-anchor="middle">!</text>
-<circle cx="1044" cy="876" r="19" fill="#fff" stroke="#6B7A8C" stroke-width="3"/>
-<text x="1044" y="883.5" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="middle">4</text>
-<text x="1070" y="900" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Duplicate attributes</text>
-<text x="1070" y="930" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Not evidenced. No screenshot</text>
-<text x="1070" y="954" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">of the drill</text>
-<circle cx="1480" cy="910" r="40" fill="#fff" stroke="#B07A05" stroke-width="5" stroke-dasharray="6 5"/>
-<text x="1480" y="918" font-size="30" font-weight="700" fill="#B07A05" text-anchor="middle">!</text>
-<circle cx="1514" cy="876" r="19" fill="#fff" stroke="#B07A05" stroke-width="3"/>
-<text x="1514" y="883.5" font-size="21" font-weight="700" fill="#B07A05" text-anchor="middle">6</text>
-<text x="1540" y="900" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Certificate rollover</text>
-<text x="1540" y="930" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Signing certificate, -Urgent.</text>
-<text x="1540" y="954" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">No failure. Cause not found</text>
-<text x="1995" y="892" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="middle">Three runbooks</text>
-<text x="1995" y="922" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">LDAPS, Entra Connect</text>
-<text x="1995" y="946" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">sync, AD FS to Entra</text>
-<text x="1995" y="970" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">migration</text>
-<line x1="750" y1="770" x2="380" y2="862" stroke="#B07A05" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
-<line x1="1290" y1="770" x2="1010" y2="862" stroke="#6B7A8C" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
-<line x1="1600" y1="770" x2="1480" y2="862" stroke="#B07A05" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
-<line x1="40" y1="1048" x2="2160" y2="1048" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
-<text x="40" y="1082" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
-<line x1="40" y1="1140" x2="2160" y2="1140" stroke="#D9E5F2" stroke-width="3" stroke-linecap="round"/>
-<circle cx="60.0" cy="1140" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="60.0" y="1147.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<text x="44.0" y="1188" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">LDAPS works with the</text>
-<text x="44.0" y="1214" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">lab CA</text>
-<text x="44.0" y="1244" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Passed with a certificate</text>
-<text x="44.0" y="1267" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">issued by IAMLAB-Root-CA to</text>
-<text x="44.0" y="1290" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">the domain controller</text>
-<circle cx="362.85714285714283" cy="1140" r="18" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
-<text x="362.85714285714283" y="1147.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
-<text x="346.85714285714283" y="1188" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Two causes, one error</text>
-<text x="346.85714285714283" y="1218" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">A wrong name and an</text>
-<text x="346.85714285714283" y="1241" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">untrusted root both gave</text>
-<text x="346.85714285714283" y="1264" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Error 81. Schannel 36882</text>
-<text x="346.85714285714283" y="1287" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">told them apart</text>
-<circle cx="665.7142857142857" cy="1140" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="665.7142857142857" y="1147.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<text x="649.7142857142857" y="1188" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Test OU synced to</text>
-<text x="649.7142857142857" y="1214" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Entra</text>
-<text x="649.7142857142857" y="1244" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Entra Connect 2.6.92.0 on</text>
-<text x="649.7142857142857" y="1267" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">the DC, password hash sync,</text>
-<text x="649.7142857142857" y="1290" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">filtered to the OU</text>
-<text x="649.7142857142857" y="1313" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">P6-Sync-Test</text>
-<circle cx="968.5714285714284" cy="1140" r="18" fill="#fff" stroke="#6B7A8C" stroke-width="3"/>
-<text x="968.5714285714284" y="1147.5" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="middle">4</text>
-<text x="952.5714285714284" y="1188" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Duplicate-attribute</text>
-<text x="952.5714285714284" y="1214" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">drill not evidenced</text>
-<text x="952.5714285714284" y="1244" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">The test users have no mail</text>
-<text x="952.5714285714284" y="1267" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">or proxyAddresses. No</text>
-<text x="952.5714285714284" y="1290" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">screenshot of the drill</text>
-<circle cx="1271.4285714285713" cy="1140" r="18" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
-<text x="1271.4285714285713" y="1147.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
-<text x="1255.4285714285713" y="1188" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">AD FS trust built</text>
-<text x="1255.4285714285713" y="1218" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Farm adfs.iamlab.local,</text>
-<text x="1255.4285714285713" y="1241" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">trust IAMShowcase-TestSP.</text>
-<text x="1255.4285714285713" y="1264" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Claim rule 2 was lost once</text>
-<text x="1255.4285714285713" y="1287" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">(not saved)</text>
-<circle cx="1574.2857142857142" cy="1140" r="18" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
-<text x="1574.2857142857142" y="1147.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
-<text x="1558.2857142857142" y="1188" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Rollover drill: no</text>
-<text x="1558.2857142857142" y="1214" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">failure</text>
-<text x="1558.2857142857142" y="1244" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Signing certificate rollover</text>
-<text x="1558.2857142857142" y="1267" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">with -Urgent produced no</text>
-<text x="1558.2857142857142" y="1290" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">failure. Cause not found</text>
-<circle cx="1877.1428571428569" cy="1140" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="1877.1428571428569" y="1147.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
-<text x="1861.1428571428569" y="1188" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Same app signs in</text>
-<text x="1861.1428571428569" y="1214" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">through Entra</text>
-<text x="1861.1428571428569" y="1244" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Non-gallery SAML app, same</text>
-<text x="1861.1428571428569" y="1267" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Identifier, Reply URL and</text>
-<text x="1861.1428571428569" y="1290" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">NameID. P6 User3 signed in</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNzQwOTkxZC1lYjA4LTQzMGQtYjI2Ny0yOTM1ZTE1Mzc0MTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI/XrruxZbv+nj+rhO9thPwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0MzFlMjcwNS1jZDAwLTQ3YjktYTEzZS0xNjY1ZTViZTk2NzlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoBsUUOdepo5XsjIMZi41CkAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggNwwFl60FX1ZLbM6qQneyFJNYqSs+ZD5FjfE96532b5ykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaO+cZTQVX0KrOhz7YiYVRJ4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIP+WW9I1S7hEUO88r/HDpUHlvpOti03bSzophXgKdQPNZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUl3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE3NDA5OTFkLWViMDgtNDMwZC1iMjY3LTI5MzVlMTUzNzQxOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJhOTI0OWQ1LTAwNGUtNGJhZi1iNGE3LTA0ODUxOWM3ZTEwNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA3DAWXrQVfVktszqpCd7IUk1ipKz5kPkWN8T3rnfZvnKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggg91VPESNnaga/exAuVCtJbLy2tbakHCz2X6XZyjmEfiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggIB1sG0r28vYyuZGdq9OuQRoJooFdEoDJR14C1upZtZt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMiCQQr6khRf1ZUPBUtqPs2YoUmapxamtT0kFWLRzn5MyXU8KVihr4RCVPvksHyXKADrN54gCurZvvApUnxCI7A=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1423" width="2200" height="1423" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ah5B4BB7" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#5B4BB7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah0F6CBD" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#0F6CBD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="2200" height="1423" fill="#FFFFFF"/>
+<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P6: Connecting an on-premises directory to Entra: certificates, sync and federation</text>
+<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Three services on one domain controller, each broken on purpose once. The test app is then moved to Entra sign-on.</text>
+<rect x="40" y="190" width="2120" height="270" rx="30" fill="#E6F0FA" opacity="0.5"/>
+<rect x="40" y="480" width="2120" height="340" rx="30" fill="#E3F3EA" opacity="0.5"/>
+<rect x="40" y="840" width="2120" height="230" rx="30" fill="#FFF4D6" opacity="0.5"/>
+<text x="70" y="232" font-size="22" font-weight="700" fill="#0F6CBD" text-anchor="start">IN THE CLOUD: MICROSOFT ENTRA</text>
+<text x="70" y="522" font-size="22" font-weight="700" fill="#1B7F4B" text-anchor="start">ON-PREMISES: ONE DOMAIN CONTROLLER</text>
+<text x="70" y="882" font-size="22" font-weight="700" fill="#B07A05" text-anchor="start">BREAK-IT DRILLS</text>
+<circle cx="200" cy="670" r="80" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="5"/>
+<text x="200" y="650.05" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="middle">Lab</text>
+<text x="200" y="678.05" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="middle">certificate</text>
+<text x="200" y="706.05" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="middle">authority</text>
+<circle cx="520" cy="670" r="80" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="5"/>
+<text x="520" y="663.45" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="middle">LDAPS</text>
+<text x="520" y="695.45" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="middle">test</text>
+<line x1="286" y1="670" x2="434" y2="670" stroke="#1B7F4B" stroke-width="6" stroke-linecap="round"/>
+<circle cx="580" cy="610" r="22" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="580" y="617.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="360" y="560" font-size="22" font-weight="700" fill="#1B7F4B" text-anchor="middle">CERTIFICATES</text>
+<circle cx="900" cy="670" r="80" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="5"/>
+<text x="900" y="679.45" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="middle">Test OU</text>
+<circle cx="1250" cy="670" r="86" fill="#E3F3EA" stroke="#1B7F4B" stroke-width="5"/>
+<text x="1250" y="663.45" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="middle">Entra</text>
+<text x="1250" y="695.45" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="middle">Connect</text>
+<line x1="986" y1="670" x2="1158" y2="670" stroke="#1B7F4B" stroke-width="6" stroke-linecap="round"/>
+<circle cx="1312" cy="608" r="22" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="1312" y="615.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="1075" y="560" font-size="22" font-weight="700" fill="#1B7F4B" text-anchor="middle">SYNC</text>
+<circle cx="1250" cy="340" r="86" fill="#E6F0FA" stroke="#0F6CBD" stroke-width="5"/>
+<text x="1250" y="333.45" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="middle">Entra ID</text>
+<text x="1250" y="365.45" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="middle">users</text>
+<path d="M1250,578 L1250,432" fill="none" stroke="#0F6CBD" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah0F6CBD)"/>
+<circle cx="1640" cy="670" r="86" fill="#FFF4D6" stroke="#B07A05" stroke-width="5"/>
+<text x="1640" y="680.5" font-size="30" font-weight="700" fill="#2E3A4A" text-anchor="middle">AD FS</text>
+<circle cx="1702" cy="608" r="22" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
+<text x="1702" y="615.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1640" y="560" font-size="22" font-weight="700" fill="#B07A05" text-anchor="middle">FEDERATION</text>
+<circle cx="2000" cy="670" r="80" fill="#F1F4F8" stroke="#6B7A8C" stroke-width="5"/>
+<text x="2000" y="679.45" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="middle">Test app</text>
+<line x1="1732" y1="670" x2="1914" y2="670" stroke="#B07A05" stroke-width="6" stroke-linecap="round"/>
+<circle cx="2000" cy="340" r="86" fill="#EEEAFB" stroke="#5B4BB7" stroke-width="5"/>
+<text x="2000" y="333.6" font-size="26" font-weight="700" fill="#2E3A4A" text-anchor="middle">Entra</text>
+<text x="2000" y="364.6" font-size="26" font-weight="700" fill="#2E3A4A" text-anchor="middle">sign-on</text>
+<circle cx="2062" cy="278" r="22" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="2062" y="285.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<path d="M2000,432 L2000,584" fill="none" stroke="#5B4BB7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah5B4BB7)"/>
+<path d="M1730,630 C1819.0,630 1819.0,380 1908,380" fill="none" stroke="#5B4BB7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8" marker-end="url(#ah5B4BB7)"/>
+<text x="1700" y="350" font-size="22" font-weight="600" fill="#5B4BB7" text-anchor="middle">same app, rebuilt</text>
+<text x="200" y="780" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">IAMLAB-Root-CA signs the</text>
+<text x="200" y="808" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">DC certificate</text>
+<text x="520" y="780" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">LDAP over TLS passed with</text>
+<text x="520" y="808" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">the lab certificate</text>
+<text x="900" y="780" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">P6-Sync-Test holds the</text>
+<text x="900" y="808" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">test users</text>
+<text x="1250" y="790" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">Password hash sync,</text>
+<text x="1250" y="818" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">filtered to the test OU</text>
+<text x="1640" y="790" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">Trust with a test service</text>
+<text x="1640" y="818" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">provider</text>
+<text x="2000" y="780" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">sptest.iamshowcase.com</text>
+<circle cx="130" cy="980" r="38" fill="#fff" stroke="#B07A05" stroke-width="5" stroke-dasharray="6 5"/>
+<text x="130" y="991" font-size="32" font-weight="700" fill="#B07A05" text-anchor="middle">!</text>
+<circle cx="164" cy="946" r="22" fill="#fff" stroke="#B07A05" stroke-width="3"/>
+<text x="164" y="953.5" font-size="21" font-weight="700" fill="#B07A05" text-anchor="middle">2</text>
+<text x="190" y="972" font-size="26" font-weight="700" fill="#2E3A4A" text-anchor="start">Wrong name or root</text>
+<text x="190" y="1006" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">Both gave Error 81. Event</text>
+<text x="190" y="1034" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">36882 told them apart</text>
+<circle cx="740" cy="980" r="38" fill="#fff" stroke="#6B7A8C" stroke-width="5" stroke-dasharray="6 5"/>
+<text x="740" y="991" font-size="32" font-weight="700" fill="#6B7A8C" text-anchor="middle">!</text>
+<circle cx="774" cy="946" r="22" fill="#fff" stroke="#6B7A8C" stroke-width="3"/>
+<text x="774" y="953.5" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="middle">4</text>
+<text x="800" y="972" font-size="26" font-weight="700" fill="#2E3A4A" text-anchor="start">Duplicate attributes</text>
+<text x="800" y="1006" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">Not evidenced. No</text>
+<text x="800" y="1034" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">screenshot</text>
+<circle cx="1280" cy="980" r="38" fill="#fff" stroke="#B07A05" stroke-width="5" stroke-dasharray="6 5"/>
+<text x="1280" y="991" font-size="32" font-weight="700" fill="#B07A05" text-anchor="middle">!</text>
+<circle cx="1314" cy="946" r="22" fill="#fff" stroke="#B07A05" stroke-width="3"/>
+<text x="1314" y="953.5" font-size="21" font-weight="700" fill="#B07A05" text-anchor="middle">6</text>
+<text x="1340" y="972" font-size="26" font-weight="700" fill="#2E3A4A" text-anchor="start">Certificate rollover</text>
+<text x="1340" y="1006" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">No failure seen. Cause</text>
+<text x="1340" y="1034" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">not found</text>
+<text x="1900" y="972" font-size="26" font-weight="700" fill="#2E3A4A" text-anchor="middle">Three runbooks</text>
+<text x="1900" y="1006" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">LDAPS, Entra Connect,</text>
+<text x="1900" y="1034" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">AD FS to Entra</text>
+<line x1="40" y1="1128" x2="2160" y2="1128" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
+<text x="40" y="1162" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
+<line x1="40" y1="1220" x2="2160" y2="1220" stroke="#D9E5F2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="60.0" cy="1220" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="60.0" y="1227.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="44.0" y="1268" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">LDAPS works with the</text>
+<text x="44.0" y="1294" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">lab CA</text>
+<text x="44.0" y="1324" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Certificate issued by</text>
+<text x="44.0" y="1347" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">IAMLAB-Root-CA to the domain</text>
+<text x="44.0" y="1370" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">controller</text>
+<circle cx="362.85714285714283" cy="1220" r="18" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
+<text x="362.85714285714283" y="1227.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="346.85714285714283" y="1268" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Two causes, one error</text>
+<text x="346.85714285714283" y="1298" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Wrong name and untrusted</text>
+<text x="346.85714285714283" y="1321" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">root both gave Error 81.</text>
+<text x="346.85714285714283" y="1344" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Schannel 36882 told them</text>
+<text x="346.85714285714283" y="1367" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">apart</text>
+<circle cx="665.7142857142857" cy="1220" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="665.7142857142857" y="1227.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="649.7142857142857" y="1268" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Test OU synced to</text>
+<text x="649.7142857142857" y="1294" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Entra</text>
+<text x="649.7142857142857" y="1324" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Entra Connect 2.6.92.0,</text>
+<text x="649.7142857142857" y="1347" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">password hash sync, OU</text>
+<text x="649.7142857142857" y="1370" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">P6-Sync-Test</text>
+<circle cx="968.5714285714284" cy="1220" r="18" fill="#fff" stroke="#6B7A8C" stroke-width="3"/>
+<text x="968.5714285714284" y="1227.5" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="middle">4</text>
+<text x="952.5714285714284" y="1268" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Duplicate-attribute</text>
+<text x="952.5714285714284" y="1294" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">drill not evidenced</text>
+<text x="952.5714285714284" y="1324" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">No mail or proxyAddresses on</text>
+<text x="952.5714285714284" y="1347" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">the test users. No</text>
+<text x="952.5714285714284" y="1370" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">screenshot</text>
+<circle cx="1271.4285714285713" cy="1220" r="18" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
+<text x="1271.4285714285713" y="1227.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1255.4285714285713" y="1268" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">AD FS trust built</text>
+<text x="1255.4285714285713" y="1298" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Farm adfs.iamlab.local,</text>
+<text x="1255.4285714285713" y="1321" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">trust IAMShowcase-TestSP.</text>
+<text x="1255.4285714285713" y="1344" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Claim rule 2 lost once</text>
+<circle cx="1574.2857142857142" cy="1220" r="18" fill="#B07A05" stroke="#B07A05" stroke-width="3"/>
+<text x="1574.2857142857142" y="1227.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1558.2857142857142" y="1268" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Rollover drill: no</text>
+<text x="1558.2857142857142" y="1294" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">failure</text>
+<text x="1558.2857142857142" y="1324" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Signing certificate rollover</text>
+<text x="1558.2857142857142" y="1347" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">with -Urgent. Cause not</text>
+<text x="1558.2857142857142" y="1370" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">found</text>
+<circle cx="1877.1428571428569" cy="1220" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="1877.1428571428569" y="1227.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="1861.1428571428569" y="1268" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Same app signs in</text>
+<text x="1861.1428571428569" y="1294" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">through Entra</text>
+<text x="1861.1428571428569" y="1324" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Non-gallery SAML app, same</text>
+<text x="1861.1428571428569" y="1347" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Identifier, Reply URL,</text>
+<text x="1861.1428571428569" y="1370" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">NameID. P6 User3 signed in</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxYzkxZDQxNi1iZWU4LTRmNWUtYWE2Ny05YWYxNGYwOGQzMTMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKqNoGsW6LcktgsvoHMehAAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxNjA1ZTU4Yy1mMTdmLTQwNGItYWQ1Zi0wZjU4YmU4YjIyNjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo5NTHUNz1fYR4fFAjx5ASGAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggiSwCRGGEHis2vSL9/HwB25JIJCwpj0JwUDx1lsVVwjukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAUGvmKXXDPfw7OwUUT6nCcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOebe+ykRl2riaer32+hcUuLy74ntdW1lIr2PXRpPdd2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUAlZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFjOTFkNDE2LWJlZTgtNGY1ZS1hYTY3LTlhZjE0ZjA4ZDMxMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjEwMDkyYzJiLWNkMDItNDRlMC04N2FhLWQ3ZjU1ZTUxZjAxOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCJLAJEYYQeKza9Iv38fAHbkkgkLCmPQnBQPHWWxVXCO6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggCZHIWTUsp+8swlrts+rLVnawJ+iPI8QnROtNDfiH5/OiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggBVSzbMGHkHGUD9accJRJFX5nc5+2YJxG6BZ3mWINfr90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJWYpwc860AANO+fBHeCgwGFLE8XqdzTZO7qnqrwoXKJoxzMTHJoYy0FRmNGxj7ymFu1V9nKkp2MSZNyk352cuk=</c2pa:manifest></metadata></svg>

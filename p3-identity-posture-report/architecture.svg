@@ -1,153 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1566" width="2200" height="1566" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1556" width="2200" height="1556" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
 <defs><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="2200" height="1566" fill="#FFFFFF"/>
-<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P3: Non-human identity governance</text>
-<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Every app, pipeline and AI agent answers four questions: what it is, how it proves itself, who is accountable, and what watches it.</text>
-<text x="430" y="176" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What it is</text>
-<text x="430" y="204" font-size="19" font-weight="400" fill="#6B7A8C" text-anchor="start">The identity itself</text>
-<line x1="430" y1="220" x2="830" y2="220" stroke="#3B4A5C" stroke-width="3" stroke-linecap="round"/>
-<text x="870" y="176" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">How it proves itself</text>
-<text x="870" y="204" font-size="19" font-weight="400" fill="#6B7A8C" text-anchor="start">The credential</text>
-<line x1="870" y1="220" x2="1270" y2="220" stroke="#3B4A5C" stroke-width="3" stroke-linecap="round"/>
-<text x="1310" y="176" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">Who is accountable</text>
-<text x="1310" y="204" font-size="19" font-weight="400" fill="#6B7A8C" text-anchor="start">The people</text>
-<line x1="1310" y1="220" x2="1710" y2="220" stroke="#3B4A5C" stroke-width="3" stroke-linecap="round"/>
-<text x="1750" y="176" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What watches it</text>
-<text x="1750" y="204" font-size="19" font-weight="400" fill="#6B7A8C" text-anchor="start">The review or log</text>
-<line x1="1750" y1="220" x2="2150" y2="220" stroke="#3B4A5C" stroke-width="3" stroke-linecap="round"/>
-<rect x="40" y="250" width="2120" height="235" rx="26" fill="#E6F0FA" opacity="0.7"/>
-<rect x="40" y="250" width="12" height="235" rx="6" fill="#0F6CBD"/>
-<text x="80" y="310" font-size="32" font-weight="700" fill="#0F6CBD" text-anchor="start">Applications</text>
-<text x="80" y="344" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">App registrations and</text>
-<text x="80" y="368" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">enterprise apps</text>
-<circle cx="440" cy="290" r="10" fill="#0F6CBD"/>
-<text x="462" y="298" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">Registration and</text>
-<text x="462" y="325" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">enterprise app</text>
-<text x="430" y="372" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">11 apps reviewed. The registration</text>
-<text x="430" y="398" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">is the blueprint, the enterprise app</text>
-<text x="430" y="424" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">is the copy</text>
-<line x1="850" y1="280" x2="850" y2="455" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-<circle cx="880" cy="290" r="10" fill="#0F6CBD"/>
-<text x="902" y="298" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">Secret or certificate</text>
-<text x="870" y="345" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">Credential expiry register. Secret</text>
-<text x="870" y="371" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">on P3-Expiring-Test rotated: new</text>
-<text x="870" y="397" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">added, app switched, old deleted</text>
-<circle cx="1256" cy="288" r="19" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="1256" y="295.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
-<line x1="1290" y1="280" x2="1290" y2="455" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-<circle cx="1320" cy="290" r="10" fill="#0F6CBD"/>
-<text x="1342" y="298" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">Two owners per app</text>
-<text x="1310" y="345" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">8 of 11 apps had no owner. All</text>
-<text x="1310" y="371" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">fixed, 9 apps have two owners</text>
-<circle cx="1696" cy="288" r="19" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="1696" y="295.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<line x1="1730" y1="280" x2="1730" y2="455" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-<circle cx="1760" cy="290" r="10" fill="#0F6CBD"/>
-<text x="1782" y="298" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">Permission review</text>
-<text x="1750" y="345" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">Directory.Read.All removed from</text>
-<text x="1750" y="371" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">P3-WideAccess-Test. Consent revoked</text>
-<text x="1750" y="397" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">separately on the enterprise app</text>
-<circle cx="2136" cy="288" r="19" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="2136" y="295.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<rect x="40" y="509" width="2120" height="235" rx="26" fill="#E3F3EA" opacity="0.7"/>
-<rect x="40" y="509" width="12" height="235" rx="6" fill="#1B7F4B"/>
-<text x="80" y="569" font-size="32" font-weight="700" fill="#1B7F4B" text-anchor="start">Workloads</text>
-<text x="80" y="603" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">A pipeline that signs in</text>
-<text x="80" y="627" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">without a person</text>
-<circle cx="440" cy="549" r="9" fill="#fff" stroke="#1B7F4B" stroke-width="3" stroke-dasharray="4 3"/>
-<text x="462" y="557" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">GitHub Actions pipeline</text>
-<text x="430" y="604" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">A test app with no permissions that</text>
-<text x="430" y="630" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">needs a way to sign in. A real run</text>
-<text x="430" y="656" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">was not tested</text>
-<circle cx="816" cy="547" r="19" fill="#fff" stroke="#1B7F4B" stroke-width="3"/>
-<text x="816" y="554.5" font-size="21" font-weight="700" fill="#1B7F4B" text-anchor="middle">8</text>
-<line x1="850" y1="539" x2="850" y2="714" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-<circle cx="880" cy="549" r="10" fill="#1B7F4B"/>
-<text x="902" y="557" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">Federated credential</text>
-<text x="870" y="604" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">Trust for one repository and branch</text>
-<text x="870" y="630" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">main. No secret stored. A wrong</text>
-<text x="870" y="656" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">branch also saved with no error</text>
-<circle cx="1256" cy="547" r="19" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="1256" y="554.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
-<line x1="1290" y1="539" x2="1290" y2="714" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-<circle cx="1320" cy="549" r="10" fill="#1B7F4B"/>
-<text x="1342" y="557" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">Two owners on the test app</text>
-<text x="1310" y="604" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">Owners are covered by point 1</text>
-<line x1="1730" y1="539" x2="1730" y2="714" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-<circle cx="1760" cy="549" r="10" fill="#1B7F4B"/>
-<text x="1782" y="557" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">Sign-in log review</text>
-<text x="1750" y="604" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">One month: 3 apps signed in, 2</text>
-<text x="1750" y="630" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">failures, both 7000215 (wrong client</text>
-<text x="1750" y="656" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">secret value)</text>
-<circle cx="2136" cy="547" r="19" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="2136" y="554.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
-<rect x="40" y="768" width="2120" height="235" rx="26" fill="#EEEAFB" opacity="0.7"/>
-<rect x="40" y="768" width="12" height="235" rx="6" fill="#5B4BB7"/>
-<text x="80" y="828" font-size="32" font-weight="700" fill="#5B4BB7" text-anchor="start">AI agents</text>
-<text x="80" y="862" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Agent blueprint and agent</text>
-<text x="80" y="886" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">identity</text>
-<circle cx="440" cy="808" r="10" fill="#5B4BB7"/>
-<text x="462" y="816" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">AI agent blueprint</text>
-<text x="430" y="863" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">The parent object for agents. No</text>
-<text x="430" y="889" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">agent identity was created</text>
-<line x1="850" y1="798" x2="850" y2="973" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-<circle cx="880" cy="808" r="10" fill="#5B4BB7"/>
-<text x="902" y="816" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">No credentials</text>
-<text x="870" y="863" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">One built-in permission:</text>
-<text x="870" y="889" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">AgentIdentity.CreateAsManager</text>
-<line x1="1290" y1="798" x2="1290" y2="973" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-<circle cx="1320" cy="808" r="10" fill="#5B4BB7"/>
-<text x="1342" y="816" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">Owner and sponsor differ</text>
-<text x="1310" y="863" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">Two different people hold the two</text>
-<text x="1310" y="889" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">roles</text>
-<circle cx="1696" cy="806" r="19" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="1696" y="813.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
-<line x1="1730" y1="798" x2="1730" y2="973" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-<circle cx="1760" cy="808" r="10" fill="#5B4BB7"/>
-<text x="1782" y="816" font-size="23" font-weight="700" fill="#2E3A4A" text-anchor="start">Audit log</text>
-<text x="1750" y="863" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">Sponsor transfer is two tabs:</text>
-<text x="1750" y="889" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">blueprint and blueprint principal.</text>
-<text x="1750" y="915" font-size="20" font-weight="400" fill="#44546A" text-anchor="start">Both changed and recorded</text>
-<circle cx="2136" cy="806" r="19" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="2136" y="813.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
-<circle cx="52" cy="1043" r="10" fill="#6B7A8C"/>
-<text x="72" y="1050" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Tested, with a screenshot</text>
-<circle cx="400" cy="1043" r="9" fill="#fff" stroke="#6B7A8C" stroke-width="3" stroke-dasharray="4 3"/>
-<text x="420" y="1050" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Configured, not tested</text>
-<line x1="40" y1="1089" x2="2160" y2="1089" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
-<text x="40" y="1123" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
-<text x="40.0" y="1207" font-size="54" font-weight="700" fill="#0F6CBD" text-anchor="start" opacity="0.9">1</text>
-<text x="114.0" y="1185" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Every app now has an owner</text>
-<text x="114.0" y="1216" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">8 of 11 apps had none. All fixed, 9 apps have two owners</text>
-<line x1="114.0" y1="1241" x2="1070.0" y2="1241" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="40.0" y="1299" font-size="54" font-weight="700" fill="#0F6CBD" text-anchor="start" opacity="0.9">2</text>
-<text x="114.0" y="1277" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Secret rotated safely</text>
-<text x="114.0" y="1308" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">New secret added, app switched, old secret deleted</text>
-<line x1="114.0" y1="1333" x2="1070.0" y2="1333" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="40.0" y="1391" font-size="54" font-weight="700" fill="#0F6CBD" text-anchor="start" opacity="0.9">3</text>
-<text x="114.0" y="1369" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Consent is revoked separately</text>
-<text x="114.0" y="1400" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Removing a permission from the registration left the consent granted. Revoked on the</text>
-<text x="114.0" y="1425" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">enterprise app</text>
-<line x1="114.0" y1="1450" x2="1070.0" y2="1450" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="40.0" y="1508" font-size="54" font-weight="700" fill="#1B7F4B" text-anchor="start" opacity="0.9">4</text>
-<text x="114.0" y="1486" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Federated credential, no secret</text>
-<text x="114.0" y="1517" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Trust set for one repo and branch main. A wrong branch also saved with no error</text>
-<line x1="114.0" y1="1542" x2="1070.0" y2="1542" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="1130.0" y="1207" font-size="54" font-weight="700" fill="#1B7F4B" text-anchor="start" opacity="0.9">5</text>
-<text x="1204.0" y="1185" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Sign-in review found 2 failures</text>
-<text x="1204.0" y="1216" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">One month: 3 apps signed in. Both failures were 7000215, wrong client secret value</text>
-<line x1="1204.0" y1="1241" x2="2160.0" y2="1241" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="1130.0" y="1299" font-size="54" font-weight="700" fill="#5B4BB7" text-anchor="start" opacity="0.9">6</text>
-<text x="1204.0" y="1277" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Agent: owner and sponsor differ</text>
-<text x="1204.0" y="1308" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Blueprint has no credentials and one built-in permission, AgentIdentity.CreateAsManager</text>
-<line x1="1204.0" y1="1333" x2="2160.0" y2="1333" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="1130.0" y="1391" font-size="54" font-weight="700" fill="#5B4BB7" text-anchor="start" opacity="0.9">7</text>
-<text x="1204.0" y="1369" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Sponsor transfer is two tabs</text>
-<text x="1204.0" y="1400" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Blueprint and blueprint principal each hold a sponsor. Both changed, recorded in the audit</text>
-<text x="1204.0" y="1425" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">log</text>
-<line x1="1204.0" y1="1450" x2="2160.0" y2="1450" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<text x="1130.0" y="1508" font-size="54" font-weight="700" fill="#1B7F4B" text-anchor="start" opacity="0.9">8</text>
-<text x="1204.0" y="1486" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Not tested: real GitHub Actions run</text>
-<text x="1204.0" y="1517" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">The credential is configured. Accepting main and refusing other branches was not proven</text>
-<line x1="1204.0" y1="1542" x2="2160.0" y2="1542" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmZWJmYTM5MS1hMTc1LTQ4NzEtYWU1NS0wYWU1ZDA1ZWNhN2EAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIp3UOASZ80fCovlOROmAO8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyOWNiNmM2Mi00MWE2LTQ5NmItODJmNS05NjlkMzkzYTFjZmJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoLRnZSXx33fKvgPtADNomYAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggogAcqFQObzojxKUV2BnSayQkL+NPdXbFEaa2hciqfZGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCBymIfdy6qhhQJaA9WF2/oAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPcrm+Urkv8UP9tdrm+l2pRJ5HIBWE0kkTKXcd4yGT36ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUMvZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmZlYmZhMzkxLWExNzUtNDg3MS1hZTU1LTBhZTVkMDVlY2E3YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVmYWNlMTIxLWZmMTQtNDkxMS05MWMxLTlmYjRiYjcwOTZkZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCiAByoVA5vOiPEpRXYGdJrJCQv4091dsURpraFyKp9kaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggIQOrP3Z/34vkEzFL2m3sDGGFlFRlhsEKqLH0cNgVJDmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggIkyH853ZUEWgJOTxvuA2EAvHptjIFEJbarRLzMlqaRB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCt0wafgKj184CkrO3Gp9x9gsb4rMwPMwUgK21WxzYh7Ha9JTPqWSOTtnKOc7RbUlEbxevkx2xoZfQmRj4Rytqk=</c2pa:manifest></metadata></svg>
+<rect width="2200" height="1556" fill="#FFFFFF"/>
+<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P3: Every app, pipeline and AI agent has an owner and something watching it</text>
+<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Apps, pipelines and AI agents sign in without a person. Each one needs to prove who it is, have people accountable, and be reviewed.</text>
+<text x="470" y="205" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What it is</text>
+<line x1="470" y1="222" x2="860" y2="222" stroke="#3B4A5C" stroke-width="3" stroke-linecap="round"/>
+<text x="910" y="205" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">How it proves itself</text>
+<line x1="910" y1="222" x2="1300" y2="222" stroke="#3B4A5C" stroke-width="3" stroke-linecap="round"/>
+<text x="1350" y="205" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">Who is accountable</text>
+<line x1="1350" y1="222" x2="1740" y2="222" stroke="#3B4A5C" stroke-width="3" stroke-linecap="round"/>
+<text x="1790" y="205" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What watches it</text>
+<line x1="1790" y1="222" x2="2180" y2="222" stroke="#3B4A5C" stroke-width="3" stroke-linecap="round"/>
+<rect x="40" y="260" width="2120" height="230" rx="26" fill="#E6F0FA" opacity="0.8"/>
+<rect x="40" y="260" width="12" height="230" rx="6" fill="#0F6CBD"/>
+<text x="80" y="355" font-size="38" font-weight="700" fill="#0F6CBD" text-anchor="start">Apps</text>
+<text x="80" y="395" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">Registrations and</text>
+<text x="80" y="423" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">enterprise apps</text>
+<circle cx="482" cy="320" r="12" fill="#0F6CBD"/>
+<text x="510" y="330" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">11 apps reviewed</text>
+<circle cx="922" cy="320" r="12" fill="#0F6CBD"/>
+<text x="950" y="330" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">Secret rotated safely</text>
+<circle cx="1290" cy="316" r="22" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="1290" y="323.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<circle cx="1362" cy="320" r="12" fill="#0F6CBD"/>
+<text x="1390" y="330" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">Two owners each. 8 of</text>
+<text x="1390" y="364" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">11 had none</text>
+<circle cx="1730" cy="316" r="22" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="1730" y="323.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<circle cx="1802" cy="320" r="12" fill="#0F6CBD"/>
+<text x="1830" y="330" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">Extra permission</text>
+<text x="1830" y="364" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">removed, consent</text>
+<text x="1830" y="398" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">revoked</text>
+<circle cx="2170" cy="316" r="22" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="2170" y="323.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<rect x="40" y="522" width="2120" height="230" rx="26" fill="#E3F3EA" opacity="0.8"/>
+<rect x="40" y="522" width="12" height="230" rx="6" fill="#1B7F4B"/>
+<text x="80" y="617" font-size="38" font-weight="700" fill="#1B7F4B" text-anchor="start">Pipelines</text>
+<text x="80" y="657" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">A workload with no person</text>
+<circle cx="482" cy="582" r="11" fill="#fff" stroke="#1B7F4B" stroke-width="3" stroke-dasharray="4 3"/>
+<text x="510" y="592" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">Test app for a GitHub</text>
+<text x="510" y="626" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">pipeline</text>
+<circle cx="850" cy="578" r="22" fill="#fff" stroke="#1B7F4B" stroke-width="3"/>
+<text x="850" y="585.5" font-size="21" font-weight="700" fill="#1B7F4B" text-anchor="middle">8</text>
+<circle cx="922" cy="582" r="12" fill="#1B7F4B"/>
+<text x="950" y="592" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">Federated credential,</text>
+<text x="950" y="626" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">no secret stored</text>
+<circle cx="1290" cy="578" r="22" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="1290" y="585.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<circle cx="1362" cy="582" r="12" fill="#1B7F4B"/>
+<text x="1390" y="592" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">Owner rule from the</text>
+<text x="1390" y="626" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">apps row</text>
+<circle cx="1802" cy="582" r="12" fill="#1B7F4B"/>
+<text x="1830" y="592" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">Sign-in log: 2</text>
+<text x="1830" y="626" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">failures in a month</text>
+<circle cx="2170" cy="578" r="22" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="2170" y="585.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<rect x="40" y="784" width="2120" height="230" rx="26" fill="#EEEAFB" opacity="0.8"/>
+<rect x="40" y="784" width="12" height="230" rx="6" fill="#5B4BB7"/>
+<text x="80" y="879" font-size="38" font-weight="700" fill="#5B4BB7" text-anchor="start">AI agents</text>
+<text x="80" y="919" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">Blueprint and agent</text>
+<text x="80" y="947" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">identity</text>
+<circle cx="482" cy="844" r="12" fill="#5B4BB7"/>
+<text x="510" y="854" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">Agent blueprint, no</text>
+<text x="510" y="888" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">agent created</text>
+<circle cx="922" cy="844" r="12" fill="#5B4BB7"/>
+<text x="950" y="854" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">No credentials on the</text>
+<text x="950" y="888" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">blueprint</text>
+<circle cx="1362" cy="844" r="12" fill="#5B4BB7"/>
+<text x="1390" y="854" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">Owner and sponsor are</text>
+<text x="1390" y="888" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">different people</text>
+<circle cx="1730" cy="840" r="22" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="1730" y="847.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<circle cx="1802" cy="844" r="12" fill="#5B4BB7"/>
+<text x="1830" y="854" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">Audit log shows the</text>
+<text x="1830" y="888" font-size="27" font-weight="700" fill="#2E3A4A" text-anchor="start">sponsor transfer</text>
+<circle cx="2170" cy="840" r="22" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="2170" y="847.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<circle cx="60" cy="1056" r="11" fill="#6B7A8C"/>
+<text x="84" y="1064" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">Tested, with a screenshot</text>
+<circle cx="430" cy="1056" r="10" fill="#fff" stroke="#6B7A8C" stroke-width="3" stroke-dasharray="4 3"/>
+<text x="454" y="1064" font-size="22" font-weight="400" fill="#44546A" text-anchor="start">Set up, not tested</text>
+<line x1="40" y1="1104" x2="2160" y2="1104" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
+<text x="40" y="1138" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
+<text x="40.0" y="1222" font-size="54" font-weight="700" fill="#0F6CBD" text-anchor="start" opacity="0.9">1</text>
+<text x="114.0" y="1200" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Every app now has an owner</text>
+<text x="114.0" y="1231" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">8 of 11 apps had none. All fixed, 9 apps have two owners</text>
+<line x1="114.0" y1="1256" x2="1070.0" y2="1256" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.0" y="1314" font-size="54" font-weight="700" fill="#0F6CBD" text-anchor="start" opacity="0.9">2</text>
+<text x="114.0" y="1292" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Secret rotated safely</text>
+<text x="114.0" y="1323" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">New secret added, app switched, old secret deleted</text>
+<line x1="114.0" y1="1348" x2="1070.0" y2="1348" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.0" y="1406" font-size="54" font-weight="700" fill="#0F6CBD" text-anchor="start" opacity="0.9">3</text>
+<text x="114.0" y="1384" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Consent is revoked separately</text>
+<text x="114.0" y="1415" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Removing a permission left the consent granted. Revoked on the enterprise app</text>
+<line x1="114.0" y1="1440" x2="1070.0" y2="1440" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.0" y="1498" font-size="54" font-weight="700" fill="#1B7F4B" text-anchor="start" opacity="0.9">4</text>
+<text x="114.0" y="1476" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Federated credential, no secret</text>
+<text x="114.0" y="1507" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Trust for one repo and branch main. A wrong branch also saved with no error</text>
+<line x1="114.0" y1="1532" x2="1070.0" y2="1532" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1130.0" y="1222" font-size="54" font-weight="700" fill="#1B7F4B" text-anchor="start" opacity="0.9">5</text>
+<text x="1204.0" y="1200" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Sign-in review found 2 failures</text>
+<text x="1204.0" y="1231" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">One month, 3 apps signed in. Both failures 7000215, wrong secret</text>
+<line x1="1204.0" y1="1256" x2="2160.0" y2="1256" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1130.0" y="1314" font-size="54" font-weight="700" fill="#5B4BB7" text-anchor="start" opacity="0.9">6</text>
+<text x="1204.0" y="1292" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Agent: owner and sponsor differ</text>
+<text x="1204.0" y="1323" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">No credentials, one built-in permission: AgentIdentity.CreateAsManager</text>
+<line x1="1204.0" y1="1348" x2="2160.0" y2="1348" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1130.0" y="1406" font-size="54" font-weight="700" fill="#5B4BB7" text-anchor="start" opacity="0.9">7</text>
+<text x="1204.0" y="1384" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Sponsor transfer is two tabs</text>
+<text x="1204.0" y="1415" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Blueprint and blueprint principal, both recorded in the audit log</text>
+<line x1="1204.0" y1="1440" x2="2160.0" y2="1440" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1130.0" y="1498" font-size="54" font-weight="700" fill="#1B7F4B" text-anchor="start" opacity="0.9">8</text>
+<text x="1204.0" y="1476" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Not tested: real GitHub Actions run</text>
+<text x="1204.0" y="1507" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Credential set up. Accepting main and refusing other branches was not proven</text>
+<line x1="1204.0" y1="1532" x2="2160.0" y2="1532" stroke="#D9E5F2" stroke-width="1.5" stroke-linecap="round"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4YjJkZTdiNi02YzVhLTRmZWUtYjM4Yi01NDNhOWFhZjZiMjkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJMml4gskZaZqtjL+Pp7YvkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4YjE1NDkyOC0wYmUwLTQwZDUtOTQyMy0xZWY5MWNmNzU5ZDlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo7kz7+dfiuoWFHDjREJF0VQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggRUZMvlkdQ0Y5tbji55eLpnP96bXzpiI8dpoxnX+zSSakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLYTrkOXZpJ/gNJZH37c1kYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGjaCDoPebsLDuz1IZdykLyS6jJM+PIMa0h3YNF0EJwCZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTHaZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjhiMmRlN2I2LTZjNWEtNGZlZS1iMzhiLTU0M2E5YWFmNmIyOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFlZjRlNjAyLTFmMzEtNGY5Zi05NjRiLTY4YjExN2Y1OTE3MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBFRky+WR1DRjm1uOLnl4umc/3ptfOmIjx2mjGdf7NJJqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggkZ8sF8qI84U3D/4S1T026d4sTEPwWPAg9dCggc7pbceiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggNDx08r8yD5x2MBV/UkMjyexXGi8uypAt++zrDBfTz5B0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQK1VCJRTrprgTJESNWYZ83zO+gYV6ZDjf/NZZIf3lsAc/290pTcCT1BKMKuwACZD74OiJ+DKLmJCZcnC1gu+5M4=</c2pa:manifest></metadata></svg>

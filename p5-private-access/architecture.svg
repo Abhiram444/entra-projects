@@ -1,124 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1233" width="2200" height="1233" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1273" width="2200" height="1273" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
 <defs><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="2200" height="1233" fill="#FFFFFF"/>
-<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P5: Private access to an on-premises web app</text>
-<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Two routes from a Mac to the same IIS site. Route A uses Global Secure Access, route B uses Application Proxy. Both meet at one connector.</text>
-<rect x="40" y="150" width="360" height="760" rx="30" fill="#F6F8FB"/>
-<rect x="400" y="150" width="930" height="760" rx="30" fill="#E6F0FA" opacity="0.45"/>
-<rect x="1330" y="150" width="830" height="760" rx="30" fill="#E3F3EA" opacity="0.45"/>
-<text x="70" y="190" font-size="19" font-weight="700" fill="#6B7A8C" text-anchor="start">USER DEVICE</text>
-<text x="430" y="190" font-size="19" font-weight="700" fill="#0F6CBD" text-anchor="start">MICROSOFT ENTRA, IN THE CLOUD</text>
-<text x="1360" y="190" font-size="19" font-weight="700" fill="#1B7F4B" text-anchor="start">PRIVATE NETWORK, iamlab.local</text>
-<line x1="190" y1="380" x2="1090" y2="380" stroke="#0F6CBD" stroke-width="12" stroke-linecap="round"/>
-<path d="M1090,380 C1285.0,380 1285.0,540 1480,540" fill="none" stroke="#0F6CBD" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="190" y1="700" x2="1090" y2="700" stroke="#CA5010" stroke-width="12" stroke-linecap="round"/>
-<path d="M1090,700 C1285.0,700 1285.0,540 1480,540" fill="none" stroke="#CA5010" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="1480" y1="540" x2="2040" y2="540" stroke="#6B7A8C" stroke-width="12" stroke-linecap="round"/>
-<circle cx="190" cy="380" r="26" fill="#fff" stroke="#0F6CBD" stroke-width="8"/>
-<circle cx="190" cy="700" r="26" fill="#fff" stroke="#CA5010" stroke-width="8"/>
-<circle cx="640" cy="380" r="26" fill="#fff" stroke="#0F6CBD" stroke-width="8"/>
-<circle cx="640" cy="700" r="26" fill="#fff" stroke="#CA5010" stroke-width="8"/>
-<circle cx="1090" cy="380" r="26" fill="#fff" stroke="#0F6CBD" stroke-width="8"/>
-<circle cx="1090" cy="700" r="26" fill="#fff" stroke="#CA5010" stroke-width="8"/>
-<circle cx="1480" cy="540" r="40" fill="#fff" stroke="#6B7A8C" stroke-width="8"/>
-<circle cx="1760" cy="540" r="26" fill="#fff" stroke="#1B7F4B" stroke-width="8"/>
-<circle cx="2040" cy="540" r="26" fill="#fff" stroke="#1B7F4B" stroke-width="8"/>
-<circle cx="1480" cy="540" r="16" fill="#6B7A8C"/>
-<text x="190" y="240" font-size="24" font-weight="700" fill="#2E3A4A" text-anchor="middle">Mac</text>
-<text x="190" y="270" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Global Secure Access client,</text>
-<text x="190" y="294" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Safari, SSO profile from Intune</text>
-<text x="640" y="240" font-size="24" font-weight="700" fill="#0F6CBD" text-anchor="middle">Sign-in</text>
-<text x="640" y="270" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Conditional Access</text>
-<text x="640" y="294" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">P5-PrivateAccess-RequireMFA</text>
-<text x="1090" y="240" font-size="24" font-weight="700" fill="#0F6CBD" text-anchor="middle">Private Access app</text>
-<text x="1090" y="270" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Segment iamlab-dc01.iamlab.local, TCP</text>
-<text x="1090" y="294" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">8081</text>
-<text x="190" y="760" font-size="24" font-weight="700" fill="#2E3A4A" text-anchor="middle">Mac</text>
-<text x="190" y="790" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Safari to the app address</text>
-<text x="640" y="760" font-size="24" font-weight="700" fill="#CA5010" text-anchor="middle">Pre-authentication</text>
-<text x="640" y="790" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Entra signs the user in. MFA</text>
-<text x="640" y="814" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">policy not applied</text>
-<text x="1090" y="760" font-size="24" font-weight="700" fill="#CA5010" text-anchor="middle">Application Proxy</text>
-<text x="1090" y="790" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">P5 Kerberos Test App, Kerberos</text>
-<text x="1090" y="814" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">SSO</text>
-<text x="1480" y="370" font-size="24" font-weight="700" fill="#2E3A4A" text-anchor="middle">Connector</text>
-<text x="1480" y="400" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Service WAPCSvc 1.5.5193.0.</text>
-<text x="1480" y="424" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">It dials out, no inbound</text>
-<text x="1480" y="448" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">port</text>
-<text x="1760" y="405" font-size="24" font-weight="700" fill="#1B7F4B" text-anchor="middle">IIS site</text>
-<text x="1760" y="435" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">kerbapp on port 8081</text>
-<text x="2040" y="604" font-size="24" font-weight="700" fill="#1B7F4B" text-anchor="middle">Active Directory</text>
-<text x="2040" y="634" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Domain iamlab.local.</text>
-<text x="2040" y="658" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">User p5.testuser. SPN</text>
-<text x="2040" y="682" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">HTTP/iamlab-dc01.</text>
-<text x="2040" y="706" font-size="19" font-weight="400" fill="#44546A" text-anchor="middle">Delegation (KCD)</text>
-<text x="250" y="438" font-size="19" font-weight="700" fill="#0F6CBD" text-anchor="start">ROUTE A: Private Access</text>
-<text x="250" y="652" font-size="19" font-weight="700" fill="#CA5010" text-anchor="start">ROUTE B: Application Proxy</text>
-<circle cx="220" cy="350" r="19" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="220" y="357.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
-<circle cx="674" cy="350" r="19" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="674" y="357.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<circle cx="674" cy="670" r="19" fill="#fff" stroke="#CA5010" stroke-width="3"/>
-<text x="674" y="677.5" font-size="21" font-weight="700" fill="#CA5010" text-anchor="middle">2</text>
-<circle cx="640" cy="540" r="46" fill="#FDE9EA" stroke="#D13438" stroke-width="4"/>
-<text x="640" y="546" font-size="17" font-weight="700" fill="#D13438" text-anchor="middle">Blocked</text>
-<circle cx="680" cy="504" r="19" fill="#D13438" stroke="#D13438" stroke-width="3"/>
-<text x="680" y="511.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<text x="704" y="532" font-size="19" font-weight="600" fill="#D13438" text-anchor="start">Unassigned user:</text>
-<text x="704" y="556" font-size="19" font-weight="600" fill="#D13438" text-anchor="start">AADSTS50105</text>
-<line x1="640" y1="410" x2="640" y2="494" stroke="#D13438" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
-<line x1="640" y1="670" x2="640" y2="586" stroke="#D13438" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
-<circle cx="1798" cy="506" r="19" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="1798" y="513.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
-<circle cx="2078" cy="506" r="19" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="2078" y="513.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
-<circle cx="1520" cy="496" r="19" fill="#6B7A8C" stroke="#6B7A8C" stroke-width="3"/>
-<text x="1520" y="503.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
-<line x1="40" y1="938" x2="2160" y2="938" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
-<text x="40" y="972" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
-<line x1="40" y1="1030" x2="2160" y2="1030" stroke="#D9E5F2" stroke-width="3" stroke-linecap="round"/>
-<circle cx="60.0" cy="1030" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="60.0" y="1037.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<text x="44.0" y="1078" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">MFA is enforced on</text>
-<text x="44.0" y="1104" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">route A</text>
-<text x="44.0" y="1134" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Sign-in log: MFA completed,</text>
-<text x="44.0" y="1157" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">policy result Success</text>
-<circle cx="362.85714285714283" cy="1030" r="18" fill="#fff" stroke="#CA5010" stroke-width="3"/>
-<text x="362.85714285714283" y="1037.5" font-size="21" font-weight="700" fill="#CA5010" text-anchor="middle">2</text>
-<text x="346.85714285714283" y="1078" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Route B has no MFA</text>
-<text x="346.85714285714283" y="1108" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">The same policy shows Not</text>
-<text x="346.85714285714283" y="1131" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">applied. A scope gap, not a</text>
-<text x="346.85714285714283" y="1154" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">fault</text>
-<circle cx="665.7142857142857" cy="1030" r="18" fill="#D13438" stroke="#D13438" stroke-width="3"/>
-<text x="665.7142857142857" y="1037.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<text x="649.7142857142857" y="1078" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Entra checks</text>
-<text x="649.7142857142857" y="1104" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">assignment first</text>
-<text x="649.7142857142857" y="1134" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">An unassigned user was</text>
-<text x="649.7142857142857" y="1157" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">blocked with AADSTS50105</text>
-<circle cx="968.5714285714284" cy="1030" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="968.5714285714284" y="1037.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
-<text x="952.5714285714284" y="1078" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">The backend still</text>
-<text x="952.5714285714284" y="1104" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">decides</text>
-<text x="952.5714285714284" y="1134" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">A user with no AD account</text>
-<text x="952.5714285714284" y="1157" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">passed Entra and got</text>
-<text x="952.5714285714284" y="1180" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Forbidden</text>
-<circle cx="1271.4285714285713" cy="1030" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
-<text x="1271.4285714285713" y="1037.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
-<text x="1255.4285714285713" y="1078" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Kerberos SSO proven on</text>
-<text x="1255.4285714285713" y="1104" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">the DC</text>
-<text x="1255.4285714285713" y="1134" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Event 4624 for p5.testuser.</text>
-<text x="1255.4285714285713" y="1157" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Connector listed in</text>
-<text x="1255.4285714285713" y="1180" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Transited Services</text>
-<circle cx="1574.2857142857142" cy="1030" r="18" fill="#6B7A8C" stroke="#6B7A8C" stroke-width="3"/>
-<text x="1574.2857142857142" y="1037.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
-<text x="1558.2857142857142" y="1078" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Break-it drill on the</text>
-<text x="1558.2857142857142" y="1104" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">connector</text>
-<text x="1558.2857142857142" y="1134" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Service stopped: connection</text>
-<text x="1558.2857142857142" y="1157" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">dropped. Restarted: works</text>
-<circle cx="1877.1428571428569" cy="1030" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="1877.1428571428569" y="1037.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
-<text x="1861.1428571428569" y="1078" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Device identity</text>
-<text x="1861.1428571428569" y="1104" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">reaches Entra</text>
-<text x="1861.1428571428569" y="1134" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">GSA client Connected, SSO</text>
-<text x="1861.1428571428569" y="1157" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">profile Succeeded on the Mac</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxYTJlNzFiNS1mMDIyLTRlZGUtOWZiNi04ODVkYWZiZTJjZDEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEYH/kJzYfqyx5kPFLk2ms4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmZjgwODE5NS1kMzAwLTQ0MTktOTY5ZC01ZDhiOTZiYzFlMjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoe7QwhQX6dEGsL1E/uo0eVQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggnfIoBh2jNmghL8TVETUxwE+rW2ICseonBl4J+ltmxa2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOelwKVP4qUn8LX4vLxF3akAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDESLsLO3NoRUiqDnWXFNQTp6elIuvBu9Kxb2aF54EeGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTclZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFhMmU3MWI1LWYwMjItNGVkZS05ZmI2LTg4NWRhZmJlMmNkMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdmNzI1Y2M5LWU4MWUtNDE5OC1iMGFjLTM1MTY3YTRmMDQ2N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCd8igGHaM2aCEvxNURNTHAT6tbYgKx6icGXgn6W2bFraJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggN1erUJcwAaQ1ETMBtNGSp7j0ViyRMF0TIkUsa4OFfZGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggO5j+/APFTDfI8yyR7yXDJmNyBHI8mR4VfRdDbYCfCrt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHu4GbX4JnwqD/6yRwFH1JMYxhA9QrE5YtNHrGVw9jYVp3Kw0JPMUxqrTnEeYsJeUa+GPPwUKxgMXzvIbArnLhQ=</c2pa:manifest></metadata></svg>
+<rect width="2200" height="1273" fill="#FFFFFF"/>
+<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P5: Reaching a private on-premises app through Entra, without a VPN</text>
+<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">A Mac opens one internal web app. Two routes were tested: Global Secure Access (A) and Application Proxy (B). Both end at the same site.</text>
+<rect x="40" y="190" width="330" height="730" rx="30" fill="#F6F8FB"/>
+<rect x="370" y="190" width="960" height="730" rx="30" fill="#E6F0FA" opacity="0.45"/>
+<rect x="1330" y="190" width="830" height="730" rx="30" fill="#E3F3EA" opacity="0.45"/>
+<text x="70" y="232" font-size="22" font-weight="700" fill="#6B7A8C" text-anchor="start">YOUR MAC</text>
+<text x="400" y="232" font-size="22" font-weight="700" fill="#0F6CBD" text-anchor="start">MICROSOFT ENTRA, IN THE CLOUD</text>
+<text x="1360" y="232" font-size="22" font-weight="700" fill="#1B7F4B" text-anchor="start">PRIVATE NETWORK</text>
+<line x1="190" y1="430" x2="1110" y2="430" stroke="#0F6CBD" stroke-width="14" stroke-linecap="round"/>
+<path d="M1110,430 C1305.0,430 1305.0,580 1500,580" fill="none" stroke="#0F6CBD" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="190" y1="730" x2="1110" y2="730" stroke="#CA5010" stroke-width="14" stroke-linecap="round"/>
+<path d="M1110,730 C1305.0,730 1305.0,580 1500,580" fill="none" stroke="#CA5010" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1500" y1="580" x2="2015" y2="580" stroke="#6B7A8C" stroke-width="14" stroke-linecap="round"/>
+<circle cx="190" cy="430" r="28" fill="#fff" stroke="#0F6CBD" stroke-width="9"/>
+<circle cx="190" cy="730" r="28" fill="#fff" stroke="#CA5010" stroke-width="9"/>
+<circle cx="660" cy="430" r="28" fill="#fff" stroke="#0F6CBD" stroke-width="9"/>
+<circle cx="660" cy="730" r="28" fill="#fff" stroke="#CA5010" stroke-width="9"/>
+<circle cx="1110" cy="430" r="28" fill="#fff" stroke="#0F6CBD" stroke-width="9"/>
+<circle cx="1110" cy="730" r="28" fill="#fff" stroke="#CA5010" stroke-width="9"/>
+<circle cx="1500" cy="580" r="44" fill="#fff" stroke="#6B7A8C" stroke-width="9"/>
+<circle cx="1500" cy="580" r="17" fill="#6B7A8C"/>
+<circle cx="1780" cy="580" r="28" fill="#fff" stroke="#1B7F4B" stroke-width="9"/>
+<circle cx="2015" cy="580" r="28" fill="#fff" stroke="#1B7F4B" stroke-width="9"/>
+<text x="190" y="295" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">Mac</text>
+<text x="190" y="331" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Global Secure Access</text>
+<text x="190" y="360" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">client</text>
+<text x="660" y="295" font-size="29" font-weight="700" fill="#0F6CBD" text-anchor="middle">Sign-in with MFA</text>
+<text x="660" y="331" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Policy RequireMFA</text>
+<text x="1110" y="295" font-size="29" font-weight="700" fill="#0F6CBD" text-anchor="middle">Private Access app</text>
+<text x="1110" y="331" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Port 8081 on the DC</text>
+<text x="190" y="790" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">Safari</text>
+<text x="190" y="826" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Opens the app address</text>
+<text x="660" y="790" font-size="29" font-weight="700" fill="#CA5010" text-anchor="middle">Sign-in, no MFA</text>
+<text x="660" y="826" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Policy not applied</text>
+<text x="1110" y="790" font-size="29" font-weight="700" fill="#CA5010" text-anchor="middle">Application Proxy</text>
+<text x="1110" y="826" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Kerberos single sign-on</text>
+<text x="1500" y="390" font-size="29" font-weight="700" fill="#2E3A4A" text-anchor="middle">Connector</text>
+<text x="1500" y="426" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Dials out. No inbound</text>
+<text x="1500" y="455" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">port</text>
+<text x="1780" y="430" font-size="29" font-weight="700" fill="#1B7F4B" text-anchor="middle">IIS site</text>
+<text x="1780" y="466" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">kerbapp, port 8081</text>
+<text x="2015" y="650" font-size="29" font-weight="700" fill="#1B7F4B" text-anchor="middle">Active Directory</text>
+<text x="2015" y="686" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">User p5.testuser,</text>
+<text x="2015" y="715" font-size="23" font-weight="400" fill="#44546A" text-anchor="middle">Kerberos</text>
+<text x="110" y="500" font-size="22" font-weight="700" fill="#0F6CBD" text-anchor="start">ROUTE A</text>
+<text x="110" y="680" font-size="22" font-weight="700" fill="#CA5010" text-anchor="start">ROUTE B</text>
+<circle cx="224" cy="396" r="22" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="224" y="403.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<circle cx="698" cy="396" r="22" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="698" y="403.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<circle cx="698" cy="696" r="22" fill="#fff" stroke="#CA5010" stroke-width="3"/>
+<text x="698" y="703.5" font-size="21" font-weight="700" fill="#CA5010" text-anchor="middle">2</text>
+<line x1="660" y1="464" x2="660" y2="530" stroke="#D13438" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+<line x1="660" y1="696" x2="660" y2="630" stroke="#D13438" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+<circle cx="660" cy="580" r="50" fill="#FDE9EA" stroke="#D13438" stroke-width="4"/>
+<text x="660" y="588" font-size="20" font-weight="700" fill="#D13438" text-anchor="middle">Blocked</text>
+<circle cx="706" cy="540" r="22" fill="#D13438" stroke="#D13438" stroke-width="3"/>
+<text x="706" y="547.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="726" y="586" font-size="22" font-weight="700" fill="#D13438" text-anchor="start">Not assigned</text>
+<circle cx="1820" cy="544" r="22" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="1820" y="551.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<circle cx="2055" cy="544" r="22" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="2055" y="551.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<circle cx="1548" cy="534" r="22" fill="#6B7A8C" stroke="#6B7A8C" stroke-width="3"/>
+<text x="1548" y="541.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<line x1="40" y1="978" x2="2160" y2="978" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
+<text x="40" y="1012" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
+<line x1="40" y1="1070" x2="2160" y2="1070" stroke="#D9E5F2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="60.0" cy="1070" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="60.0" y="1077.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="44.0" y="1118" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">MFA is enforced on</text>
+<text x="44.0" y="1144" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">route A</text>
+<text x="44.0" y="1174" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Sign-in log: MFA completed,</text>
+<text x="44.0" y="1197" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">policy Success</text>
+<circle cx="362.85714285714283" cy="1070" r="18" fill="#fff" stroke="#CA5010" stroke-width="3"/>
+<text x="362.85714285714283" y="1077.5" font-size="21" font-weight="700" fill="#CA5010" text-anchor="middle">2</text>
+<text x="346.85714285714283" y="1118" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Route B has no MFA</text>
+<text x="346.85714285714283" y="1148" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Same policy shows Not</text>
+<text x="346.85714285714283" y="1171" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">applied. A scope gap, not a</text>
+<text x="346.85714285714283" y="1194" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">fault</text>
+<circle cx="665.7142857142857" cy="1070" r="18" fill="#D13438" stroke="#D13438" stroke-width="3"/>
+<text x="665.7142857142857" y="1077.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="649.7142857142857" y="1118" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Entra checks</text>
+<text x="649.7142857142857" y="1144" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">assignment first</text>
+<text x="649.7142857142857" y="1174" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Unassigned user blocked:</text>
+<text x="649.7142857142857" y="1197" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">AADSTS50105</text>
+<circle cx="968.5714285714284" cy="1070" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="968.5714285714284" y="1077.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="952.5714285714284" y="1118" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">The backend still</text>
+<text x="952.5714285714284" y="1144" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">decides</text>
+<text x="952.5714285714284" y="1174" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">User with no AD account</text>
+<text x="952.5714285714284" y="1197" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">passed Entra, got Forbidden</text>
+<circle cx="1271.4285714285713" cy="1070" r="18" fill="#1B7F4B" stroke="#1B7F4B" stroke-width="3"/>
+<text x="1271.4285714285713" y="1077.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1255.4285714285713" y="1118" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Kerberos SSO proven on</text>
+<text x="1255.4285714285713" y="1144" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">the DC</text>
+<text x="1255.4285714285713" y="1174" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Event 4624 for p5.testuser.</text>
+<text x="1255.4285714285713" y="1197" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Connector in Transited</text>
+<text x="1255.4285714285713" y="1220" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Services</text>
+<circle cx="1574.2857142857142" cy="1070" r="18" fill="#6B7A8C" stroke="#6B7A8C" stroke-width="3"/>
+<text x="1574.2857142857142" y="1077.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1558.2857142857142" y="1118" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Break-it drill on the</text>
+<text x="1558.2857142857142" y="1144" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">connector</text>
+<text x="1558.2857142857142" y="1174" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Service stopped: connection</text>
+<text x="1558.2857142857142" y="1197" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">dropped. Restarted: works</text>
+<circle cx="1877.1428571428569" cy="1070" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="1877.1428571428569" y="1077.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="1861.1428571428569" y="1118" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Device identity</text>
+<text x="1861.1428571428569" y="1144" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">reaches Entra</text>
+<text x="1861.1428571428569" y="1174" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">GSA client Connected, SSO</text>
+<text x="1861.1428571428569" y="1197" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">profile Succeeded</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplZDBjYTMyZi01NDVhLTRmZGItYWJlNC0xYTI5MThjNDU4OGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOGoB9FtYJRs6UgGbgfgwZEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjNmE4YWExYS1iYmE1LTQ4MTUtODdjMy0zNWQyMWIyNDk3MWVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoCSqnJlOiy8OrnN0+SCCIeQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg8IL+4Ek606FGZ8Xg2f4ggJxsXKWjX2+tGEE6Y2Jkr1ekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJUYzTl6l2k1itqf9N7F1L0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICLImFciapOlzVWM3sc+fhKijnPjJt71Rbz7MJ09ya5TZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTJ6Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmVkMGNhMzJmLTU0NWEtNGZkYi1hYmU0LTFhMjkxOGM0NTg4Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjlhZTk3OGY2LTNiZDEtNDc4NS1iOTczLWQyYTQyZmJkYzg2NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDwgv7gSTrToUZnxeDZ/iCAnGxcpaNfb60YQTpjYmSvV6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggeXYPdDD4tcSsR69S//pMujCW9cDIITZle7MuVXm0w/uiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggbqachbHIFklc7elAynkNMPwQ3AFHlNdPt+j4RsMNIZ90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQN+wOq9tp6/3xMfT+ZGmfo0tXdMaetR8yv1AmLo1zEerC3l0x/sqOzt00wLWmqnWFg9+Wh4EpXwAAT1kREO1A2M=</c2pa:manifest></metadata></svg>

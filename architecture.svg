@@ -1,150 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1329" width="2400" height="1329" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1340" width="2200" height="1340" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
 <defs><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="2400" height="1329" fill="#FFFFFF"/>
-<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">Entra Projects: one tenant, every kind of identity</text>
-<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Seven projects in one dedicated test tenant. Follow the line from left to right, from the foundation to the on-premises directory.</text>
-<line x1="60" y1="480" x2="2340" y2="480" stroke="#E3EAF3" stroke-width="14" stroke-linecap="round"/>
-<line x1="1911" y1="480" x2="2152" y2="480" stroke="#CA5010" stroke-width="14" stroke-linecap="round"/>
-<text x="200" y="205" font-size="27" font-weight="700" fill="#6B7A8C" text-anchor="middle">Foundation</text>
-<text x="200" y="246" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">Bulk user changes are</text>
-<text x="200" y="273" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">risky and app secrets leak</text>
-<line x1="200" y1="338" x2="200" y2="432" stroke="#6B7A8C" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<circle cx="200" cy="480" r="56" fill="#fff"/>
-<circle cx="200" cy="480" r="46" fill="#6B7A8C"/>
-<text x="200" y="491" font-size="32" font-weight="700" fill="#fff" text-anchor="middle">P0</text>
-<line x1="200" y1="528" x2="200" y2="572" stroke="#6B7A8C" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<text x="200" y="602" font-size="16" font-weight="700" fill="#6B7A8C" text-anchor="middle">BUILT</text>
-<text x="200" y="632" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">Two PowerShell scripts with</text>
-<text x="200" y="658" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">checks, -WhatIf and a safety</text>
-<text x="200" y="684" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">cap. An app identity that</text>
-<text x="200" y="710" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">signs in with a certificate</text>
-<text x="200" y="770" font-size="16" font-weight="700" fill="#6B7A8C" text-anchor="middle">RESULT</text>
-<text x="200" y="800" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">20 users created, re-run</text>
-<text x="200" y="826" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">skipped all 20. The app’s</text>
-<text x="200" y="852" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">write was refused (403)</text>
-<text x="533" y="205" font-size="27" font-weight="700" fill="#0F6CBD" text-anchor="middle">Employees</text>
-<text x="533" y="246" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">Accounts are made by hand,</text>
-<text x="533" y="273" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">late and inconsistently</text>
-<line x1="533" y1="338" x2="533" y2="432" stroke="#0F6CBD" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<circle cx="533" cy="480" r="56" fill="#fff"/>
-<circle cx="533" cy="480" r="46" fill="#0F6CBD"/>
-<text x="533" y="491" font-size="32" font-weight="700" fill="#fff" text-anchor="middle">P1</text>
-<line x1="533" y1="528" x2="533" y2="572" stroke="#0F6CBD" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<text x="533" y="602" font-size="16" font-weight="700" fill="#6B7A8C" text-anchor="middle">BUILT</text>
-<text x="533" y="632" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">Frappe HR to Entra</text>
-<text x="533" y="658" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">provisioning, Joiner, Mover</text>
-<text x="533" y="684" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">and Leaver workflows, two</text>
-<text x="533" y="710" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">SSO test apps</text>
-<text x="533" y="770" font-size="16" font-weight="700" fill="#0F6CBD" text-anchor="middle">RESULT</text>
-<text x="533" y="800" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">500 employees loaded, 499</text>
-<text x="533" y="826" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">users created. Workflows</text>
-<text x="533" y="852" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">ran on schedule</text>
-<text x="866" y="205" font-size="27" font-weight="700" fill="#5B4BB7" text-anchor="middle">Admins</text>
-<text x="866" y="246" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">Standing admin access,</text>
-<text x="866" y="273" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">stale role holders,</text>
-<text x="866" y="300" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">lockout risk</text>
-<line x1="866" y1="338" x2="866" y2="432" stroke="#5B4BB7" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<circle cx="866" cy="480" r="56" fill="#fff"/>
-<circle cx="866" cy="480" r="46" fill="#5B4BB7"/>
-<text x="866" y="491" font-size="32" font-weight="700" fill="#fff" text-anchor="middle">P2</text>
-<line x1="866" y1="528" x2="866" y2="572" stroke="#5B4BB7" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<text x="866" y="602" font-size="16" font-weight="700" fill="#6B7A8C" text-anchor="middle">BUILT</text>
-<text x="866" y="632" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">PIM with MFA and approval,</text>
-<text x="866" y="658" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">two break-glass accounts,</text>
-<text x="866" y="684" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">access reviews</text>
-<text x="866" y="770" font-size="16" font-weight="700" fill="#5B4BB7" text-anchor="middle">RESULT</text>
-<text x="866" y="800" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">Roles ended after 2</text>
-<text x="866" y="826" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">hours. A review removed a</text>
-<text x="866" y="852" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">stale admin</text>
-<text x="1199" y="205" font-size="27" font-weight="700" fill="#1B7F4B" text-anchor="middle">Apps and agents</text>
-<text x="1199" y="246" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">Apps, pipelines and AI</text>
-<text x="1199" y="273" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">agents with no owner and</text>
-<text x="1199" y="300" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">old secrets</text>
-<line x1="1199" y1="338" x2="1199" y2="432" stroke="#1B7F4B" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<circle cx="1199" cy="480" r="56" fill="#fff"/>
-<circle cx="1199" cy="480" r="46" fill="#1B7F4B"/>
-<text x="1199" y="491" font-size="32" font-weight="700" fill="#fff" text-anchor="middle">P3</text>
-<line x1="1199" y1="528" x2="1199" y2="572" stroke="#1B7F4B" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<text x="1199" y="602" font-size="16" font-weight="700" fill="#6B7A8C" text-anchor="middle">BUILT</text>
-<text x="1199" y="632" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">App review, a federated</text>
-<text x="1199" y="658" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">credential, an agent</text>
-<text x="1199" y="684" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">blueprint with an owner and</text>
-<text x="1199" y="710" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">a sponsor</text>
-<text x="1199" y="770" font-size="16" font-weight="700" fill="#1B7F4B" text-anchor="middle">RESULT</text>
-<text x="1199" y="800" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">8 of 11 apps had no</text>
-<text x="1199" y="826" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">owner. All have one now</text>
-<text x="1532" y="205" font-size="27" font-weight="700" fill="#B07A05" text-anchor="middle">Partners</text>
-<text x="1532" y="246" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">Guests stay on after the</text>
-<text x="1532" y="273" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">work ends</text>
-<line x1="1532" y1="338" x2="1532" y2="432" stroke="#B07A05" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<circle cx="1532" cy="480" r="56" fill="#fff"/>
-<circle cx="1532" cy="480" r="46" fill="#B07A05"/>
-<text x="1532" y="491" font-size="32" font-weight="700" fill="#fff" text-anchor="middle">P4</text>
-<line x1="1532" y1="528" x2="1532" y2="572" stroke="#B07A05" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<text x="1532" y="602" font-size="16" font-weight="700" fill="#6B7A8C" text-anchor="middle">BUILT</text>
-<text x="1532" y="632" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">Sponsors, access package,</text>
-<text x="1532" y="658" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">guest MFA policy, access</text>
-<text x="1532" y="684" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">review, disable then delete</text>
-<text x="1532" y="770" font-size="16" font-weight="700" fill="#B07A05" text-anchor="middle">RESULT</text>
-<text x="1532" y="800" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">A disabled guest was</text>
-<text x="1532" y="826" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">blocked. A deleted guest</text>
-<text x="1532" y="852" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">was kept for 30 days</text>
-<text x="1865" y="205" font-size="27" font-weight="700" fill="#038387" text-anchor="middle">Remote users</text>
-<text x="1865" y="246" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">A VPN opens the whole</text>
-<text x="1865" y="273" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">network to one laptop</text>
-<line x1="1865" y1="338" x2="1865" y2="432" stroke="#038387" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<circle cx="1865" cy="480" r="56" fill="#fff"/>
-<circle cx="1865" cy="480" r="46" fill="#038387"/>
-<text x="1865" y="491" font-size="32" font-weight="700" fill="#fff" text-anchor="middle">P5</text>
-<line x1="1865" y1="528" x2="1865" y2="572" stroke="#038387" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<text x="1865" y="602" font-size="16" font-weight="700" fill="#6B7A8C" text-anchor="middle">BUILT</text>
-<text x="1865" y="632" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">Private Access, Application</text>
-<text x="1865" y="658" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">Proxy with Kerberos SSO, an</text>
-<text x="1865" y="684" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">MFA policy, a connector</text>
-<text x="1865" y="770" font-size="16" font-weight="700" fill="#038387" text-anchor="middle">RESULT</text>
-<text x="1865" y="800" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">The Mac reached one app</text>
-<text x="1865" y="826" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">with MFA. No VPN, no</text>
-<text x="1865" y="852" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">inbound port</text>
-<text x="2198" y="205" font-size="27" font-weight="700" fill="#CA5010" text-anchor="middle">On-premises directory</text>
-<text x="2198" y="246" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">Certificates, sync and</text>
-<text x="2198" y="273" font-size="21" font-weight="400" fill="#44546A" text-anchor="middle">federation fail quietly</text>
-<line x1="2198" y1="338" x2="2198" y2="432" stroke="#CA5010" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<circle cx="2198" cy="480" r="56" fill="#fff"/>
-<circle cx="2198" cy="480" r="46" fill="#CA5010"/>
-<text x="2198" y="491" font-size="32" font-weight="700" fill="#fff" text-anchor="middle">P6</text>
-<line x1="2198" y1="528" x2="2198" y2="572" stroke="#CA5010" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7"/>
-<text x="2198" y="602" font-size="16" font-weight="700" fill="#6B7A8C" text-anchor="middle">BUILT</text>
-<text x="2198" y="632" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">LDAPS, Entra Connect, AD FS,</text>
-<text x="2198" y="658" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">then the app moved to Entra</text>
-<text x="2198" y="684" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="middle">SSO</text>
-<text x="2198" y="770" font-size="16" font-weight="700" fill="#CA5010" text-anchor="middle">RESULT</text>
-<text x="2198" y="800" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">LDAPS works, 84 sync runs</text>
-<text x="2198" y="826" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">all success. A synced</text>
-<text x="2198" y="852" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">user signed in through</text>
-<text x="2198" y="878" font-size="20" font-weight="600" fill="#1B7F4B" text-anchor="middle">Entra</text>
-<text x="2031.5" y="400" font-size="19" font-weight="600" fill="#CA5010" text-anchor="middle">P5 used a hand-made</text>
-<text x="2031.5" y="424" font-size="19" font-weight="600" fill="#CA5010" text-anchor="middle">AD user. P6 adds</text>
-<text x="2031.5" y="448" font-size="19" font-weight="600" fill="#CA5010" text-anchor="middle">directory sync</text>
-<rect x="40" y="950" width="2320" height="66" rx="33" fill="#EAF3FC"/>
-<text x="1200.0" y="993" font-size="22" font-weight="600" fill="#0F6CBD" text-anchor="middle">One dedicated test tenant, iam-lab   ·   trial licences   ·   one Windows Server VM for P5 and P6, deleted after P6   ·   every result marked tested or proposed</text>
-<line x1="40" y1="1078" x2="2360" y2="1078" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
-<text x="40" y="1112" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What connects the projects</text>
-<line x1="40.0" y1="1152" x2="789.3333333333334" y2="1152" stroke="#0F6CBD" stroke-width="3" stroke-linecap="round"/>
-<circle cx="58.0" cy="1186" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="58.0" y="1193.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<text x="88.0" y="1192" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">One tenant, one test tag</text>
-<text x="40.0" y="1235" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">All seven run in tenant iam-lab. Test users are tagged Department =</text>
-<text x="40.0" y="1260" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">IAM-Lab-Test (set in P0), so cleanup is safe</text>
-<line x1="825.3333333333334" y1="1152" x2="1574.6666666666667" y2="1152" stroke="#0F6CBD" stroke-width="3" stroke-linecap="round"/>
-<circle cx="843.3333333333334" cy="1186" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="843.3333333333334" y="1193.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
-<text x="873.3333333333334" y="1192" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Same controls, other identities</text>
-<text x="825.3333333333334" y="1235" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Conditional Access, access reviews and owners are used for admins, apps,</text>
-<text x="825.3333333333334" y="1260" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">guests and remote users</text>
-<line x1="1610.6666666666667" y1="1152" x2="2360.0" y2="1152" stroke="#0F6CBD" stroke-width="3" stroke-linecap="round"/>
-<circle cx="1628.6666666666667" cy="1186" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="1628.6666666666667" y="1193.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<text x="1658.6666666666667" y="1192" font-size="22" font-weight="700" fill="#2E3A4A" text-anchor="start">Cloud meets on-premises</text>
-<text x="1610.6666666666667" y="1235" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">P5 reaches a private app. P6 syncs a directory and moves an app from AD</text>
-<text x="1610.6666666666667" y="1260" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">FS to Entra SSO</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxYzg1MjM1OS05Nzg0LTQ1MjQtYjRkZi04OWQzM2VhODI4MmMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKoPsdgP+0iLsqF/V5Dt54QAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1ZjYyNDAyNy0wODc4LTQ2ZjItYjNkMC02M2UxNjAyZDg1YzBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo4zefb8lCNMwkOom95bUW/wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggLC85h7P30THzeAeAchqsMYpJ7bHiwvz96+sVGe70EVGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDAlAFz1AsqgziPlEcjTIAYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFnl4DDgpZPTouwVI+qjd7PpGJARC7KNlri7d2Kg1HSAZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GULrZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFjODUyMzU5LTk3ODQtNDUyNC1iNGRmLTg5ZDMzZWE4MjgyYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU0N2NmODg0LTQ5MTUtNDg0Mi05OTYyLWI5MjZjMjBiZjhiNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAsLzmHs/fRMfN4B4ByGqwxikntseLC/P3r6xUZ7vQRUaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggm8iXfn2SsuPqWjw6k/ppkhBlE34DIOk+2AR1iWxfAwOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggECcUiouBiLO24BMqKpXtReGcrbNj88abtNVuVWZKGSZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFimfFkYGQCENot8zf+B5y/7k84jc3HN1J5BDbEPrjL01eBHrSzIgNZdeaiV4BA9Z3yOLDbXeBmyExVdvAgt688=</c2pa:manifest></metadata></svg>
+<rect width="2200" height="1340" fill="#FFFFFF"/>
+<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">Entra Projects: seven identity problems, solved and tested in one tenant</text>
+<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Each project fixes one real gap, from employees to admins, apps, partners, remote users and the on-premises directory.</text>
+<line x1="190" y1="470" x2="1705" y2="470" stroke="#C9D6E6" stroke-width="14" stroke-linecap="round"/>
+<line x1="1705" y1="470" x2="2008" y2="470" stroke="#CA5010" stroke-width="14" stroke-linecap="round"/>
+<text x="190" y="320" font-size="30" font-weight="700" fill="#6B7A8C" text-anchor="middle">Foundation</text>
+<circle cx="190" cy="470" r="78" fill="#fff" stroke="#6B7A8C" stroke-width="9"/>
+<text x="190" y="483" font-size="40" font-weight="700" fill="#6B7A8C" text-anchor="middle">P0</text>
+<text x="190" y="620" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">Safe user scripts</text>
+<text x="190" y="651" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">and an app that</text>
+<text x="190" y="682" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">signs in with a</text>
+<text x="190" y="713" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">certificate</text>
+<text x="190" y="770" font-size="18" font-weight="700" fill="#6B7A8C" text-anchor="middle">PROOF</text>
+<text x="190" y="798" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">20 users created. App</text>
+<text x="190" y="826" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">write refused (403)</text>
+<text x="493" y="320" font-size="30" font-weight="700" fill="#0F6CBD" text-anchor="middle">Employees</text>
+<circle cx="493" cy="470" r="78" fill="#fff" stroke="#0F6CBD" stroke-width="9"/>
+<text x="493" y="483" font-size="40" font-weight="700" fill="#0F6CBD" text-anchor="middle">P1</text>
+<text x="493" y="620" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">An HR change</text>
+<text x="493" y="651" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">becomes an Entra</text>
+<text x="493" y="682" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">user, with</text>
+<text x="493" y="713" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">workflows</text>
+<text x="493" y="770" font-size="18" font-weight="700" fill="#0F6CBD" text-anchor="middle">PROOF</text>
+<text x="493" y="798" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">499 users created from</text>
+<text x="493" y="826" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">500 employees</text>
+<text x="796" y="320" font-size="30" font-weight="700" fill="#5B4BB7" text-anchor="middle">Admins</text>
+<circle cx="796" cy="470" r="78" fill="#fff" stroke="#5B4BB7" stroke-width="9"/>
+<text x="796" y="483" font-size="40" font-weight="700" fill="#5B4BB7" text-anchor="middle">P2</text>
+<text x="796" y="620" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">Admin roles last 2</text>
+<text x="796" y="651" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">hours, with MFA and</text>
+<text x="796" y="682" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">approval</text>
+<text x="796" y="739" font-size="18" font-weight="700" fill="#5B4BB7" text-anchor="middle">PROOF</text>
+<text x="796" y="767" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">A review removed a</text>
+<text x="796" y="795" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">stale admin</text>
+<text x="1099" y="320" font-size="30" font-weight="700" fill="#1B7F4B" text-anchor="middle">Apps and agents</text>
+<circle cx="1099" cy="470" r="78" fill="#fff" stroke="#1B7F4B" stroke-width="9"/>
+<text x="1099" y="483" font-size="40" font-weight="700" fill="#1B7F4B" text-anchor="middle">P3</text>
+<text x="1099" y="620" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">Every app, pipeline</text>
+<text x="1099" y="651" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">and AI agent has an</text>
+<text x="1099" y="682" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">owner</text>
+<text x="1099" y="739" font-size="18" font-weight="700" fill="#1B7F4B" text-anchor="middle">PROOF</text>
+<text x="1099" y="767" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">8 of 11 apps had no</text>
+<text x="1099" y="795" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">owner. All have one</text>
+<text x="1099" y="823" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">now</text>
+<text x="1402" y="320" font-size="30" font-weight="700" fill="#B07A05" text-anchor="middle">Partners</text>
+<circle cx="1402" cy="470" r="78" fill="#fff" stroke="#B07A05" stroke-width="9"/>
+<text x="1402" y="483" font-size="40" font-weight="700" fill="#B07A05" text-anchor="middle">P4</text>
+<text x="1402" y="620" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">Guests are invited,</text>
+<text x="1402" y="651" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">reviewed and</text>
+<text x="1402" y="682" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">removed</text>
+<text x="1402" y="739" font-size="18" font-weight="700" fill="#B07A05" text-anchor="middle">PROOF</text>
+<text x="1402" y="767" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">A deleted guest was</text>
+<text x="1402" y="795" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">kept for 30 days</text>
+<text x="1705" y="320" font-size="30" font-weight="700" fill="#038387" text-anchor="middle">Remote users</text>
+<circle cx="1705" cy="470" r="78" fill="#fff" stroke="#038387" stroke-width="9"/>
+<text x="1705" y="483" font-size="40" font-weight="700" fill="#038387" text-anchor="middle">P5</text>
+<text x="1705" y="620" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">One private app</text>
+<text x="1705" y="651" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">reached with MFA,</text>
+<text x="1705" y="682" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">no VPN</text>
+<text x="1705" y="739" font-size="18" font-weight="700" fill="#038387" text-anchor="middle">PROOF</text>
+<text x="1705" y="767" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">The Mac reached the</text>
+<text x="1705" y="795" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">app. No inbound port</text>
+<text x="2008" y="320" font-size="30" font-weight="700" fill="#CA5010" text-anchor="middle">Directory</text>
+<circle cx="2008" cy="470" r="78" fill="#fff" stroke="#CA5010" stroke-width="9"/>
+<text x="2008" y="483" font-size="40" font-weight="700" fill="#CA5010" text-anchor="middle">P6</text>
+<text x="2008" y="620" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">Certificates, sync</text>
+<text x="2008" y="651" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">and federation,</text>
+<text x="2008" y="682" font-size="24" font-weight="600" fill="#2E3A4A" text-anchor="middle">then Entra sign-on</text>
+<text x="2008" y="739" font-size="18" font-weight="700" fill="#CA5010" text-anchor="middle">PROOF</text>
+<text x="2008" y="767" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">LDAPS works. A synced</text>
+<text x="2008" y="795" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">user signed in through</text>
+<text x="2008" y="823" font-size="22" font-weight="400" fill="#44546A" text-anchor="middle">Entra</text>
+<text x="1857" y="374" font-size="20" font-weight="600" fill="#CA5010" text-anchor="middle">P6 adds directory sync</text>
+<rect x="40" y="880" width="2120" height="92" rx="46" fill="#E6F0FA" opacity="0.7"/>
+<text x="1100.0" y="938" font-size="29" font-weight="700" fill="#0F6CBD" text-anchor="middle">All seven run in one dedicated test tenant, iam-lab. Every result is marked tested or proposed.</text>
+<text x="60" y="1060" font-size="26" font-weight="700" fill="#3B4A5C" text-anchor="start">How they connect</text>
+<line x1="60" y1="1074" x2="2140" y2="1074" stroke="#E3EAF3" stroke-width="2" stroke-linecap="round"/>
+<text x="60" y="1130" font-size="26" font-weight="700" fill="#0F6CBD" text-anchor="start">One tenant</text>
+<text x="60" y="1166" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">The same tenant and test user tag, set</text>
+<text x="60" y="1196" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">in P0</text>
+<text x="590" y="1130" font-size="26" font-weight="700" fill="#0F6CBD" text-anchor="start">Conditional Access</text>
+<text x="590" y="1166" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">P2, P4 and P5 each add a policy</text>
+<text x="1120" y="1130" font-size="26" font-weight="700" fill="#0F6CBD" text-anchor="start">Single sign-on</text>
+<text x="1120" y="1166" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">P1 and P6 both test an app with SSO</text>
+<text x="1650" y="1130" font-size="26" font-weight="700" fill="#0F6CBD" text-anchor="start">P5 hands over to P6</text>
+<text x="1650" y="1166" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">P5 used a hand-made AD user. P6 syncs</text>
+<text x="1650" y="1196" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">users from AD</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5YzM5YjcwZS1lZTViLTRmMzgtYjM0Zi00MmYyMGE2Mjk1YmEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHiX72y2E1BgZNnmji1Nny0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozYzE5ZjE1YS0wNDA1LTQ0MDgtYjE0ZS0xNWVlNzRiOTFhYWRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo2U7EQTMBVEHEaG4UTBZMdAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgggHntqjN67Aj+N1lpLEqcDxoJullOOlUWJOo0aliUCWWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaP558hkVtYM9vVUqPF8GwAMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDpI31Iab21MrPzzwD2/4Eq0YD0KqZLSgnSDwKXjGX1TZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSftZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjljMzliNzBlLWVlNWItNGYzOC1iMzRmLTQyZjIwYTYyOTViYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA5MGM5YzRmLTg4MGEtNGE1OC04OGFkLTA4NzhjYmI3ZDcxOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCAee2qM3rsCP43WWksSpwPGgm6WU46VRYk6jRqWJQJZaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggo0fJnQ6Dy8WyqNQo8gV+wnMa2nSn2wV/sNrA9LQdtaKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLt9gGwXqd5dq/ln8j1JkP4H5mD364+HHtt5URWtYFZl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJ9e0mD5OrKqfJxfGueAig1bL/CXA9/0v5wv9ajRRESgCg57Ndajm0s5erPTc+l6vNM1jRiDeN3R7yZahOuEt7A=</c2pa:manifest></metadata></svg>

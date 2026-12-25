@@ -1,145 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1353" width="2200" height="1353" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1413" width="2200" height="1413" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
 <defs><marker id="ah4A5668" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M1.5 1.5 L10.5 6 L1.5 10.5" fill="none" stroke="#4A5668" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="2200" height="1353" fill="#FFFFFF"/>
-<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P4: Guest access lifecycle</text>
-<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">A partner guest climbs from invitation to removal. Each step builds on the one before.</text>
-<rect x="60" y="780" width="262" height="230" rx="18" fill="#E6F0FA"/>
-<rect x="60" y="780" width="262" height="10" rx="5" fill="#0F6CBD"/>
-<text x="82" y="832" font-size="19" font-weight="700" fill="#0F6CBD" text-anchor="start">STEP 1</text>
-<text x="82" y="872" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Invite</text>
-<text x="82" y="909" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Guest tester and P4</text>
-<text x="82" y="934" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Partner one, each</text>
-<text x="82" y="959" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">with a sponsor</text>
-<rect x="326" y="728" width="262" height="282" rx="18" fill="#E6F0FA"/>
-<rect x="326" y="728" width="262" height="10" rx="5" fill="#0F6CBD"/>
-<text x="348" y="780" font-size="19" font-weight="700" fill="#0F6CBD" text-anchor="start">STEP 2</text>
-<text x="348" y="820" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Sign in</text>
-<text x="348" y="857" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">One-time passcode,</text>
-<text x="348" y="882" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">then My Apps</text>
-<circle cx="558" cy="724" r="19" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="558" y="731.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<rect x="592" y="676" width="262" height="334" rx="18" fill="#E1F3F3"/>
-<rect x="592" y="676" width="262" height="10" rx="5" fill="#038387"/>
-<text x="614" y="728" font-size="19" font-weight="700" fill="#038387" text-anchor="start">STEP 3</text>
-<text x="614" y="768" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Conditional</text>
-<text x="614" y="797" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Access</text>
-<text x="614" y="834" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">P4-Guests-Require-MFA,</text>
-<text x="614" y="859" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Report-only</text>
-<circle cx="824" cy="672" r="19" fill="#038387" stroke="#038387" stroke-width="3"/>
-<text x="824" y="679.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
-<rect x="858" y="624" width="262" height="386" rx="18" fill="#E1F3F3"/>
-<rect x="858" y="624" width="262" height="10" rx="5" fill="#038387"/>
-<text x="880" y="676" font-size="19" font-weight="700" fill="#038387" text-anchor="start">STEP 4</text>
-<text x="880" y="716" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Access package</text>
-<text x="880" y="753" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Catalog P4-Partners,</text>
-<text x="880" y="778" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">package P4 Partner</text>
-<text x="880" y="803" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Access, 30-day expiry</text>
-<circle cx="1090" cy="620" r="19" fill="#038387" stroke="#038387" stroke-width="3"/>
-<text x="1090" y="627.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<rect x="1124" y="572" width="262" height="438" rx="18" fill="#FFFFFF" stroke="#6B7A8C" stroke-width="3" stroke-dasharray="10 8"/>
-<line x1="1124" y1="572" x2="1386" y2="572" stroke="#6B7A8C" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 8"/>
-<text x="1146" y="624" font-size="19" font-weight="700" fill="#6B7A8C" text-anchor="start">STEP 5</text>
-<text x="1146" y="664" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Request and</text>
-<text x="1146" y="693" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">approval</text>
-<text x="1146" y="730" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Guest could not</text>
-<text x="1146" y="755" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">request the package</text>
-<circle cx="1356" cy="568" r="19" fill="#fff" stroke="#6B7A8C" stroke-width="3"/>
-<text x="1356" y="575.5" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="middle">7</text>
-<rect x="1390" y="520" width="262" height="490" rx="18" fill="#E3F3EA"/>
+<rect width="2200" height="1413" fill="#FFFFFF"/>
+<text x="40" y="62" font-size="40" font-weight="700" fill="#2E3A4A" text-anchor="start">P4: A partner guest is invited, given access, reviewed and removed</text>
+<text x="40" y="98" font-size="22" font-weight="400" fill="#6B7A8C" text-anchor="start">Partners often keep access after the work ends. This project gives guests a sponsor, an expiry, a review and a clean exit.</text>
+<rect x="60" y="810" width="262" height="250" rx="18" fill="#E6F0FA"/>
+<rect x="60" y="810" width="262" height="10" rx="5" fill="#0F6CBD"/>
+<text x="82" y="866" font-size="21" font-weight="700" fill="#0F6CBD" text-anchor="start">STEP 1</text>
+<text x="82" y="910" font-size="31" font-weight="700" fill="#2E3A4A" text-anchor="start">Invite</text>
+<text x="82" y="956" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">Guest gets a</text>
+<text x="82" y="986" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">sponsor</text>
+<rect x="326" y="752" width="262" height="308" rx="18" fill="#E6F0FA"/>
+<rect x="326" y="752" width="262" height="10" rx="5" fill="#0F6CBD"/>
+<text x="348" y="808" font-size="21" font-weight="700" fill="#0F6CBD" text-anchor="start">STEP 2</text>
+<text x="348" y="852" font-size="31" font-weight="700" fill="#2E3A4A" text-anchor="start">Sign in</text>
+<text x="348" y="898" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">One-time passcode</text>
+<circle cx="558" cy="748" r="22" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="558" y="755.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<rect x="592" y="694" width="262" height="366" rx="18" fill="#E1F3F3"/>
+<rect x="592" y="694" width="262" height="10" rx="5" fill="#038387"/>
+<text x="614" y="750" font-size="21" font-weight="700" fill="#038387" text-anchor="start">STEP 3</text>
+<text x="614" y="794" font-size="31" font-weight="700" fill="#2E3A4A" text-anchor="start">MFA policy</text>
+<text x="614" y="840" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">Report-only for</text>
+<text x="614" y="870" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">guests</text>
+<circle cx="824" cy="690" r="22" fill="#038387" stroke="#038387" stroke-width="3"/>
+<text x="824" y="697.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<rect x="858" y="636" width="262" height="424" rx="18" fill="#E1F3F3"/>
+<rect x="858" y="636" width="262" height="10" rx="5" fill="#038387"/>
+<text x="880" y="692" font-size="21" font-weight="700" fill="#038387" text-anchor="start">STEP 4</text>
+<text x="880" y="736" font-size="31" font-weight="700" fill="#2E3A4A" text-anchor="start">Access</text>
+<text x="880" y="774" font-size="31" font-weight="700" fill="#2E3A4A" text-anchor="start">package</text>
+<text x="880" y="820" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">30-day expiry,</text>
+<text x="880" y="850" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">approval</text>
+<circle cx="1090" cy="632" r="22" fill="#038387" stroke="#038387" stroke-width="3"/>
+<text x="1090" y="639.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<rect x="1124" y="578" width="262" height="482" rx="18" fill="#fff" stroke="#6B7A8C" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="1124" y1="578" x2="1386" y2="578" stroke="#6B7A8C" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="1146" y="634" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="start">STEP 5</text>
+<text x="1146" y="678" font-size="31" font-weight="700" fill="#2E3A4A" text-anchor="start">Request</text>
+<text x="1146" y="724" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">Guest could not</text>
+<text x="1146" y="754" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">request</text>
+<circle cx="1356" cy="574" r="22" fill="#fff" stroke="#6B7A8C" stroke-width="3"/>
+<text x="1356" y="581.5" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="middle">7</text>
+<rect x="1390" y="520" width="262" height="540" rx="18" fill="#E3F3EA"/>
 <rect x="1390" y="520" width="262" height="10" rx="5" fill="#1B7F4B"/>
-<text x="1412" y="572" font-size="19" font-weight="700" fill="#1B7F4B" text-anchor="start">STEP 6</text>
-<text x="1412" y="612" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Group access</text>
-<text x="1412" y="649" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Membership of</text>
-<text x="1412" y="674" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">P4-Partner-Access</text>
-<text x="1412" y="699" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">gives the app</text>
-<rect x="1656" y="468" width="262" height="542" rx="18" fill="#EEEAFB"/>
-<rect x="1656" y="468" width="262" height="10" rx="5" fill="#5B4BB7"/>
-<text x="1678" y="520" font-size="19" font-weight="700" fill="#5B4BB7" text-anchor="start">STEP 7</text>
-<text x="1678" y="560" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Access review</text>
-<text x="1678" y="597" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">P4-Guest-Review. No</text>
-<text x="1678" y="622" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">answer = remove</text>
-<circle cx="1888" cy="464" r="19" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="1888" y="471.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
-<circle cx="1838" cy="464" r="19" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="1838" y="471.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
-<rect x="1922" y="416" width="262" height="594" rx="18" fill="#FDE9EA"/>
-<rect x="1922" y="416" width="262" height="10" rx="5" fill="#D13438"/>
-<text x="1944" y="468" font-size="19" font-weight="700" fill="#D13438" text-anchor="start">STEP 8</text>
-<text x="1944" y="508" font-size="25" font-weight="700" fill="#2E3A4A" text-anchor="start">Remove</text>
-<text x="1944" y="545" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">Disable, delete,</text>
-<text x="1944" y="570" font-size="19" font-weight="400" fill="#44546A" text-anchor="start">audit log</text>
-<circle cx="2154" cy="412" r="19" fill="#D13438" stroke="#D13438" stroke-width="3"/>
-<text x="2154" y="419.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
-<text x="60" y="196" font-size="20" font-weight="700" fill="#D13438" text-anchor="start">ISSUES SEEN ON THE WAY</text>
-<line x1="60" y1="208" x2="900" y2="208" stroke="#D13438" stroke-width="2" stroke-linecap="round"/>
-<circle cx="72" cy="243" r="6" fill="#D13438"/>
-<text x="92" y="250" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">One guest per email address: a second invite for the same email needs a</text>
-<text x="92" y="276" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">different address</text>
-<text x="92" y="250" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">One guest per email address: a second invite for the same email needs a</text>
-<text x="92" y="276" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">different address</text>
-<circle cx="72" cy="309" r="6" fill="#D13438"/>
-<text x="92" y="316" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The invitation email did not arrive: redeemed through the invite link</text>
-<text x="92" y="342" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">instead</text>
-<text x="92" y="316" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The invitation email did not arrive: redeemed through the invite link</text>
-<text x="92" y="342" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">instead</text>
-<circle cx="72" cy="375" r="6" fill="#D13438"/>
-<text x="92" y="382" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The first review ran on an empty group, so it had nothing to review</text>
-<text x="92" y="382" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The first review ran on an empty group, so it had nothing to review</text>
-<circle cx="72" cy="415" r="6" fill="#D13438"/>
-<text x="92" y="422" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The helper recommended Deny, the reviewer approved</text>
-<text x="92" y="422" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">The helper recommended Deny, the reviewer approved</text>
-<circle cx="72" cy="455" r="6" fill="#D13438"/>
-<text x="92" y="462" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">Two guests, two outcomes: one disabled and still recoverable, one</text>
-<text x="92" y="488" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">deleted</text>
-<text x="92" y="462" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">Two guests, two outcomes: one disabled and still recoverable, one</text>
-<text x="92" y="488" font-size="20" font-weight="400" fill="#2E3A4A" text-anchor="start">deleted</text>
-<line x1="40" y1="1058" x2="2160" y2="1058" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
-<text x="40" y="1092" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
-<line x1="40" y1="1150" x2="2160" y2="1150" stroke="#D9E5F2" stroke-width="3" stroke-linecap="round"/>
-<circle cx="60.0" cy="1150" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
-<text x="60.0" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<text x="44.0" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Passcode sign-in works</text>
-<text x="44.0" y="1228" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Guest signs in with a</text>
-<text x="44.0" y="1251" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">one-time passcode and</text>
-<text x="44.0" y="1274" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">reaches My Apps</text>
-<circle cx="362.85714285714283" cy="1150" r="18" fill="#038387" stroke="#038387" stroke-width="3"/>
-<text x="362.85714285714283" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
-<text x="346.85714285714283" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Guest MFA is recorded</text>
-<text x="346.85714285714283" y="1228" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">CA policy is Report-only.</text>
-<text x="346.85714285714283" y="1251" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">The log shows what it would</text>
-<text x="346.85714285714283" y="1274" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">have done. CA301 the same</text>
-<circle cx="665.7142857142857" cy="1150" r="18" fill="#038387" stroke="#038387" stroke-width="3"/>
-<text x="665.7142857142857" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<text x="649.7142857142857" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Catalog and package</text>
-<text x="649.7142857142857" y="1224" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">built</text>
-<text x="649.7142857142857" y="1254" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Sponsor approval,</text>
-<text x="649.7142857142857" y="1277" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">justification required,</text>
-<text x="649.7142857142857" y="1300" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">30-day expiry</text>
-<circle cx="968.5714285714284" cy="1150" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="968.5714285714284" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
-<text x="952.5714285714284" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">A review takes a</text>
-<text x="952.5714285714284" y="1224" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">snapshot</text>
-<text x="952.5714285714284" y="1254" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">The first review ran on an</text>
-<text x="952.5714285714284" y="1277" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">empty group and reviewed</text>
-<text x="952.5714285714284" y="1300" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">nobody</text>
-<circle cx="1271.4285714285713" cy="1150" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
-<text x="1271.4285714285713" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
-<text x="1255.4285714285713" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Reviewer overrode the</text>
-<text x="1255.4285714285713" y="1224" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">helper</text>
-<text x="1255.4285714285713" y="1254" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Helper recommended Deny, the</text>
-<text x="1255.4285714285713" y="1277" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">reviewer approved</text>
-<circle cx="1574.2857142857142" cy="1150" r="18" fill="#D13438" stroke="#D13438" stroke-width="3"/>
-<text x="1574.2857142857142" y="1157.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
-<text x="1558.2857142857142" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Disable blocks, delete</text>
-<text x="1558.2857142857142" y="1224" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">is recoverable</text>
-<text x="1558.2857142857142" y="1254" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">&quot;Your account has been</text>
-<text x="1558.2857142857142" y="1277" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">locked&quot;. A deleted guest is</text>
-<text x="1558.2857142857142" y="1300" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">kept for 30 days</text>
-<circle cx="1877.1428571428569" cy="1150" r="18" fill="#fff" stroke="#6B7A8C" stroke-width="3"/>
-<text x="1877.1428571428569" y="1157.5" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="middle">7</text>
-<text x="1861.1428571428569" y="1198" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Not tested: request</text>
-<text x="1861.1428571428569" y="1224" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">and approval</text>
-<text x="1861.1428571428569" y="1254" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">The guest could not request</text>
-<text x="1861.1428571428569" y="1277" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">the package (README section</text>
-<text x="1861.1428571428569" y="1300" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">6)</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2NmE1ZTkzOS03OWViLTQ3MzItYTFjNS1hZmQ4MGNlYzU3ZGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBZU76p42ud2x1ohVVAkGsAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjNWUzNzM3Ni03OTJlLTQ1ZWYtYWIzNS0xNmFkNjZlNmE5NGJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoUBlRxeCnV5EbGyfEA50sRwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggPhZkryrcc27EU4z9XwLzz3ZXgmF1Yb4rgJgmh2ghm3ukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaG/+AOO2pY64FXV/k8EkXCIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPWfk2WWHLn1GvYcuKKNlmMlUdIAAZV7Jm+2PZwIXw1vZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GT9IZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjY2YTVlOTM5LTc5ZWItNDczMi1hMWM1LWFmZDgwY2VjNTdkYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmIzZWI5OTc0LWQyYTctNGNlYi04MmI4LTM0MWU5OWQ0MDI0MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA+FmSvKtxzbsRTjP1fAvPPdleCYXVhviuAmCaHaCGbe6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggd1BKgo3nOzDAlq8tGvqDV39RK7FY/4h7xtgvH8gq4N6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggZUa2Ybabb1Y8GyJbKeAYWo+5FrTLftq3DQFkqnykzOl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAz6yt3W1QAMdQDJlOA513Gts+L4TnWhTpFaCLzQe1BMD3Ga/oZfusZBKLz92uBIs9VUuuUMReBfCsbZ8QbX11U=</c2pa:manifest></metadata></svg>
+<text x="1412" y="576" font-size="21" font-weight="700" fill="#1B7F4B" text-anchor="start">STEP 6</text>
+<text x="1412" y="620" font-size="31" font-weight="700" fill="#2E3A4A" text-anchor="start">Group access</text>
+<text x="1412" y="666" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">Group gives the</text>
+<text x="1412" y="696" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">app</text>
+<rect x="1656" y="462" width="262" height="598" rx="18" fill="#EEEAFB"/>
+<rect x="1656" y="462" width="262" height="10" rx="5" fill="#5B4BB7"/>
+<text x="1678" y="518" font-size="21" font-weight="700" fill="#5B4BB7" text-anchor="start">STEP 7</text>
+<text x="1678" y="562" font-size="31" font-weight="700" fill="#2E3A4A" text-anchor="start">Review</text>
+<text x="1678" y="608" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">No answer = remove</text>
+<circle cx="1888" cy="458" r="22" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="1888" y="465.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<circle cx="1834" cy="458" r="22" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="1834" y="465.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<rect x="1922" y="404" width="262" height="656" rx="18" fill="#FDE9EA"/>
+<rect x="1922" y="404" width="262" height="10" rx="5" fill="#D13438"/>
+<text x="1944" y="460" font-size="21" font-weight="700" fill="#D13438" text-anchor="start">STEP 8</text>
+<text x="1944" y="504" font-size="31" font-weight="700" fill="#2E3A4A" text-anchor="start">Remove</text>
+<text x="1944" y="550" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">Disable, then</text>
+<text x="1944" y="580" font-size="23" font-weight="400" fill="#44546A" text-anchor="start">delete</text>
+<circle cx="2154" cy="400" r="22" fill="#D13438" stroke="#D13438" stroke-width="3"/>
+<text x="2154" y="407.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="60" y="220" font-size="24" font-weight="700" fill="#D13438" text-anchor="start">The problem</text>
+<text x="60" y="262" font-size="34" font-weight="400" fill="#2E3A4A" text-anchor="start">A guest who finished the work can still sign in</text>
+<text x="60" y="306" font-size="34" font-weight="400" fill="#2E3A4A" text-anchor="start">months later, and nobody notices.</text>
+<text x="60" y="420" font-size="24" font-weight="700" fill="#1B7F4B" text-anchor="start">What this project built</text>
+<text x="60" y="462" font-size="30" font-weight="400" fill="#2E3A4A" text-anchor="start">Each step above, tested with two real guests.</text>
+<line x1="40" y1="1118" x2="2160" y2="1118" stroke="#D9E5F2" stroke-width="2" stroke-linecap="round"/>
+<text x="40" y="1152" font-size="27" font-weight="700" fill="#3B4A5C" text-anchor="start">What each numbered point showed</text>
+<line x1="40" y1="1210" x2="2160" y2="1210" stroke="#D9E5F2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="60.0" cy="1210" r="18" fill="#0F6CBD" stroke="#0F6CBD" stroke-width="3"/>
+<text x="60.0" y="1217.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="44.0" y="1258" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Passcode sign-in works</text>
+<text x="44.0" y="1288" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Guest signs in with a</text>
+<text x="44.0" y="1311" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">one-time passcode and</text>
+<text x="44.0" y="1334" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">reaches My Apps</text>
+<circle cx="362.85714285714283" cy="1210" r="18" fill="#038387" stroke="#038387" stroke-width="3"/>
+<text x="362.85714285714283" y="1217.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="346.85714285714283" y="1258" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Guest MFA is recorded</text>
+<text x="346.85714285714283" y="1288" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Policy is Report-only. The</text>
+<text x="346.85714285714283" y="1311" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">log shows what it would have</text>
+<text x="346.85714285714283" y="1334" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">done</text>
+<circle cx="665.7142857142857" cy="1210" r="18" fill="#038387" stroke="#038387" stroke-width="3"/>
+<text x="665.7142857142857" y="1217.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="649.7142857142857" y="1258" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Catalog and package</text>
+<text x="649.7142857142857" y="1284" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">built</text>
+<text x="649.7142857142857" y="1314" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Sponsor approval,</text>
+<text x="649.7142857142857" y="1337" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">justification, 30-day expiry</text>
+<circle cx="968.5714285714284" cy="1210" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="968.5714285714284" y="1217.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="952.5714285714284" y="1258" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">A review takes a</text>
+<text x="952.5714285714284" y="1284" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">snapshot</text>
+<text x="952.5714285714284" y="1314" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">The first review ran on an</text>
+<text x="952.5714285714284" y="1337" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">empty group and reviewed</text>
+<text x="952.5714285714284" y="1360" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">nobody</text>
+<circle cx="1271.4285714285713" cy="1210" r="18" fill="#5B4BB7" stroke="#5B4BB7" stroke-width="3"/>
+<text x="1271.4285714285713" y="1217.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1255.4285714285713" y="1258" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Reviewer overrode the</text>
+<text x="1255.4285714285713" y="1284" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">helper</text>
+<text x="1255.4285714285713" y="1314" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">Helper recommended Deny, the</text>
+<text x="1255.4285714285713" y="1337" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">reviewer approved</text>
+<circle cx="1574.2857142857142" cy="1210" r="18" fill="#D13438" stroke="#D13438" stroke-width="3"/>
+<text x="1574.2857142857142" y="1217.5" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1558.2857142857142" y="1258" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Disable blocks, delete</text>
+<text x="1558.2857142857142" y="1284" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">is recoverable</text>
+<text x="1558.2857142857142" y="1314" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">&quot;Your account has been</text>
+<text x="1558.2857142857142" y="1337" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">locked&quot;. A deleted guest is</text>
+<text x="1558.2857142857142" y="1360" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">kept 30 days</text>
+<circle cx="1877.1428571428569" cy="1210" r="18" fill="#fff" stroke="#6B7A8C" stroke-width="3"/>
+<text x="1877.1428571428569" y="1217.5" font-size="21" font-weight="700" fill="#6B7A8C" text-anchor="middle">7</text>
+<text x="1861.1428571428569" y="1258" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">Not tested: request</text>
+<text x="1861.1428571428569" y="1284" font-size="21" font-weight="700" fill="#2E3A4A" text-anchor="start">and approval</text>
+<text x="1861.1428571428569" y="1314" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">The guest could not request</text>
+<text x="1861.1428571428569" y="1337" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">the package (README section</text>
+<text x="1861.1428571428569" y="1360" font-size="18" font-weight="400" fill="#44546A" text-anchor="start">6)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkMmU4ZTUwNC02M2ZiLTQ2ZTUtOWQ1ZS0yY2QxNDI1Y2EyZTcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaE5XCnoz+9PMZ073KTl29jsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1YzRlZjY5MS1jMDQ1LTQyZTAtOWFiNC1lMjA1MTEzMTM3NzFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoSA6Pi52ZqHZpnsQCBALQCgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggKLBOdSIOD4Kq+411gwgLsKfx2THL9/61zcnIc0NWllakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKV3DPbxYxSKBE27ShinabQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEgJ7lkX9mWm/q5it+JeynbN1R3/USMtRY3eMOlgqh1DZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTPnZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQyZThlNTA0LTYzZmItNDZlNS05ZDVlLTJjZDE0MjVjYTJlNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFmYzViMWMxLWM0NzItNGI0Mi1iZmRiLTI1YWRhYjRkZjRhZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAosE51Ig4Pgqr7jXWDCAuwp/HZMcv3/rXNychzQ1aWVqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg7ywxQ+2jgcV9/5KcCRrE24eS+ADVQ58xNVt9ROThafeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggbyDFLxHEfp7ngGQP1gWcDDXhC+T7g8OEa0wH4A+IKgB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNyjaqAD6Ezv6x94LaiH3PDh/QDQ3APn0O3tyH74Rs7iShu1MO3/uhFnan9kOrUUqFu8x6iun+/BeP8jeJXG2Ro=</c2pa:manifest></metadata></svg>
